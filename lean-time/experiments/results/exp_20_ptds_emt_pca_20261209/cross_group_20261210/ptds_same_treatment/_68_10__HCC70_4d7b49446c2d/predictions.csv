@@ -1,0 +1,13 @@
+profile_row,cell_line,treatment,control_batch,time_h,machine,condition,split,NY_Label,Drug_Type,n_samples,dataset,time_label,analysis,representation,model,raw_prediction,uncertain,prediction,log_density_6,log_density_24,log_density_48
+3446,HCC70,#68@10,,24,D,HCC70|#68@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #68@10 -> HCC70,protein,gaussian,48,False,48,-1.5699456815400472,-1.3343136203545496,-1.1246982968322614
+3447,HCC70,#68@10,,48,D,HCC70|#68@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #68@10 -> HCC70,protein,gaussian,48,False,48,-1.536651851742036,-1.3073470141254695,-1.0589571307956107
+3448,HCC70,#68@10,,6,D,HCC70|#68@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #68@10 -> HCC70,protein,gaussian,48,False,48,-1.3330993535133844,-1.1690734485660812,-0.8913572657758797
+3446,HCC70,#68@10,,24,D,HCC70|#68@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #68@10 -> HCC70,protein,kde,24,False,24,-1.473980524244023,-0.5079285286055901,-0.827824156694497
+3447,HCC70,#68@10,,48,D,HCC70|#68@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #68@10 -> HCC70,protein,kde,24,False,24,-1.4987161488347045,-0.6699096212735975,-0.8940165073207353
+3448,HCC70,#68@10,,6,D,HCC70|#68@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #68@10 -> HCC70,protein,kde,24,False,24,-1.5125188673416705,-1.0734108776527065,-1.3179217952352165
+3446,HCC70,#68@10,,24,D,HCC70|#68@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #68@10 -> HCC70,cellnet,gaussian,48,False,48,-1.996006059278404,-1.9737930557165007,-1.8572475858114506
+3447,HCC70,#68@10,,48,D,HCC70|#68@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #68@10 -> HCC70,cellnet,gaussian,48,False,48,-1.8052861965608276,-1.7735692010910986,-1.687715679411868
+3448,HCC70,#68@10,,6,D,HCC70|#68@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #68@10 -> HCC70,cellnet,gaussian,24,False,24,-1.5232132862942613,-1.4554181515693156,-1.4800165035506279
+3446,HCC70,#68@10,,24,D,HCC70|#68@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #68@10 -> HCC70,cellnet,kde,6,False,6,-1.2932505089343893,-1.5041539874316687,-1.3911098308849779
+3447,HCC70,#68@10,,48,D,HCC70|#68@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #68@10 -> HCC70,cellnet,kde,6,False,6,-1.1419053828761392,-1.413469133693719,-1.3047487300485783
+3448,HCC70,#68@10,,6,D,HCC70|#68@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #68@10 -> HCC70,cellnet,kde,48,False,48,-1.3575182873208644,-1.352804132483532,-1.251673057852572

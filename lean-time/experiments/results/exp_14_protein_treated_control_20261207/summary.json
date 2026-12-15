@@ -1,0 +1,41 @@
+{
+  "min_proteins_shared_for_qc": 200,
+  "datasets": {
+    "PTDS": {
+      "samples_after_qc_and_control_selection": 14547,
+      "available_proteins": 5585,
+      "proteins_with_matched_values": 5166,
+      "matched_condition_time_pairs": 5360,
+      "matched_control_groups": {
+        "untreated": 5360
+      },
+      "matched_times": [
+        6,
+        24,
+        48
+      ]
+    },
+    "mtPTDS": {
+      "samples_after_qc_and_control_selection": 2403,
+      "available_proteins": 3631,
+      "proteins_with_matched_values": 3502,
+      "matched_condition_time_pairs": 1978,
+      "matched_control_groups": {
+        "blk": 1978
+      },
+      "matched_times": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        24,
+        36,
+        48,
+        60
+      ]
+    }
+  },
+  "interpretation": "Medians summarize absolute log2 differences between matched treated and control group medians. Comparisons reuse controls and are not independent; missing values are excluded. Raw intensity is uncentered; technical effects remain. mtPTDS blk is an inferred control."
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "evaluation": "MCF7_TGFB1_experiment1_to_experiment2",
+    "missing_or_small": {
+      "experiment1": [],
+      "experiment2": [
+        "7d"
+      ]
+    }
+  },
+  {
+    "evaluation": "MCF7_TGFB1_experiment2_to_experiment1",
+    "missing_or_small": {
+      "experiment2": [
+        "7d"
+      ],
+      "experiment1": []
+    }
+  },
+  {
+    "evaluation": "OVCA420_TGFB1_experiment1_to_experiment2",
+    "missing_or_small": {
+      "experiment1": [
+        "7d"
+      ],
+      "experiment2": []
+    }
+  },
+  {
+    "evaluation": "OVCA420_TGFB1_experiment2_to_experiment1",
+    "missing_or_small": {
+      "experiment2": [],
+      "experiment1": [
+        "7d"
+      ]
+    }
+  }
+]

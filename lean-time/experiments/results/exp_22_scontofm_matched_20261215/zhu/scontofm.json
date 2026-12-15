@@ -1,0 +1,18 @@
+{
+  "assets_sha256": {
+    "resources/weights/scOntoFM/model.safetensors": "9b4edaf66a7d7c36b16fe4d18e86e2bd0442b0053ebce2157219c37453a5bf6b",
+    "resources/weights/scOntoFM/config.json": "a061346f34e5c97c56773bf0d2606403bba9af15af4aaf8db4c11bada4a4d259",
+    "resources/vocab/gene_medians.pkl": "d317f2248810a11628bd9bcead2486fa0da73e2e414e5a1c0677925664d10176",
+    "resources/vocab/token_dictionary.pkl": "eef05e5fc2e4d6c16ca5d4bdd9c4cf489e1be6f0350e2f6e33beaa5ef93466ed"
+  },
+  "device": "cuda:0",
+  "batch_size": 2,
+  "input_genes": 18130,
+  "median_genes": 18052,
+  "token_genes": 18052,
+  "min_tokens": 504,
+  "max_tokens": 2002,
+  "cells": 800,
+  "seed": 0,
+  "pooling": "cls"
+}

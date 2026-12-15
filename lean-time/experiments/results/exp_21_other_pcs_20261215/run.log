@@ -1,0 +1,278 @@
+Loaded D1 Stim48hr: 100 cells
+Loaded D1 Stim8hr: 100 cells
+Loaded D2 Stim48hr: 100 cells
+Loaded D2 Stim8hr: 100 cells
+Loaded D3 Stim48hr: 100 cells
+Loaded D3 Stim8hr: 100 cells
+Loaded D4 Stim48hr: 100 cells
+Loaded D4 Stim8hr: 100 cells
+Completed D3_to_D4: rna (50 PCs)
+Completed D3_to_D4: cellnet (50 PCs)
+Completed D3_to_D1: rna (50 PCs)
+Completed D3_to_D1: cellnet (50 PCs)
+Completed D3_to_D2: rna (50 PCs)
+Completed D3_to_D2: cellnet (50 PCs)
+Completed BT20: protein (50 PCs)
+Completed BT20: cellnet (50 PCs)
+Completed BT549: protein (50 PCs)
+Completed BT549: cellnet (50 PCs)
+Completed DU4475: protein (50 PCs)
+Completed DU4475: cellnet (50 PCs)
+Completed HCC1143: protein (50 PCs)
+Completed HCC1143: cellnet (50 PCs)
+Completed HCC1187: protein (50 PCs)
+Completed HCC1187: cellnet (50 PCs)
+Completed HCC1395: protein (50 PCs)
+Completed HCC1395: cellnet (50 PCs)
+Completed HCC1806: protein (50 PCs)
+Completed HCC1806: cellnet (50 PCs)
+Completed HCC1937: protein (50 PCs)
+Completed HCC1937: cellnet (50 PCs)
+Completed HCC38: protein (50 PCs)
+Completed HCC38: cellnet (50 PCs)
+Completed HCC70: protein (50 PCs)
+Completed HCC70: cellnet (50 PCs)
+Completed HS578T: protein (50 PCs)
+Completed HS578T: cellnet (50 PCs)
+Completed MCF7: protein (50 PCs)
+Completed MCF7: cellnet (50 PCs)
+Completed MDA-MB-231: protein (50 PCs)
+Completed MDA-MB-231: cellnet (50 PCs)
+Completed MDA-MB-436: protein (50 PCs)
+Completed MDA-MB-436: cellnet (50 PCs)
+Completed MDA-MB-453: protein (50 PCs)
+Completed MDA-MB-453: cellnet (50 PCs)
+Completed MDA-MB-453(ATCC): protein (50 PCs)
+Completed MDA-MB-453(ATCC): cellnet (50 PCs)
+Completed MDA-MB-468: protein (50 PCs)
+Completed MDA-MB-468: cellnet (50 PCs)
+Completed T47D: protein (50 PCs)
+Completed T47D: cellnet (50 PCs)
+('0d',): selected 50/354 cells
+('1d',): selected 50/446 cells
+('1d_rm',): selected 50/443 cells
+('3d',): selected 50/349 cells
+('3d_rm',): selected 50/353 cells
+('7d',): selected 50/499 cells
+('8h',): selected 50/370 cells
+('8h_rm',): selected 50/505 cells
+('0d',): selected 50/631 cells
+('1d',): selected 50/1205 cells
+('1d_rm',): selected 50/1102 cells
+('3d',): selected 50/1141 cells
+('3d_rm',): selected 50/1851 cells
+('7d',): selected 50/1334 cells
+('8h',): selected 50/387 cells
+('8h_rm',): selected 50/1465 cells
+('0d',): selected 50/193 cells
+('1d',): selected 50/273 cells
+('1d_rm',): selected 19/19 cells
+('3d',): selected 50/211 cells
+('7d',): selected 21/21 cells
+('8h',): selected 50/282 cells
+('8h_rm',): selected 19/19 cells
+('0d',): selected 50/384 cells
+('1d',): selected 50/515 cells
+('1d_rm',): selected 50/136 cells
+('3d',): selected 50/543 cells
+('3d_rm',): selected 42/42 cells
+('7d',): selected 50/108 cells
+('8h',): selected 50/603 cells
+('8h_rm',): selected 50/219 cells
+('0d',): selected 50/330 cells
+('1d',): selected 50/493 cells
+('1d_rm',): selected 50/476 cells
+('3d',): selected 50/560 cells
+('3d_rm',): selected 50/431 cells
+('7d',): selected 50/503 cells
+('8h',): selected 50/377 cells
+('8h_rm',): selected 50/481 cells
+('0d',): selected 50/937 cells
+('1d',): selected 50/1462 cells
+('1d_rm',): selected 50/1068 cells
+('3d',): selected 50/1352 cells
+('3d_rm',): selected 50/1070 cells
+('7d',): selected 50/1166 cells
+('8h',): selected 50/1282 cells
+('8h_rm',): selected 50/923 cells
+('0d',): selected 50/99 cells
+('1d',): selected 50/124 cells
+('1d_rm',): selected 50/91 cells
+('3d',): selected 50/95 cells
+('3d_rm',): selected 50/65 cells
+('7d',): selected 50/128 cells
+('8h',): selected 50/81 cells
+('8h_rm',): selected 50/117 cells
+('0d',): selected 50/244 cells
+('1d',): selected 50/424 cells
+('1d_rm',): selected 50/685 cells
+('3d',): selected 50/599 cells
+('3d_rm',): selected 50/441 cells
+('7d',): selected 50/620 cells
+('8h',): selected 50/390 cells
+('8h_rm',): selected 50/460 cells
+('0d',): selected 50/60 cells
+('1d',): selected 50/129 cells
+('1d_rm',): selected 50/51 cells
+('3d',): selected 50/150 cells
+('3d_rm',): selected 50/63 cells
+('7d',): selected 50/107 cells
+('8h',): selected 50/104 cells
+('8h_rm',): selected 50/68 cells
+('0d',): selected 50/189 cells
+('1d',): selected 50/409 cells
+('1d_rm',): selected 50/344 cells
+('3d',): selected 50/276 cells
+('3d_rm',): selected 50/97 cells
+('7d',): selected 50/228 cells
+('8h',): selected 50/360 cells
+('8h_rm',): selected 50/218 cells
+('0d',): selected 50/128 cells
+('1d',): selected 50/130 cells
+('1d_rm',): selected 50/91 cells
+('3d',): selected 50/162 cells
+('3d_rm',): selected 50/75 cells
+('7d',): selected 50/127 cells
+('8h',): selected 50/76 cells
+('8h_rm',): selected 50/69 cells
+('0d',): selected 50/336 cells
+('1d',): selected 50/504 cells
+('1d_rm',): selected 50/395 cells
+('3d',): selected 50/483 cells
+('3d_rm',): selected 50/325 cells
+('7d',): selected 50/581 cells
+('8h',): selected 50/351 cells
+('8h_rm',): selected 50/339 cells
+('0d',): selected 50/240 cells
+('1d',): selected 50/319 cells
+('1d_rm',): selected 50/265 cells
+('3d',): selected 50/136 cells
+('3d_rm',): selected 50/207 cells
+('7d',): selected 50/102 cells
+('8h',): selected 50/237 cells
+('8h_rm',): selected 50/148 cells
+('0d',): selected 50/160 cells
+('1d',): selected 50/94 cells
+('1d_rm',): selected 50/162 cells
+('3d',): selected 50/305 cells
+('3d_rm',): selected 50/191 cells
+('7d',): selected 50/190 cells
+('8h',): selected 50/154 cells
+('8h_rm',): selected 50/267 cells
+('0d',): selected 50/384 cells
+('1d',): selected 50/184 cells
+('1d_rm',): selected 50/102 cells
+('3d',): selected 50/272 cells
+('7d',): selected 22/22 cells
+('8h',): selected 50/288 cells
+('8h_rm',): selected 50/93 cells
+('0d',): selected 50/139 cells
+('1d',): selected 21/21 cells
+('1d_rm',): selected 50/56 cells
+('3d',): selected 50/150 cells
+('3d_rm',): selected 49/49 cells
+('8h',): selected 50/189 cells
+('8h_rm',): selected 49/49 cells
+('0d',): selected 50/207 cells
+('1d',): selected 50/115 cells
+('1d_rm',): selected 50/66 cells
+('3d',): selected 50/325 cells
+('3d_rm',): selected 25/25 cells
+('7d',): selected 40/40 cells
+('8h',): selected 50/299 cells
+('8h_rm',): selected 50/216 cells
+('0d',): selected 50/112 cells
+('1d',): selected 50/319 cells
+('1d_rm',): selected 50/61 cells
+('3d',): selected 50/201 cells
+('3d_rm',): selected 48/48 cells
+('7d',): selected 36/36 cells
+('8h',): selected 50/198 cells
+('8h_rm',): selected 14/14 cells
+('0d',): selected 50/86 cells
+('1d',): selected 50/70 cells
+('1d_rm',): selected 50/72 cells
+('3d',): selected 50/51 cells
+('3d_rm',): selected 16/16 cells
+('7d',): selected 49/49 cells
+('8h',): selected 50/78 cells
+('8h_rm',): selected 41/41 cells
+('0d',): selected 50/152 cells
+('1d',): selected 50/191 cells
+('1d_rm',): selected 50/173 cells
+('3d',): selected 50/132 cells
+('3d_rm',): selected 50/174 cells
+('7d',): selected 50/175 cells
+('8h',): selected 50/153 cells
+('8h_rm',): selected 50/159 cells
+('0d',): selected 24/24 cells
+('1d',): selected 50/61 cells
+('3d',): selected 50/67 cells
+('3d_rm',): selected 10/10 cells
+('8h',): selected 49/49 cells
+('8h_rm',): selected 21/21 cells
+('0d',): selected 44/44 cells
+('1d',): selected 50/155 cells
+('1d_rm',): selected 18/18 cells
+('3d',): selected 34/34 cells
+('3d_rm',): selected 36/36 cells
+('7d',): selected 18/18 cells
+('8h',): selected 50/106 cells
+('8h_rm',): selected 22/22 cells
+('0d',): selected 23/23 cells
+('1d',): selected 50/57 cells
+('1d_rm',): selected 12/12 cells
+('3d',): selected 50/82 cells
+('7d',): selected 50/79 cells
+('8h',): selected 26/26 cells
+('8h_rm',): selected 50/55 cells
+('0d',): selected 50/214 cells
+('1d',): selected 50/386 cells
+('1d_rm',): selected 50/270 cells
+('3d',): selected 50/272 cells
+('3d_rm',): selected 50/182 cells
+('7d',): selected 50/538 cells
+('8h',): selected 50/179 cells
+('8h_rm',): selected 50/419 cells
+GTF mapping: 14263/16517 unique symbols
+Completed A549_EGF_experiment1_to_experiment2: rna (50 PCs)
+Completed A549_EGF_experiment1_to_experiment2: cellnet (50 PCs)
+Completed A549_EGF_experiment2_to_experiment1: rna (50 PCs)
+Completed A549_EGF_experiment2_to_experiment1: cellnet (50 PCs)
+Completed A549_TGFB1_experiment1_to_experiment2: rna (50 PCs)
+Completed A549_TGFB1_experiment1_to_experiment2: cellnet (50 PCs)
+Completed A549_TGFB1_experiment2_to_experiment1: rna (50 PCs)
+Completed A549_TGFB1_experiment2_to_experiment1: cellnet (50 PCs)
+Completed A549_TNF_experiment1_to_experiment2: rna (50 PCs)
+Completed A549_TNF_experiment1_to_experiment2: cellnet (50 PCs)
+Completed A549_TNF_experiment2_to_experiment1: rna (50 PCs)
+Completed A549_TNF_experiment2_to_experiment1: cellnet (50 PCs)
+Completed DU145_EGF_experiment1_to_experiment2: rna (50 PCs)
+Completed DU145_EGF_experiment1_to_experiment2: cellnet (50 PCs)
+Completed DU145_EGF_experiment2_to_experiment1: rna (50 PCs)
+Completed DU145_EGF_experiment2_to_experiment1: cellnet (50 PCs)
+Completed DU145_TGFB1_experiment1_to_experiment2: rna (50 PCs)
+Completed DU145_TGFB1_experiment1_to_experiment2: cellnet (50 PCs)
+Completed DU145_TGFB1_experiment2_to_experiment1: rna (50 PCs)
+Completed DU145_TGFB1_experiment2_to_experiment1: cellnet (50 PCs)
+Completed DU145_TNF_experiment1_to_experiment2: rna (50 PCs)
+Completed DU145_TNF_experiment1_to_experiment2: cellnet (50 PCs)
+Completed DU145_TNF_experiment2_to_experiment1: rna (50 PCs)
+Completed DU145_TNF_experiment2_to_experiment1: cellnet (50 PCs)
+Completed MCF7_EGF_experiment1_to_experiment2: rna (50 PCs)
+Completed MCF7_EGF_experiment1_to_experiment2: cellnet (50 PCs)
+Completed MCF7_EGF_experiment2_to_experiment1: rna (50 PCs)
+Completed MCF7_EGF_experiment2_to_experiment1: cellnet (50 PCs)
+Completed MCF7_TNF_experiment1_to_experiment2: rna (50 PCs)
+Completed MCF7_TNF_experiment1_to_experiment2: cellnet (50 PCs)
+Completed MCF7_TNF_experiment2_to_experiment1: rna (50 PCs)
+Completed MCF7_TNF_experiment2_to_experiment1: cellnet (50 PCs)
+Completed OVCA420_EGF_experiment1_to_experiment2: rna (50 PCs)
+Completed OVCA420_EGF_experiment1_to_experiment2: cellnet (50 PCs)
+Completed OVCA420_EGF_experiment2_to_experiment1: rna (50 PCs)
+Completed OVCA420_EGF_experiment2_to_experiment1: cellnet (50 PCs)
+Completed OVCA420_TNF_experiment1_to_experiment2: rna (50 PCs)
+Completed OVCA420_TNF_experiment1_to_experiment2: cellnet (50 PCs)
+Completed OVCA420_TNF_experiment2_to_experiment1: rna (50 PCs)
+Completed OVCA420_TNF_experiment2_to_experiment1: cellnet (50 PCs)
+Completed experiment 21: lean-time/experiments/results/exp_21_other_pcs_20261215

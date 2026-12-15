@@ -1,0 +1,13 @@
+profile_row,cell_line,treatment,control_batch,time_h,machine,condition,split,NY_Label,Drug_Type,n_samples,dataset,time_label,analysis,representation,model,raw_prediction,uncertain,prediction,log_density_6,log_density_24,log_density_48
+3295,HCC70,#36@10,,24,D,HCC70|#36@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #36@10 -> HCC70,protein,gaussian,24,False,24,-1.746208893993788,0.20464445042489565,0.0009733403755549652
+3296,HCC70,#36@10,,48,D,HCC70|#36@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #36@10 -> HCC70,protein,gaussian,24,False,24,-1.6867213669592402,0.2372346188362573,0.04422619560111474
+3297,HCC70,#36@10,,6,D,HCC70|#36@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #36@10 -> HCC70,protein,gaussian,24,False,24,-1.8558133979863551,-0.0344715715813142,-0.17660196640111003
+3295,HCC70,#36@10,,24,D,HCC70|#36@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #36@10 -> HCC70,protein,kde,24,False,24,-1.4279406679705517,0.05791626356278723,-0.2576119164317645
+3296,HCC70,#36@10,,48,D,HCC70|#36@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #36@10 -> HCC70,protein,kde,24,False,24,-1.462636333814733,-0.2987787511634472,-0.7810683297212939
+3297,HCC70,#36@10,,6,D,HCC70|#36@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #36@10 -> HCC70,protein,kde,24,False,24,-1.4380148095195433,0.12414296900303334,0.04372910652348905
+3295,HCC70,#36@10,,24,D,HCC70|#36@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #36@10 -> HCC70,cellnet,gaussian,24,False,24,-1.7852237538858695,-1.1797522595612984,-1.2823808041260827
+3296,HCC70,#36@10,,48,D,HCC70|#36@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #36@10 -> HCC70,cellnet,gaussian,48,False,48,-2.0733808934692313,-1.8890344521072415,-1.7716446200182703
+3297,HCC70,#36@10,,6,D,HCC70|#36@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #36@10 -> HCC70,cellnet,gaussian,24,False,24,-1.8239139898214198,-1.1394424367735667,-1.2631150340629314
+3295,HCC70,#36@10,,24,D,HCC70|#36@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #36@10 -> HCC70,cellnet,kde,24,False,24,-1.64066765412884,-0.7488857185741113,-1.2005878893430344
+3296,HCC70,#36@10,,48,D,HCC70|#36@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #36@10 -> HCC70,cellnet,kde,24,False,24,-1.8674897727230122,-1.3703027545644488,-1.576671768368332
+3297,HCC70,#36@10,,6,D,HCC70|#36@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #36@10 -> HCC70,cellnet,kde,24,False,24,-1.6542295761658545,-0.7166671680825645,-1.123627169978875

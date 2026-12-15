@@ -1,0 +1,49 @@
+{
+  "sample_type": "treated",
+  "max_per_group": 0,
+  "samples": 13817,
+  "cell_lines": 18,
+  "proteins_loaded": 2522,
+  "balanced_accuracy_lolo": 0.6255129883742039,
+  "chance": 0.3333333333333333,
+  "null_block": "cell_line x treatment x machine",
+  "null_shuffle_within_block": {
+    "n": 50,
+    "mean": 0.33475198037624326,
+    "q95": 0.34108967443026833,
+    "p": 0.0196078431372549
+  },
+  "technical_only_balanced_accuracy": 0.3385212550926276,
+  "per_machine_balanced_accuracy": {
+    "D": 0.6325123933138798,
+    "WAE": 0.6456074793431462,
+    "WAF": 0.5739656240823119
+  },
+  "C_chosen_per_fold": {
+    "0.001": 18
+  },
+  "C_used_for_null": 0.001,
+  "confusion_rows_true_6_24_48": [
+    [
+      3198,
+      874,
+      522
+    ],
+    [
+      797,
+      2446,
+      1418
+    ],
+    [
+      321,
+      1250,
+      2991
+    ]
+  ],
+  "caveats": [
+    "Above-null accuracy shows a time signal shared across lines, not that it is biological: plate or run-order effects common to all samples of a time point are unrecorded and would give the same result.",
+    "The within-block shuffle keeps block membership but assumes samples within a block are exchangeable; unknown dependence between replicates makes the p-value approximate.",
+    "If the technical-only baseline is also above chance, time is confounded with sample handling.",
+    "Per-line accuracies rest on few samples per line and are descriptive."
+  ]
+}

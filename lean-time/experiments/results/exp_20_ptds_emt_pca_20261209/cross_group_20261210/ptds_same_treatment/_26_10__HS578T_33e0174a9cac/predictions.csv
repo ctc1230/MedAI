@@ -1,0 +1,13 @@
+profile_row,cell_line,treatment,control_batch,time_h,machine,condition,split,NY_Label,Drug_Type,n_samples,dataset,time_label,analysis,representation,model,raw_prediction,uncertain,prediction,log_density_6,log_density_24,log_density_48
+3537,HS578T,#26@10,,24,D,HS578T|#26@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #26@10 -> HS578T,protein,gaussian,24,False,24,-1.2936656140027103,-1.1218869132856693,-1.8656463054563988
+3538,HS578T,#26@10,,48,D,HS578T|#26@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #26@10 -> HS578T,protein,gaussian,24,False,24,-1.1857500100788645,-1.0149884190350786,-1.462762770094895
+3539,HS578T,#26@10,,6,D,HS578T|#26@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #26@10 -> HS578T,protein,gaussian,24,False,24,-1.5125841177313057,-1.4008341395062385,-2.2560649742662093
+3537,HS578T,#26@10,,24,D,HS578T|#26@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #26@10 -> HS578T,protein,kde,6,False,6,-0.6134693645437681,-0.711431625250663,-0.9218287897676696
+3538,HS578T,#26@10,,48,D,HS578T|#26@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #26@10 -> HS578T,protein,kde,24,False,24,-1.7912005807560605,-1.3736837419812158,-2.446447523498199
+3539,HS578T,#26@10,,6,D,HS578T|#26@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #26@10 -> HS578T,protein,kde,6,False,6,-0.4472964923399396,-0.528381295315641,-0.7015042248241206
+3537,HS578T,#26@10,,24,D,HS578T|#26@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #26@10 -> HS578T,cellnet,gaussian,24,True,uncertain,-5.307629953628887,-4.555694108328488,-6.099478416107515
+3538,HS578T,#26@10,,48,D,HS578T|#26@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #26@10 -> HS578T,cellnet,gaussian,24,False,24,-4.220248274514657,-3.768471664892434,-4.846767493192994
+3539,HS578T,#26@10,,6,D,HS578T|#26@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #26@10 -> HS578T,cellnet,gaussian,24,True,uncertain,-8.2112640563292,-7.030018961748726,-9.217010807203565
+3537,HS578T,#26@10,,24,D,HS578T|#26@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #26@10 -> HS578T,cellnet,kde,24,False,24,-4.240347007645923,-3.094867587096531,-3.7796974649457153
+3538,HS578T,#26@10,,48,D,HS578T|#26@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #26@10 -> HS578T,cellnet,kde,24,False,24,-5.37683201128187,-3.1337417834493433,-3.673731274535233
+3539,HS578T,#26@10,,6,D,HS578T|#26@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #26@10 -> HS578T,cellnet,kde,48,True,uncertain,-9.030175739186044,-5.560982158343341,-4.7478327184087785

@@ -1,0 +1,3222 @@
+[
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#32@10",
+    "holdout": "HCC1187",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#32@10",
+    "holdout": "MDA-MB-468",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#32@10",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#37@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#37@10",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#47@30",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 0,
+      "24": 0,
+      "48": 0
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#53@0.0125",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#53@0.0125",
+    "holdout": "MDA-MB-468",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#53@0.0125",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#56@10",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#58@0.1",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 0,
+      "24": 0,
+      "48": 0
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#64@10",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#64@4",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#8@10",
+    "holdout": "HCC1937",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@10+#8@10",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#21@10",
+    "holdout": "HCC1937",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 0,
+      "24": 0,
+      "48": 0
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#32@10",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#32@4",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#37@10",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#37@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#37@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#47@30",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#47@30",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#53@0.0125",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#56@10",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#56@10",
+    "holdout": "HCC38",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#56@10",
+    "holdout": "MDA-MB-468",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#58@0.1",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#58@0.1",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#64@10",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#64@4",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#64@4",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#64@4",
+    "holdout": "HCC1937",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#64@4",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#20@2.5+#64@4",
+    "holdout": "MDA-MB-453(ATCC)",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#21@10",
+    "holdout": "HCC1937",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#21@10",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#37@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#37@10",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#47@10",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#47@30",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#47@30",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#47@30",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#47@30",
+    "holdout": "MDA-MB-453(ATCC)",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#47@30",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#53@0.0125",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#56@10",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#56@10",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 0,
+      "24": 0,
+      "48": 0
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#58@0.1",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#58@0.1",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#58@0.1",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 4,
+      "48": 4
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#58@0.1",
+    "holdout": "MDA-MB-453(ATCC)",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 4,
+      "48": 4
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#58@0.1",
+    "holdout": "MDA-MB-468",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 4,
+      "48": 4
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#58@10",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#64@4",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#64@4",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#64@4",
+    "holdout": "HCC1937",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#8@10",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@0.625+#8@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@2.5+#20@10",
+    "holdout": "HCC38",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 0,
+      "24": 0,
+      "48": 0
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@2.5+#21@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@2.5+#21@10",
+    "holdout": "HCC1937",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@2.5+#37@10",
+    "holdout": "MDA-MB-453",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@2.5+#47@30",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 2,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@2.5+#47@30",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@2.5+#47@30",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@2.5+#53@0.0125",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@2.5+#53@0.0125",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@2.5+#53@0.0125",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@2.5+#53@0.0125",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@2.5+#53@0.0125",
+    "holdout": "MDA-MB-453(ATCC)",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#32@2.5+#53@0.1",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#20@10",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#20@10",
+    "holdout": "MDA-MB-453(ATCC)",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#20@10",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#20@10",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#20@30",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#21@10",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#21@10",
+    "holdout": "HCC38",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#21@10",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#21@10",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#37@0.0125",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#37@10",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#37@10",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#37@10",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#37@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#37@10",
+    "holdout": "MDA-MB-453(ATCC)",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#47@30",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#53@0.0125",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#53@0.0125",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#53@0.0125",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#53@0.0125",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#58@0.1",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#58@0.1",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#58@0.1",
+    "holdout": "MDA-MB-453(ATCC)",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#58@10",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#64@10",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#64@4",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#64@4",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#64@4",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#64@4",
+    "holdout": "MDA-MB-453(ATCC)",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#8@10",
+    "holdout": "HCC1187",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@0.5+#8@10",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#20@10",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#20@10",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#20@10",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#20@10",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#21@0.0125",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#21@10",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#32@0.0125",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#32@10",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#32@10",
+    "holdout": "MDA-MB-453(ATCC)",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#32@10",
+    "holdout": "HCC1187",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#32@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#47@30",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#47@30",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#53@0.0125",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#53@0.0125",
+    "holdout": "MDA-MB-468",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#56@0.1",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#56@10",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#56@10",
+    "holdout": "MDA-MB-453(ATCC)",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#56@10",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#56@10",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#56@10",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#58@0.1",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#58@0.1",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#64@4",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#8@10",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#8@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#33@2+#8@10",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#3@10",
+    "holdout": "DU4475",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#3@10",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#3@10",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#20@10",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#20@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#53@0.0125",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#53@0.0125",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#56@10",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#56@10",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#56@10",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#56@10",
+    "holdout": "MDA-MB-453(ATCC)",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#56@4",
+    "holdout": "MDA-MB-453",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6",
+      "24"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#58@0.1",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#58@0.1",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#64@4",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#64@4",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@30+#64@4",
+    "holdout": "MDA-MB-468",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#20@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#20@10",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#20@10",
+    "holdout": "MDA-MB-468",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#21@10",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#21@10",
+    "holdout": "HCC1937",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#21@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#21@10",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#37@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#37@10",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#37@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#53@0.0125",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#53@0.0125",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#53@0.0125",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#56@10",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 0,
+      "24": 0,
+      "48": 0
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#58@0.1",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#58@0.1",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#58@0.1",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#64@4",
+    "holdout": "HCC1937",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 1,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#64@4",
+    "holdout": "MDA-MB-453",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#8@10",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 1,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#47@7.5+#8@10",
+    "holdout": "MDA-MB-453",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#4@10",
+    "holdout": "BT20",
+    "reason": "missing target or source labels",
+    "labels": [
+      "6"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#20@10",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#20@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#21@10",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#21@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#21@10",
+    "holdout": "HCC1937",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#21@10",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#32@10",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#32@10",
+    "holdout": "HCC1187",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#32@10",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#37@10",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#37@10",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#37@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#47@30",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#47@30",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#56@10",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#56@10",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#56@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#58@0.1",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 0,
+      "24": 0,
+      "48": 0
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#8@10",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.00025+#8@10",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#20@10",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#20@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#20@10",
+    "holdout": "MDA-MB-453",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#37@10",
+    "holdout": "HCC38",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#37@10",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#37@10",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#37@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#47@30",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#47@30",
+    "holdout": "MDA-MB-468",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#56@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#56@10",
+    "holdout": "HCC38",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#56@10",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#56@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#58@0.1",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 3,
+      "48": 4
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#58@0.1",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 3,
+      "48": 4
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#58@0.1",
+    "holdout": "MDA-MB-453",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#8@10",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 4,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#8@10",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#8@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 4,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#53@0.001+#8@10",
+    "holdout": "MDA-MB-468",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 4,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#20@10",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#20@10",
+    "holdout": "HCC38",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#21@10",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 4,
+      "48": 5
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#21@10",
+    "holdout": "HCC1937",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 4,
+      "48": 5
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#21@10",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 4,
+      "48": 5
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#21@10",
+    "holdout": "MDA-MB-453",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#32@10",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#32@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#32@10",
+    "holdout": "HCC38",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#32@10",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#37@10",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#37@10",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#47@30",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 4,
+      "48": 6
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#53@0.0125",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#53@0.0125",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 4,
+      "48": 5
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#53@0.0125",
+    "holdout": "MDA-MB-453",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#8@10",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.01+#8@10",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.1+#20@10",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.1+#20@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.1+#32@10",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 4,
+      "48": 5
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.1+#32@10",
+    "holdout": "MDA-MB-453",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.1+#47@30",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.1+#47@30",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.1+#53@0.0125",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.1+#8@10",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#56@0.1+#8@10",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#21@10",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#21@10",
+    "holdout": "HCC1937",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#21@10",
+    "holdout": "HCC38",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#21@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 4,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#37@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 3,
+      "48": 4
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#37@10",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 3,
+      "48": 4
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#37@10",
+    "holdout": "MDA-MB-453",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#47@30",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#47@30",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#47@30",
+    "holdout": "HCC38",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#47@30",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#53@0.0125",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 3,
+      "48": 4
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#53@0.0125",
+    "holdout": "HCC1187",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 3,
+      "48": 4
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#53@0.0125",
+    "holdout": "MDA-MB-453",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@1+#8@10",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#20@10",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#20@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#20@10",
+    "holdout": "MDA-MB-468",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#21@10",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#21@10",
+    "holdout": "HCC1937",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#32@10",
+    "holdout": "HCC1187",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#32@10",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#37@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#37@10",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#47@30",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 4
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#47@30",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#47@30",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#56@10",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#8@10",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#8@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#64@4+#8@10",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#32@10",
+    "holdout": "HCC1395",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#32@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#47@30",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#47@30",
+    "holdout": "MDA-MB-468",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#47@30",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#53@0.0125",
+    "holdout": "HCC1937",
+    "reason": "missing target or source labels",
+    "labels": [
+      "24",
+      "48"
+    ]
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#53@0.0125",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#53@0.0125",
+    "holdout": "HCC1187",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#56@10",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#56@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#56@10",
+    "holdout": "MDA-MB-436",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#56@10",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#64@4",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 4,
+      "48": 5
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#64@4",
+    "holdout": "HCC38",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 4,
+      "48": 5
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#64@4",
+    "holdout": "MDA-MB-231",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 4,
+      "48": 5
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#64@4",
+    "holdout": "MDA-MB-453",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@10+#8@10",
+    "holdout": "HCC1937",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 0,
+      "24": 0,
+      "48": 0
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#20@10",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#20@10",
+    "holdout": "BT549",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#20@10",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#20@10",
+    "holdout": "HCC70",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 3,
+      "24": 3,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#32@10",
+    "holdout": "HCC1806",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#32@10",
+    "holdout": "HCC38",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#32@10",
+    "holdout": "T47D",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#37@10",
+    "holdout": "BT20",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#37@10",
+    "holdout": "HCC38",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#47@30",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#47@30",
+    "holdout": "HS578T",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 3
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#47@30",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#56@10",
+    "holdout": "HCC1143",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 0,
+      "24": 0,
+      "48": 0
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#58@0.1",
+    "holdout": "HCC1187",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 2,
+      "24": 2,
+      "48": 2
+    }
+  },
+  {
+    "suite": "ptds_same_treatment",
+    "fixed": "#69@2.5+#58@0.1",
+    "holdout": "MCF7",
+    "reason": "fewer than four reference profiles per class",
+    "reference_counts": {
+      "6": 1,
+      "24": 1,
+      "48": 1
+    }
+  }
+]

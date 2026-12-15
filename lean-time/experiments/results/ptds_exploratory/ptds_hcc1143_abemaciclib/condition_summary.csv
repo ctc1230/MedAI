@@ -1,0 +1,4 @@
+Cell_Line,Drug_Type,Pert_ID1,Pert_Does1,Pert_ID2,Pert_Does2,drug_name_1,drug_name_2,comparison,samples_earlier,samples_later,proteins_with_both_means,proteins_tested,significant,increased,decreased,median_log2_change
+HCC1143,single,#10,10.0,,0.0,Abemaciclib,,6-24,3,3,3472,2783,0,0,0,-0.018022093739275213
+HCC1143,single,#10,10.0,,0.0,Abemaciclib,,6-48,3,3,3150,2318,0,0,0,-0.1010752411269138
+HCC1143,single,#10,10.0,,0.0,Abemaciclib,,24-48,3,3,3133,2337,0,0,0,-0.08701447576573962

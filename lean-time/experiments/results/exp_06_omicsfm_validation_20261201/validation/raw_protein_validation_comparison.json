@@ -1,0 +1,84 @@
+{
+  "comparison": "Same treated PTDS condition split, fixed logistic-regression C=1, train-only feature scaling; OmicsFM one sampled pass",
+  "omicsfm_validation_balanced_accuracy": 0.45681676633110796,
+  "models": [
+    {
+      "features": "proteins_with_mask",
+      "train_n": 4782,
+      "validation_n": 612,
+      "classifier_C": 1.0,
+      "accuracy": 0.8545751633986928,
+      "balanced_accuracy": 0.8537228760907701,
+      "log_loss": 0.6264318059114761,
+      "confusion": [
+        [
+          193,
+          18,
+          1
+        ],
+        [
+          25,
+          150,
+          26
+        ],
+        [
+          3,
+          16,
+          180
+        ]
+      ]
+    },
+    {
+      "features": "proteins_no_mask",
+      "train_n": 4782,
+      "validation_n": 612,
+      "classifier_C": 1.0,
+      "accuracy": 0.8545751633986928,
+      "balanced_accuracy": 0.8540697794174413,
+      "log_loss": 0.5113931128105716,
+      "confusion": [
+        [
+          188,
+          21,
+          3
+        ],
+        [
+          20,
+          160,
+          21
+        ],
+        [
+          5,
+          19,
+          175
+        ]
+      ]
+    },
+    {
+      "features": "instrument_and_cell_line",
+      "train_n": 4782,
+      "validation_n": 612,
+      "classifier_C": 1.0,
+      "accuracy": 0.3480392156862745,
+      "balanced_accuracy": 0.3438243974967299,
+      "log_loss": 1.09704726143651,
+      "confusion": [
+        [
+          114,
+          75,
+          23
+        ],
+        [
+          103,
+          75,
+          23
+        ],
+        [
+          101,
+          74,
+          24
+        ]
+      ]
+    }
+  ]
+}

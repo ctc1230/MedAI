@@ -1,0 +1,135 @@
+('0d',): selected 100/985 cells
+('1d',): selected 100/1651 cells
+('1d_rm',): selected 100/1545 cells
+('3d',): selected 100/1490 cells
+('3d_rm',): selected 100/2204 cells
+('7d',): selected 100/1833 cells
+('8h',): selected 100/757 cells
+('8h_rm',): selected 100/1970 cells
+('0d',): selected 100/577 cells
+('1d',): selected 100/788 cells
+('1d_rm',): selected 100/155 cells
+('3d',): selected 100/754 cells
+('3d_rm',): selected 42/42 cells
+('7d',): selected 100/129 cells
+('8h',): selected 100/885 cells
+('8h_rm',): selected 100/238 cells
+('0d',): selected 100/1267 cells
+('1d',): selected 100/1955 cells
+('1d_rm',): selected 100/1544 cells
+('3d',): selected 100/1912 cells
+('3d_rm',): selected 100/1501 cells
+('7d',): selected 100/1669 cells
+('8h',): selected 100/1659 cells
+('8h_rm',): selected 100/1404 cells
+('0d',): selected 100/343 cells
+('1d',): selected 100/548 cells
+('1d_rm',): selected 100/776 cells
+('3d',): selected 100/694 cells
+('3d_rm',): selected 100/506 cells
+('7d',): selected 100/748 cells
+('8h',): selected 100/471 cells
+('8h_rm',): selected 100/577 cells
+('0d',): selected 100/249 cells
+('1d',): selected 100/538 cells
+('1d_rm',): selected 100/395 cells
+('3d',): selected 100/426 cells
+('3d_rm',): selected 100/160 cells
+('7d',): selected 100/335 cells
+('8h',): selected 100/464 cells
+('8h_rm',): selected 100/286 cells
+('0d',): selected 100/464 cells
+('1d',): selected 100/634 cells
+('1d_rm',): selected 100/486 cells
+('3d',): selected 100/645 cells
+('3d_rm',): selected 100/400 cells
+('7d',): selected 100/708 cells
+('8h',): selected 100/427 cells
+('8h_rm',): selected 100/408 cells
+('0d',): selected 100/400 cells
+('1d',): selected 100/413 cells
+('1d_rm',): selected 100/427 cells
+('3d',): selected 100/441 cells
+('3d_rm',): selected 100/398 cells
+('7d',): selected 100/292 cells
+('8h',): selected 100/391 cells
+('8h_rm',): selected 100/415 cells
+('0d',): selected 100/523 cells
+('1d',): selected 100/205 cells
+('1d_rm',): selected 100/158 cells
+('3d',): selected 100/422 cells
+('3d_rm',): selected 49/49 cells
+('7d',): selected 22/22 cells
+('8h',): selected 100/477 cells
+('8h_rm',): selected 100/142 cells
+('0d',): selected 100/319 cells
+('1d',): selected 100/434 cells
+('1d_rm',): selected 100/127 cells
+('3d',): selected 100/526 cells
+('3d_rm',): selected 73/73 cells
+('7d',): selected 76/76 cells
+('8h',): selected 100/497 cells
+('8h_rm',): selected 100/230 cells
+('0d',): selected 100/238 cells
+('1d',): selected 100/261 cells
+('1d_rm',): selected 100/245 cells
+('3d',): selected 100/183 cells
+('3d_rm',): selected 100/190 cells
+('7d',): selected 100/224 cells
+('8h',): selected 100/231 cells
+('8h_rm',): selected 100/200 cells
+('0d',): selected 68/68 cells
+('1d',): selected 100/216 cells
+('1d_rm',): selected 18/18 cells
+('3d',): selected 100/101 cells
+('3d_rm',): selected 46/46 cells
+('7d',): selected 18/18 cells
+('8h',): selected 100/155 cells
+('8h_rm',): selected 43/43 cells
+('0d',): selected 100/237 cells
+('1d',): selected 100/443 cells
+('1d_rm',): selected 100/282 cells
+('3d',): selected 100/354 cells
+('3d_rm',): selected 100/182 cells
+('7d',): selected 100/617 cells
+('8h',): selected 100/205 cells
+('8h_rm',): selected 100/474 cells
+GTF mapping: 14263/16517 unique symbols
+first batch: embeddings (4, 768), mapping 14230/16517
+EGF_holdout_A549 cellnet: balanced accuracy 0.176
+EGF_holdout_A549 rna: balanced accuracy 0.182
+EGF_holdout_A549 technical: balanced accuracy 0.140
+EGF_holdout_DU145 cellnet: balanced accuracy 0.131
+EGF_holdout_DU145 rna: balanced accuracy 0.155
+EGF_holdout_DU145 technical: balanced accuracy 0.165
+EGF_holdout_MCF7 cellnet: balanced accuracy 0.134
+EGF_holdout_MCF7 rna: balanced accuracy 0.161
+EGF_holdout_MCF7 technical: balanced accuracy 0.161
+EGF_holdout_OVCA420 cellnet: balanced accuracy 0.143
+EGF_holdout_OVCA420 rna: balanced accuracy 0.158
+EGF_holdout_OVCA420 technical: balanced accuracy 0.135
+TGFB1_holdout_A549 cellnet: balanced accuracy 0.308
+TGFB1_holdout_A549 rna: balanced accuracy 0.415
+TGFB1_holdout_A549 technical: balanced accuracy 0.170
+TGFB1_holdout_DU145 cellnet: balanced accuracy 0.154
+TGFB1_holdout_DU145 rna: balanced accuracy 0.289
+TGFB1_holdout_DU145 technical: balanced accuracy 0.163
+TGFB1_holdout_MCF7 cellnet: balanced accuracy 0.144
+TGFB1_holdout_MCF7 rna: balanced accuracy 0.144
+TGFB1_holdout_MCF7 technical: balanced accuracy 0.129
+TGFB1_holdout_OVCA420 cellnet: balanced accuracy 0.133
+TGFB1_holdout_OVCA420 rna: balanced accuracy 0.310
+TGFB1_holdout_OVCA420 technical: balanced accuracy 0.120
+TNF_holdout_A549 cellnet: balanced accuracy 0.219
+TNF_holdout_A549 rna: balanced accuracy 0.304
+TNF_holdout_A549 technical: balanced accuracy 0.134
+TNF_holdout_DU145 cellnet: balanced accuracy 0.198
+TNF_holdout_DU145 rna: balanced accuracy 0.175
+TNF_holdout_DU145 technical: balanced accuracy 0.140
+TNF_holdout_MCF7 cellnet: balanced accuracy 0.129
+TNF_holdout_MCF7 rna: balanced accuracy 0.209
+TNF_holdout_MCF7 technical: balanced accuracy 0.144
+TNF_holdout_OVCA420 cellnet: balanced accuracy 0.220
+TNF_holdout_OVCA420 rna: balanced accuracy 0.228
+TNF_holdout_OVCA420 technical: balanced accuracy 0.146
+Results: lean-time/experiments/results/exp_15_cellnet_emt_20261208

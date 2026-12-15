@@ -1,0 +1,11 @@
+{
+  "checkpoint_sha256": "24d8ff13accde57846018f01c5db86c548004b64a36d553f9707651d02458e57",
+  "cache_sha256": "4dd78c33dda5ff4fa5097416f96b7508ac537cbfadf1b45274aad6ad99520c7b",
+  "prior_embeddings_sha256": "8824de0852c7c53c0b2231f3e2a493706dff948d10f13a5cb2eae8bc8160cffc",
+  "seed_test": 0,
+  "batch_size_test": 8,
+  "work_dir": "lean-time/experiments/results/exp_00_to_05_latent_vae_20261201/work_single",
+  "prior_embeddings": "lean-time/experiments/results/exp_06_omicsfm_validation_20261201/validation/embeddings.npz",
+  "ptds_dir": "lean-time/experiments/results/exp_16_cellnet_ptds_20261208",
+  "note": "Train/validation use experiment 06 seed-0 embeddings; test encoded separately seed 0. Single sampled pass, max 1024 features; test binning row positions restart."
+}

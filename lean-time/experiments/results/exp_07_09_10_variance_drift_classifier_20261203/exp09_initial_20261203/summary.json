@@ -1,0 +1,52 @@
+{
+  "control_samples": 730,
+  "cell_lines": 18,
+  "proteins": 2522,
+  "control_batches": [
+    "single"
+  ],
+  "samples_with_biorep_label": 0,
+  "min_observations_per_time_and_block": 2,
+  "bootstrap_cell_lines": 1000,
+  "seed": 0,
+  "converted": "lean-time/experiments/results/latent-vae-20261201-0454/converted",
+  "work_dir": "lean-time/experiments/results/latent-vae-20261201-0454/work_single",
+  "comparison_summary": [
+    {
+      "early_h": 6,
+      "late_h": 24,
+      "lines_with_matched_blocks": 18,
+      "proteins_with_at_least_3_lines": 2522,
+      "rms_of_mean_change_z": 0.13484420533613647,
+      "median_line_rms_change_z": 0.4292985174788658
+    },
+    {
+      "early_h": 24,
+      "late_h": 48,
+      "lines_with_matched_blocks": 18,
+      "proteins_with_at_least_3_lines": 2522,
+      "rms_of_mean_change_z": 0.12832892041207655,
+      "median_line_rms_change_z": 0.3857476599266061
+    },
+    {
+      "early_h": 6,
+      "late_h": 48,
+      "lines_with_matched_blocks": 18,
+      "proteins_with_at_least_3_lines": 2522,
+      "rms_of_mean_change_z": 0.16773511430408528,
+      "median_line_rms_change_z": 0.4546653526215828
+    }
+  ],
+  "limitations": [
+    "Observational snapshots: changes are not individual-cell trajectories or proof of intrinsic dynamics.",
+    "Matching controls for line, instrument and control batch only; plate and run order are unavailable.",
+    "Independence of samples and groups is unknown; inspect the number of recorded BioRep labels.",
+    "Bootstrap resamples cell lines, not measurements; intervals omit within-line measurement uncertainty.",
+    "Intervals are descriptive, not hypothesis tests or multiple-testing-adjusted discoveries.",
+    "RMS changes are nonnegative and include measurement noise; no statistical noise floor is estimated.",
+    "Within-group sample spread is descriptive, not a significance threshold or the uncertainty of a mean.",
+    "Matched instrument/batch contrasts are equally weighted within each cell line.",
+    "Values are step-1 per-sample centered and protein-scaled; global abundance shifts are removed.",
+    "Protein coverage differs between comparisons and cell lines."
+  ]
+}

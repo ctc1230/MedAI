@@ -1,0 +1,617 @@
+dataset,analysis,representation,model,time_label,test_n,forced_correct,forced_recall,uncertain,accepted_correct,accepted_wrong
+PTDS,PTDS BT20 train-to-test,cellnet,gaussian,24,6,4,0.6666666666666666,0,4,2
+PTDS,PTDS BT20 train-to-test,cellnet,gaussian,48,6,0,0.0,0,0,6
+PTDS,PTDS BT20 train-to-test,cellnet,gaussian,6,6,2,0.3333333333333333,0,2,4
+PTDS,PTDS BT20 train-to-test,cellnet,kde,24,6,4,0.6666666666666666,0,4,2
+PTDS,PTDS BT20 train-to-test,cellnet,kde,48,6,2,0.3333333333333333,0,2,4
+PTDS,PTDS BT20 train-to-test,cellnet,kde,6,6,4,0.6666666666666666,0,4,2
+PTDS,PTDS BT20 train-to-test,protein,gaussian,24,6,6,1.0,0,6,0
+PTDS,PTDS BT20 train-to-test,protein,gaussian,48,6,3,0.5,0,3,3
+PTDS,PTDS BT20 train-to-test,protein,gaussian,6,6,1,0.16666666666666666,0,1,5
+PTDS,PTDS BT20 train-to-test,protein,kde,24,6,5,0.8333333333333334,0,5,1
+PTDS,PTDS BT20 train-to-test,protein,kde,48,6,3,0.5,0,3,3
+PTDS,PTDS BT20 train-to-test,protein,kde,6,6,5,0.8333333333333334,0,5,1
+PTDS,PTDS BT549 train-to-test,cellnet,gaussian,24,8,6,0.75,0,6,2
+PTDS,PTDS BT549 train-to-test,cellnet,gaussian,48,8,1,0.125,0,1,7
+PTDS,PTDS BT549 train-to-test,cellnet,gaussian,6,8,3,0.375,0,3,5
+PTDS,PTDS BT549 train-to-test,cellnet,kde,24,8,3,0.375,0,3,5
+PTDS,PTDS BT549 train-to-test,cellnet,kde,48,8,0,0.0,0,0,8
+PTDS,PTDS BT549 train-to-test,cellnet,kde,6,8,3,0.375,0,3,5
+PTDS,PTDS BT549 train-to-test,protein,gaussian,24,8,3,0.375,0,3,5
+PTDS,PTDS BT549 train-to-test,protein,gaussian,48,8,1,0.125,0,1,7
+PTDS,PTDS BT549 train-to-test,protein,gaussian,6,8,7,0.875,0,7,1
+PTDS,PTDS BT549 train-to-test,protein,kde,24,8,2,0.25,0,2,6
+PTDS,PTDS BT549 train-to-test,protein,kde,48,8,0,0.0,0,0,8
+PTDS,PTDS BT549 train-to-test,protein,kde,6,8,8,1.0,0,8,0
+PTDS,PTDS DU4475 train-to-test,cellnet,gaussian,24,6,1,0.16666666666666666,0,1,5
+PTDS,PTDS DU4475 train-to-test,cellnet,gaussian,48,5,4,0.8,0,4,1
+PTDS,PTDS DU4475 train-to-test,cellnet,gaussian,6,7,3,0.42857142857142855,1,3,3
+PTDS,PTDS DU4475 train-to-test,cellnet,kde,24,6,2,0.3333333333333333,0,2,4
+PTDS,PTDS DU4475 train-to-test,cellnet,kde,48,5,2,0.4,0,2,3
+PTDS,PTDS DU4475 train-to-test,cellnet,kde,6,7,4,0.5714285714285714,0,4,3
+PTDS,PTDS DU4475 train-to-test,protein,gaussian,24,6,1,0.16666666666666666,0,1,5
+PTDS,PTDS DU4475 train-to-test,protein,gaussian,48,5,5,1.0,0,5,0
+PTDS,PTDS DU4475 train-to-test,protein,gaussian,6,7,3,0.42857142857142855,1,3,3
+PTDS,PTDS DU4475 train-to-test,protein,kde,24,6,1,0.16666666666666666,0,1,5
+PTDS,PTDS DU4475 train-to-test,protein,kde,48,5,4,0.8,0,4,1
+PTDS,PTDS DU4475 train-to-test,protein,kde,6,7,4,0.5714285714285714,1,4,2
+PTDS,PTDS HCC1143 train-to-test,cellnet,gaussian,24,9,9,1.0,0,9,0
+PTDS,PTDS HCC1143 train-to-test,cellnet,gaussian,48,9,1,0.1111111111111111,0,1,8
+PTDS,PTDS HCC1143 train-to-test,cellnet,gaussian,6,9,3,0.3333333333333333,0,3,6
+PTDS,PTDS HCC1143 train-to-test,cellnet,kde,24,9,8,0.8888888888888888,0,8,1
+PTDS,PTDS HCC1143 train-to-test,cellnet,kde,48,9,1,0.1111111111111111,0,1,8
+PTDS,PTDS HCC1143 train-to-test,cellnet,kde,6,9,2,0.2222222222222222,0,2,7
+PTDS,PTDS HCC1143 train-to-test,protein,gaussian,24,9,9,1.0,0,9,0
+PTDS,PTDS HCC1143 train-to-test,protein,gaussian,48,9,1,0.1111111111111111,0,1,8
+PTDS,PTDS HCC1143 train-to-test,protein,gaussian,6,9,3,0.3333333333333333,0,3,6
+PTDS,PTDS HCC1143 train-to-test,protein,kde,24,9,7,0.7777777777777778,0,7,2
+PTDS,PTDS HCC1143 train-to-test,protein,kde,48,9,3,0.3333333333333333,0,3,6
+PTDS,PTDS HCC1143 train-to-test,protein,kde,6,9,3,0.3333333333333333,0,3,6
+PTDS,PTDS HCC1187 train-to-test,cellnet,gaussian,24,14,2,0.14285714285714285,1,2,11
+PTDS,PTDS HCC1187 train-to-test,cellnet,gaussian,48,14,6,0.42857142857142855,1,6,7
+PTDS,PTDS HCC1187 train-to-test,cellnet,gaussian,6,14,9,0.6428571428571429,1,8,5
+PTDS,PTDS HCC1187 train-to-test,cellnet,kde,24,14,4,0.2857142857142857,1,4,9
+PTDS,PTDS HCC1187 train-to-test,cellnet,kde,48,14,5,0.35714285714285715,0,5,9
+PTDS,PTDS HCC1187 train-to-test,cellnet,kde,6,14,8,0.5714285714285714,0,8,6
+PTDS,PTDS HCC1187 train-to-test,protein,gaussian,24,14,8,0.5714285714285714,1,8,5
+PTDS,PTDS HCC1187 train-to-test,protein,gaussian,48,14,4,0.2857142857142857,1,4,9
+PTDS,PTDS HCC1187 train-to-test,protein,gaussian,6,14,9,0.6428571428571429,1,8,5
+PTDS,PTDS HCC1187 train-to-test,protein,kde,24,14,6,0.42857142857142855,0,6,8
+PTDS,PTDS HCC1187 train-to-test,protein,kde,48,14,7,0.5,0,7,7
+PTDS,PTDS HCC1187 train-to-test,protein,kde,6,14,10,0.7142857142857143,0,10,4
+PTDS,PTDS HCC1395 train-to-test,cellnet,gaussian,24,19,15,0.7894736842105263,0,15,4
+PTDS,PTDS HCC1395 train-to-test,cellnet,gaussian,48,19,4,0.21052631578947367,0,4,15
+PTDS,PTDS HCC1395 train-to-test,cellnet,gaussian,6,20,2,0.1,3,2,15
+PTDS,PTDS HCC1395 train-to-test,cellnet,kde,24,19,5,0.2631578947368421,0,5,14
+PTDS,PTDS HCC1395 train-to-test,cellnet,kde,48,19,4,0.21052631578947367,0,4,15
+PTDS,PTDS HCC1395 train-to-test,cellnet,kde,6,20,9,0.45,2,8,10
+PTDS,PTDS HCC1395 train-to-test,protein,gaussian,24,19,19,1.0,0,19,0
+PTDS,PTDS HCC1395 train-to-test,protein,gaussian,48,19,0,0.0,0,0,19
+PTDS,PTDS HCC1395 train-to-test,protein,gaussian,6,20,2,0.1,2,0,18
+PTDS,PTDS HCC1395 train-to-test,protein,kde,24,19,8,0.42105263157894735,0,8,11
+PTDS,PTDS HCC1395 train-to-test,protein,kde,48,19,2,0.10526315789473684,0,2,17
+PTDS,PTDS HCC1395 train-to-test,protein,kde,6,20,10,0.5,2,9,9
+PTDS,PTDS HCC1806 train-to-test,cellnet,gaussian,24,23,16,0.6956521739130435,0,16,7
+PTDS,PTDS HCC1806 train-to-test,cellnet,gaussian,48,19,4,0.21052631578947367,0,4,15
+PTDS,PTDS HCC1806 train-to-test,cellnet,gaussian,6,23,6,0.2608695652173913,0,6,17
+PTDS,PTDS HCC1806 train-to-test,cellnet,kde,24,23,6,0.2608695652173913,0,6,17
+PTDS,PTDS HCC1806 train-to-test,cellnet,kde,48,19,4,0.21052631578947367,0,4,15
+PTDS,PTDS HCC1806 train-to-test,cellnet,kde,6,23,18,0.782608695652174,0,18,5
+PTDS,PTDS HCC1806 train-to-test,protein,gaussian,24,23,0,0.0,0,0,23
+PTDS,PTDS HCC1806 train-to-test,protein,gaussian,48,19,3,0.15789473684210525,0,3,16
+PTDS,PTDS HCC1806 train-to-test,protein,gaussian,6,23,20,0.8695652173913043,0,20,3
+PTDS,PTDS HCC1806 train-to-test,protein,kde,24,23,3,0.13043478260869565,0,3,20
+PTDS,PTDS HCC1806 train-to-test,protein,kde,48,19,7,0.3684210526315789,0,7,12
+PTDS,PTDS HCC1806 train-to-test,protein,kde,6,23,20,0.8695652173913043,0,20,3
+PTDS,PTDS HCC1937 train-to-test,cellnet,gaussian,24,13,9,0.6923076923076923,1,9,3
+PTDS,PTDS HCC1937 train-to-test,cellnet,gaussian,48,14,2,0.14285714285714285,1,2,11
+PTDS,PTDS HCC1937 train-to-test,cellnet,gaussian,6,13,1,0.07692307692307693,0,1,12
+PTDS,PTDS HCC1937 train-to-test,cellnet,kde,24,13,7,0.5384615384615384,1,7,5
+PTDS,PTDS HCC1937 train-to-test,cellnet,kde,48,14,4,0.2857142857142857,1,4,9
+PTDS,PTDS HCC1937 train-to-test,cellnet,kde,6,13,1,0.07692307692307693,1,1,11
+PTDS,PTDS HCC1937 train-to-test,protein,gaussian,24,13,11,0.8461538461538461,0,11,2
+PTDS,PTDS HCC1937 train-to-test,protein,gaussian,48,14,1,0.07142857142857142,1,1,12
+PTDS,PTDS HCC1937 train-to-test,protein,gaussian,6,13,0,0.0,0,0,13
+PTDS,PTDS HCC1937 train-to-test,protein,kde,24,13,9,0.6923076923076923,0,9,4
+PTDS,PTDS HCC1937 train-to-test,protein,kde,48,14,7,0.5,1,7,6
+PTDS,PTDS HCC1937 train-to-test,protein,kde,6,13,1,0.07692307692307693,0,1,12
+PTDS,PTDS HCC38 train-to-test,cellnet,gaussian,24,9,1,0.1111111111111111,0,1,8
+PTDS,PTDS HCC38 train-to-test,cellnet,gaussian,48,9,2,0.2222222222222222,0,2,7
+PTDS,PTDS HCC38 train-to-test,cellnet,gaussian,6,9,9,1.0,0,9,0
+PTDS,PTDS HCC38 train-to-test,cellnet,kde,24,9,0,0.0,0,0,9
+PTDS,PTDS HCC38 train-to-test,cellnet,kde,48,9,1,0.1111111111111111,1,0,8
+PTDS,PTDS HCC38 train-to-test,cellnet,kde,6,9,9,1.0,0,9,0
+PTDS,PTDS HCC38 train-to-test,protein,gaussian,24,9,1,0.1111111111111111,0,1,8
+PTDS,PTDS HCC38 train-to-test,protein,gaussian,48,9,1,0.1111111111111111,0,1,8
+PTDS,PTDS HCC38 train-to-test,protein,gaussian,6,9,9,1.0,0,9,0
+PTDS,PTDS HCC38 train-to-test,protein,kde,24,9,0,0.0,0,0,9
+PTDS,PTDS HCC38 train-to-test,protein,kde,48,9,2,0.2222222222222222,0,2,7
+PTDS,PTDS HCC38 train-to-test,protein,kde,6,9,9,1.0,0,9,0
+PTDS,PTDS HCC70 train-to-test,cellnet,gaussian,24,11,9,0.8181818181818182,0,9,2
+PTDS,PTDS HCC70 train-to-test,cellnet,gaussian,48,11,3,0.2727272727272727,0,3,8
+PTDS,PTDS HCC70 train-to-test,cellnet,gaussian,6,14,5,0.35714285714285715,0,5,9
+PTDS,PTDS HCC70 train-to-test,cellnet,kde,24,11,8,0.7272727272727273,0,8,3
+PTDS,PTDS HCC70 train-to-test,cellnet,kde,48,11,2,0.18181818181818182,0,2,9
+PTDS,PTDS HCC70 train-to-test,cellnet,kde,6,14,7,0.5,0,7,7
+PTDS,PTDS HCC70 train-to-test,protein,gaussian,24,11,5,0.45454545454545453,0,5,6
+PTDS,PTDS HCC70 train-to-test,protein,gaussian,48,11,0,0.0,0,0,11
+PTDS,PTDS HCC70 train-to-test,protein,gaussian,6,14,10,0.7142857142857143,0,10,4
+PTDS,PTDS HCC70 train-to-test,protein,kde,24,11,4,0.36363636363636365,0,4,7
+PTDS,PTDS HCC70 train-to-test,protein,kde,48,11,0,0.0,0,0,11
+PTDS,PTDS HCC70 train-to-test,protein,kde,6,14,13,0.9285714285714286,0,13,1
+PTDS,PTDS HS578T train-to-test,cellnet,gaussian,24,15,11,0.7333333333333333,1,11,3
+PTDS,PTDS HS578T train-to-test,cellnet,gaussian,48,15,5,0.3333333333333333,1,4,10
+PTDS,PTDS HS578T train-to-test,cellnet,gaussian,6,15,5,0.3333333333333333,0,5,10
+PTDS,PTDS HS578T train-to-test,cellnet,kde,24,15,12,0.8,1,11,3
+PTDS,PTDS HS578T train-to-test,cellnet,kde,48,15,4,0.26666666666666666,2,3,10
+PTDS,PTDS HS578T train-to-test,cellnet,kde,6,15,6,0.4,0,6,9
+PTDS,PTDS HS578T train-to-test,protein,gaussian,24,15,1,0.06666666666666667,1,0,14
+PTDS,PTDS HS578T train-to-test,protein,gaussian,48,15,4,0.26666666666666666,1,4,10
+PTDS,PTDS HS578T train-to-test,protein,gaussian,6,15,13,0.8666666666666667,0,13,2
+PTDS,PTDS HS578T train-to-test,protein,kde,24,15,13,0.8666666666666667,0,13,2
+PTDS,PTDS HS578T train-to-test,protein,kde,48,15,4,0.26666666666666666,1,3,11
+PTDS,PTDS HS578T train-to-test,protein,kde,6,15,9,0.6,0,9,6
+PTDS,PTDS MCF7 train-to-test,cellnet,gaussian,24,11,11,1.0,0,11,0
+PTDS,PTDS MCF7 train-to-test,cellnet,gaussian,48,11,3,0.2727272727272727,0,3,8
+PTDS,PTDS MCF7 train-to-test,cellnet,gaussian,6,11,0,0.0,0,0,11
+PTDS,PTDS MCF7 train-to-test,cellnet,kde,24,11,5,0.45454545454545453,0,5,6
+PTDS,PTDS MCF7 train-to-test,cellnet,kde,48,11,4,0.36363636363636365,0,4,7
+PTDS,PTDS MCF7 train-to-test,cellnet,kde,6,11,0,0.0,1,0,10
+PTDS,PTDS MCF7 train-to-test,protein,gaussian,24,11,11,1.0,0,11,0
+PTDS,PTDS MCF7 train-to-test,protein,gaussian,48,11,2,0.18181818181818182,0,2,9
+PTDS,PTDS MCF7 train-to-test,protein,gaussian,6,11,0,0.0,1,0,10
+PTDS,PTDS MCF7 train-to-test,protein,kde,24,11,11,1.0,0,11,0
+PTDS,PTDS MCF7 train-to-test,protein,kde,48,11,0,0.0,0,0,11
+PTDS,PTDS MCF7 train-to-test,protein,kde,6,11,1,0.09090909090909091,1,1,9
+PTDS,PTDS MDA-MB-231 train-to-test,cellnet,gaussian,24,8,6,0.75,0,6,2
+PTDS,PTDS MDA-MB-231 train-to-test,cellnet,gaussian,48,8,2,0.25,2,2,4
+PTDS,PTDS MDA-MB-231 train-to-test,cellnet,gaussian,6,8,1,0.125,0,1,7
+PTDS,PTDS MDA-MB-231 train-to-test,cellnet,kde,24,8,6,0.75,0,6,2
+PTDS,PTDS MDA-MB-231 train-to-test,cellnet,kde,48,8,2,0.25,2,2,4
+PTDS,PTDS MDA-MB-231 train-to-test,cellnet,kde,6,8,1,0.125,0,1,7
+PTDS,PTDS MDA-MB-231 train-to-test,protein,gaussian,24,8,8,1.0,0,8,0
+PTDS,PTDS MDA-MB-231 train-to-test,protein,gaussian,48,8,0,0.0,1,0,7
+PTDS,PTDS MDA-MB-231 train-to-test,protein,gaussian,6,8,0,0.0,0,0,8
+PTDS,PTDS MDA-MB-231 train-to-test,protein,kde,24,8,7,0.875,0,7,1
+PTDS,PTDS MDA-MB-231 train-to-test,protein,kde,48,8,3,0.375,0,3,5
+PTDS,PTDS MDA-MB-231 train-to-test,protein,kde,6,8,0,0.0,0,0,8
+PTDS,PTDS MDA-MB-436 train-to-test,cellnet,gaussian,24,8,2,0.25,0,2,6
+PTDS,PTDS MDA-MB-436 train-to-test,cellnet,gaussian,48,8,3,0.375,0,3,5
+PTDS,PTDS MDA-MB-436 train-to-test,cellnet,gaussian,6,8,5,0.625,0,5,3
+PTDS,PTDS MDA-MB-436 train-to-test,cellnet,kde,24,8,4,0.5,1,3,4
+PTDS,PTDS MDA-MB-436 train-to-test,cellnet,kde,48,8,2,0.25,0,2,6
+PTDS,PTDS MDA-MB-436 train-to-test,cellnet,kde,6,8,3,0.375,0,3,5
+PTDS,PTDS MDA-MB-436 train-to-test,protein,gaussian,24,8,4,0.5,0,4,4
+PTDS,PTDS MDA-MB-436 train-to-test,protein,gaussian,48,8,1,0.125,0,1,7
+PTDS,PTDS MDA-MB-436 train-to-test,protein,gaussian,6,8,4,0.5,0,4,4
+PTDS,PTDS MDA-MB-436 train-to-test,protein,kde,24,8,8,1.0,0,8,0
+PTDS,PTDS MDA-MB-436 train-to-test,protein,kde,48,8,1,0.125,1,0,7
+PTDS,PTDS MDA-MB-436 train-to-test,protein,kde,6,8,4,0.5,1,4,3
+PTDS,PTDS MDA-MB-453 train-to-test,cellnet,gaussian,24,11,9,0.8181818181818182,0,9,2
+PTDS,PTDS MDA-MB-453 train-to-test,cellnet,gaussian,48,11,0,0.0,0,0,11
+PTDS,PTDS MDA-MB-453 train-to-test,cellnet,gaussian,6,9,2,0.2222222222222222,0,2,7
+PTDS,PTDS MDA-MB-453 train-to-test,cellnet,kde,24,11,5,0.45454545454545453,0,5,6
+PTDS,PTDS MDA-MB-453 train-to-test,cellnet,kde,48,11,7,0.6363636363636364,0,7,4
+PTDS,PTDS MDA-MB-453 train-to-test,cellnet,kde,6,9,2,0.2222222222222222,0,2,7
+PTDS,PTDS MDA-MB-453 train-to-test,protein,gaussian,24,11,0,0.0,0,0,11
+PTDS,PTDS MDA-MB-453 train-to-test,protein,gaussian,48,11,0,0.0,0,0,11
+PTDS,PTDS MDA-MB-453 train-to-test,protein,gaussian,6,9,9,1.0,0,9,0
+PTDS,PTDS MDA-MB-453 train-to-test,protein,kde,24,11,6,0.5454545454545454,0,6,5
+PTDS,PTDS MDA-MB-453 train-to-test,protein,kde,48,11,8,0.7272727272727273,0,8,3
+PTDS,PTDS MDA-MB-453 train-to-test,protein,kde,6,9,1,0.1111111111111111,0,1,8
+PTDS,PTDS MDA-MB-453(ATCC) train-to-test,cellnet,gaussian,24,9,3,0.3333333333333333,0,3,6
+PTDS,PTDS MDA-MB-453(ATCC) train-to-test,cellnet,gaussian,48,9,3,0.3333333333333333,0,3,6
+PTDS,PTDS MDA-MB-453(ATCC) train-to-test,cellnet,gaussian,6,10,1,0.1,0,1,9
+PTDS,PTDS MDA-MB-453(ATCC) train-to-test,cellnet,kde,24,9,4,0.4444444444444444,0,4,5
+PTDS,PTDS MDA-MB-453(ATCC) train-to-test,cellnet,kde,48,9,4,0.4444444444444444,0,4,5
+PTDS,PTDS MDA-MB-453(ATCC) train-to-test,cellnet,kde,6,10,5,0.5,1,5,4
+PTDS,PTDS MDA-MB-453(ATCC) train-to-test,protein,gaussian,24,9,7,0.7777777777777778,0,7,2
+PTDS,PTDS MDA-MB-453(ATCC) train-to-test,protein,gaussian,48,9,1,0.1111111111111111,0,1,8
+PTDS,PTDS MDA-MB-453(ATCC) train-to-test,protein,gaussian,6,10,3,0.3,0,3,7
+PTDS,PTDS MDA-MB-453(ATCC) train-to-test,protein,kde,24,9,1,0.1111111111111111,0,1,8
+PTDS,PTDS MDA-MB-453(ATCC) train-to-test,protein,kde,48,9,5,0.5555555555555556,0,5,4
+PTDS,PTDS MDA-MB-453(ATCC) train-to-test,protein,kde,6,10,7,0.7,0,7,3
+PTDS,PTDS MDA-MB-468 train-to-test,cellnet,gaussian,24,11,11,1.0,0,11,0
+PTDS,PTDS MDA-MB-468 train-to-test,cellnet,gaussian,48,11,2,0.18181818181818182,0,2,9
+PTDS,PTDS MDA-MB-468 train-to-test,cellnet,gaussian,6,11,0,0.0,0,0,11
+PTDS,PTDS MDA-MB-468 train-to-test,cellnet,kde,24,11,6,0.5454545454545454,0,6,5
+PTDS,PTDS MDA-MB-468 train-to-test,cellnet,kde,48,11,6,0.5454545454545454,0,6,5
+PTDS,PTDS MDA-MB-468 train-to-test,cellnet,kde,6,11,1,0.09090909090909091,0,1,10
+PTDS,PTDS MDA-MB-468 train-to-test,protein,gaussian,24,11,11,1.0,0,11,0
+PTDS,PTDS MDA-MB-468 train-to-test,protein,gaussian,48,11,2,0.18181818181818182,0,2,9
+PTDS,PTDS MDA-MB-468 train-to-test,protein,gaussian,6,11,0,0.0,0,0,11
+PTDS,PTDS MDA-MB-468 train-to-test,protein,kde,24,11,11,1.0,0,11,0
+PTDS,PTDS MDA-MB-468 train-to-test,protein,kde,48,11,3,0.2727272727272727,0,3,8
+PTDS,PTDS MDA-MB-468 train-to-test,protein,kde,6,11,0,0.0,0,0,11
+PTDS,PTDS T47D train-to-test,cellnet,gaussian,24,12,6,0.5,0,6,6
+PTDS,PTDS T47D train-to-test,cellnet,gaussian,48,12,3,0.25,0,3,9
+PTDS,PTDS T47D train-to-test,cellnet,gaussian,6,12,4,0.3333333333333333,0,4,8
+PTDS,PTDS T47D train-to-test,cellnet,kde,24,12,7,0.5833333333333334,0,7,5
+PTDS,PTDS T47D train-to-test,cellnet,kde,48,12,2,0.16666666666666666,0,2,10
+PTDS,PTDS T47D train-to-test,cellnet,kde,6,12,2,0.16666666666666666,0,2,10
+PTDS,PTDS T47D train-to-test,protein,gaussian,24,12,11,0.9166666666666666,0,11,1
+PTDS,PTDS T47D train-to-test,protein,gaussian,48,12,0,0.0,0,0,12
+PTDS,PTDS T47D train-to-test,protein,gaussian,6,12,1,0.08333333333333333,0,1,11
+PTDS,PTDS T47D train-to-test,protein,kde,24,12,11,0.9166666666666666,0,11,1
+PTDS,PTDS T47D train-to-test,protein,kde,48,12,0,0.0,0,0,12
+PTDS,PTDS T47D train-to-test,protein,kde,6,12,2,0.16666666666666666,0,2,10
+EMT,EMT A549 EGF experiment1-to-experiment2,cellnet,gaussian,0d,50,10,0.2,0,10,40
+EMT,EMT A549 EGF experiment1-to-experiment2,cellnet,gaussian,1d,50,3,0.06,0,3,47
+EMT,EMT A549 EGF experiment1-to-experiment2,cellnet,gaussian,3d,50,14,0.28,0,14,36
+EMT,EMT A549 EGF experiment1-to-experiment2,cellnet,gaussian,7d,50,16,0.32,0,16,34
+EMT,EMT A549 EGF experiment1-to-experiment2,cellnet,gaussian,8h,50,10,0.2,0,10,40
+EMT,EMT A549 EGF experiment1-to-experiment2,cellnet,kde,0d,50,9,0.18,0,9,41
+EMT,EMT A549 EGF experiment1-to-experiment2,cellnet,kde,1d,50,4,0.08,0,4,46
+EMT,EMT A549 EGF experiment1-to-experiment2,cellnet,kde,3d,50,23,0.46,1,23,26
+EMT,EMT A549 EGF experiment1-to-experiment2,cellnet,kde,7d,50,2,0.04,0,2,48
+EMT,EMT A549 EGF experiment1-to-experiment2,cellnet,kde,8h,50,17,0.34,0,17,33
+EMT,EMT A549 EGF experiment1-to-experiment2,rna,gaussian,0d,50,4,0.08,0,4,46
+EMT,EMT A549 EGF experiment1-to-experiment2,rna,gaussian,1d,50,6,0.12,0,6,44
+EMT,EMT A549 EGF experiment1-to-experiment2,rna,gaussian,3d,50,31,0.62,0,31,19
+EMT,EMT A549 EGF experiment1-to-experiment2,rna,gaussian,7d,50,0,0.0,0,0,50
+EMT,EMT A549 EGF experiment1-to-experiment2,rna,gaussian,8h,50,0,0.0,0,0,50
+EMT,EMT A549 EGF experiment1-to-experiment2,rna,kde,0d,50,6,0.12,0,6,44
+EMT,EMT A549 EGF experiment1-to-experiment2,rna,kde,1d,50,7,0.14,0,7,43
+EMT,EMT A549 EGF experiment1-to-experiment2,rna,kde,3d,50,19,0.38,0,19,31
+EMT,EMT A549 EGF experiment1-to-experiment2,rna,kde,7d,50,15,0.3,0,15,35
+EMT,EMT A549 EGF experiment1-to-experiment2,rna,kde,8h,50,0,0.0,0,0,50
+EMT,EMT A549 EGF experiment2-to-experiment1,cellnet,gaussian,0d,50,13,0.26,1,13,36
+EMT,EMT A549 EGF experiment2-to-experiment1,cellnet,gaussian,1d,50,1,0.02,1,0,49
+EMT,EMT A549 EGF experiment2-to-experiment1,cellnet,gaussian,3d,50,0,0.0,0,0,50
+EMT,EMT A549 EGF experiment2-to-experiment1,cellnet,gaussian,7d,50,36,0.72,1,36,13
+EMT,EMT A549 EGF experiment2-to-experiment1,cellnet,gaussian,8h,50,6,0.12,1,6,43
+EMT,EMT A549 EGF experiment2-to-experiment1,cellnet,kde,0d,50,6,0.12,0,6,44
+EMT,EMT A549 EGF experiment2-to-experiment1,cellnet,kde,1d,50,22,0.44,0,22,28
+EMT,EMT A549 EGF experiment2-to-experiment1,cellnet,kde,3d,50,8,0.16,1,8,41
+EMT,EMT A549 EGF experiment2-to-experiment1,cellnet,kde,7d,50,16,0.32,0,16,34
+EMT,EMT A549 EGF experiment2-to-experiment1,cellnet,kde,8h,50,10,0.2,1,9,40
+EMT,EMT A549 EGF experiment2-to-experiment1,rna,gaussian,0d,50,11,0.22,1,10,39
+EMT,EMT A549 EGF experiment2-to-experiment1,rna,gaussian,1d,50,26,0.52,0,26,24
+EMT,EMT A549 EGF experiment2-to-experiment1,rna,gaussian,3d,50,7,0.14,0,7,43
+EMT,EMT A549 EGF experiment2-to-experiment1,rna,gaussian,7d,50,1,0.02,4,1,45
+EMT,EMT A549 EGF experiment2-to-experiment1,rna,gaussian,8h,50,5,0.1,1,5,44
+EMT,EMT A549 EGF experiment2-to-experiment1,rna,kde,0d,50,6,0.12,2,6,42
+EMT,EMT A549 EGF experiment2-to-experiment1,rna,kde,1d,50,19,0.38,0,19,31
+EMT,EMT A549 EGF experiment2-to-experiment1,rna,kde,3d,50,21,0.42,0,21,29
+EMT,EMT A549 EGF experiment2-to-experiment1,rna,kde,7d,50,3,0.06,4,2,44
+EMT,EMT A549 EGF experiment2-to-experiment1,rna,kde,8h,50,7,0.14,1,7,42
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,cellnet,gaussian,0d,50,5,0.1,0,5,45
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,cellnet,gaussian,1d,50,0,0.0,0,0,50
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,cellnet,gaussian,3d,50,10,0.2,0,10,40
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,cellnet,gaussian,7d,50,18,0.36,0,18,32
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,cellnet,gaussian,8h,50,21,0.42,0,21,29
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,cellnet,kde,0d,50,10,0.2,0,10,40
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,cellnet,kde,1d,50,25,0.5,0,25,25
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,cellnet,kde,3d,50,11,0.22,0,11,39
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,cellnet,kde,7d,50,5,0.1,0,5,45
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,cellnet,kde,8h,50,15,0.3,0,15,35
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,rna,gaussian,0d,50,2,0.04,0,2,48
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,rna,gaussian,1d,50,39,0.78,0,39,11
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,rna,gaussian,3d,50,27,0.54,0,27,23
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,rna,gaussian,7d,50,26,0.52,0,26,24
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,rna,gaussian,8h,50,42,0.84,1,41,8
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,rna,kde,0d,50,0,0.0,0,0,50
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,rna,kde,1d,50,32,0.64,0,32,18
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,rna,kde,3d,50,16,0.32,0,16,34
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,rna,kde,7d,50,31,0.62,0,31,19
+EMT,EMT A549 TGFB1 experiment1-to-experiment2,rna,kde,8h,50,42,0.84,1,42,7
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,cellnet,gaussian,0d,50,8,0.16,0,8,42
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,cellnet,gaussian,1d,50,12,0.24,0,12,38
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,cellnet,gaussian,3d,50,10,0.2,1,9,40
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,cellnet,gaussian,7d,21,5,0.23809523809523808,0,5,16
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,cellnet,gaussian,8h,50,13,0.26,0,13,37
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,cellnet,kde,0d,50,18,0.36,0,18,32
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,cellnet,kde,1d,50,16,0.32,0,16,34
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,cellnet,kde,3d,50,9,0.18,0,9,41
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,cellnet,kde,7d,21,2,0.09523809523809523,0,2,19
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,cellnet,kde,8h,50,12,0.24,0,12,38
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,rna,gaussian,0d,50,35,0.7,0,35,15
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,rna,gaussian,1d,50,33,0.66,0,33,17
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,rna,gaussian,3d,50,18,0.36,0,18,32
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,rna,gaussian,7d,21,11,0.5238095238095238,0,11,10
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,rna,gaussian,8h,50,29,0.58,0,29,21
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,rna,kde,0d,50,28,0.56,0,28,22
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,rna,kde,1d,50,36,0.72,2,36,12
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,rna,kde,3d,50,20,0.4,0,20,30
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,rna,kde,7d,21,10,0.47619047619047616,0,10,11
+EMT,EMT A549 TGFB1 experiment2-to-experiment1,rna,kde,8h,50,30,0.6,0,30,20
+EMT,EMT A549 TNF experiment1-to-experiment2,cellnet,gaussian,0d,50,1,0.02,1,1,48
+EMT,EMT A549 TNF experiment1-to-experiment2,cellnet,gaussian,1d,50,3,0.06,0,3,47
+EMT,EMT A549 TNF experiment1-to-experiment2,cellnet,gaussian,3d,50,36,0.72,0,36,14
+EMT,EMT A549 TNF experiment1-to-experiment2,cellnet,gaussian,7d,50,6,0.12,0,6,44
+EMT,EMT A549 TNF experiment1-to-experiment2,cellnet,gaussian,8h,50,12,0.24,0,12,38
+EMT,EMT A549 TNF experiment1-to-experiment2,cellnet,kde,0d,50,1,0.02,0,1,49
+EMT,EMT A549 TNF experiment1-to-experiment2,cellnet,kde,1d,50,6,0.12,0,6,44
+EMT,EMT A549 TNF experiment1-to-experiment2,cellnet,kde,3d,50,11,0.22,0,11,39
+EMT,EMT A549 TNF experiment1-to-experiment2,cellnet,kde,7d,50,19,0.38,0,19,31
+EMT,EMT A549 TNF experiment1-to-experiment2,cellnet,kde,8h,50,15,0.3,0,15,35
+EMT,EMT A549 TNF experiment1-to-experiment2,rna,gaussian,0d,50,0,0.0,0,0,50
+EMT,EMT A549 TNF experiment1-to-experiment2,rna,gaussian,1d,50,0,0.0,0,0,50
+EMT,EMT A549 TNF experiment1-to-experiment2,rna,gaussian,3d,50,11,0.22,0,11,39
+EMT,EMT A549 TNF experiment1-to-experiment2,rna,gaussian,7d,50,28,0.56,0,28,22
+EMT,EMT A549 TNF experiment1-to-experiment2,rna,gaussian,8h,50,15,0.3,0,15,35
+EMT,EMT A549 TNF experiment1-to-experiment2,rna,kde,0d,50,2,0.04,1,1,48
+EMT,EMT A549 TNF experiment1-to-experiment2,rna,kde,1d,50,0,0.0,0,0,50
+EMT,EMT A549 TNF experiment1-to-experiment2,rna,kde,3d,50,19,0.38,0,19,31
+EMT,EMT A549 TNF experiment1-to-experiment2,rna,kde,7d,50,11,0.22,0,11,39
+EMT,EMT A549 TNF experiment1-to-experiment2,rna,kde,8h,50,18,0.36,0,18,32
+EMT,EMT A549 TNF experiment2-to-experiment1,cellnet,gaussian,0d,50,1,0.02,0,1,49
+EMT,EMT A549 TNF experiment2-to-experiment1,cellnet,gaussian,1d,50,9,0.18,4,5,41
+EMT,EMT A549 TNF experiment2-to-experiment1,cellnet,gaussian,3d,50,8,0.16,0,8,42
+EMT,EMT A549 TNF experiment2-to-experiment1,cellnet,gaussian,7d,50,27,0.54,1,27,22
+EMT,EMT A549 TNF experiment2-to-experiment1,cellnet,gaussian,8h,50,4,0.08,2,4,44
+EMT,EMT A549 TNF experiment2-to-experiment1,cellnet,kde,0d,50,8,0.16,1,7,42
+EMT,EMT A549 TNF experiment2-to-experiment1,cellnet,kde,1d,50,6,0.12,1,6,43
+EMT,EMT A549 TNF experiment2-to-experiment1,cellnet,kde,3d,50,20,0.4,1,20,29
+EMT,EMT A549 TNF experiment2-to-experiment1,cellnet,kde,7d,50,5,0.1,0,5,45
+EMT,EMT A549 TNF experiment2-to-experiment1,cellnet,kde,8h,50,24,0.48,0,24,26
+EMT,EMT A549 TNF experiment2-to-experiment1,rna,gaussian,0d,50,27,0.54,0,27,23
+EMT,EMT A549 TNF experiment2-to-experiment1,rna,gaussian,1d,50,1,0.02,1,1,48
+EMT,EMT A549 TNF experiment2-to-experiment1,rna,gaussian,3d,50,8,0.16,0,8,42
+EMT,EMT A549 TNF experiment2-to-experiment1,rna,gaussian,7d,50,15,0.3,0,15,35
+EMT,EMT A549 TNF experiment2-to-experiment1,rna,gaussian,8h,50,0,0.0,0,0,50
+EMT,EMT A549 TNF experiment2-to-experiment1,rna,kde,0d,50,31,0.62,0,31,19
+EMT,EMT A549 TNF experiment2-to-experiment1,rna,kde,1d,50,3,0.06,0,3,47
+EMT,EMT A549 TNF experiment2-to-experiment1,rna,kde,3d,50,4,0.08,0,4,46
+EMT,EMT A549 TNF experiment2-to-experiment1,rna,kde,7d,50,11,0.22,0,11,39
+EMT,EMT A549 TNF experiment2-to-experiment1,rna,kde,8h,50,0,0.0,0,0,50
+EMT,EMT DU145 EGF experiment1-to-experiment2,cellnet,gaussian,0d,50,7,0.14,0,7,43
+EMT,EMT DU145 EGF experiment1-to-experiment2,cellnet,gaussian,1d,50,10,0.2,0,10,40
+EMT,EMT DU145 EGF experiment1-to-experiment2,cellnet,gaussian,3d,50,11,0.22,0,11,39
+EMT,EMT DU145 EGF experiment1-to-experiment2,cellnet,gaussian,7d,50,7,0.14,0,7,43
+EMT,EMT DU145 EGF experiment1-to-experiment2,cellnet,gaussian,8h,50,19,0.38,0,19,31
+EMT,EMT DU145 EGF experiment1-to-experiment2,cellnet,kde,0d,50,11,0.22,0,11,39
+EMT,EMT DU145 EGF experiment1-to-experiment2,cellnet,kde,1d,50,8,0.16,0,8,42
+EMT,EMT DU145 EGF experiment1-to-experiment2,cellnet,kde,3d,50,12,0.24,0,12,38
+EMT,EMT DU145 EGF experiment1-to-experiment2,cellnet,kde,7d,50,9,0.18,0,9,41
+EMT,EMT DU145 EGF experiment1-to-experiment2,cellnet,kde,8h,50,9,0.18,0,9,41
+EMT,EMT DU145 EGF experiment1-to-experiment2,rna,gaussian,0d,50,9,0.18,0,9,41
+EMT,EMT DU145 EGF experiment1-to-experiment2,rna,gaussian,1d,50,5,0.1,0,5,45
+EMT,EMT DU145 EGF experiment1-to-experiment2,rna,gaussian,3d,50,4,0.08,0,4,46
+EMT,EMT DU145 EGF experiment1-to-experiment2,rna,gaussian,7d,50,1,0.02,0,1,49
+EMT,EMT DU145 EGF experiment1-to-experiment2,rna,gaussian,8h,50,26,0.52,0,26,24
+EMT,EMT DU145 EGF experiment1-to-experiment2,rna,kde,0d,50,9,0.18,0,9,41
+EMT,EMT DU145 EGF experiment1-to-experiment2,rna,kde,1d,50,2,0.04,0,2,48
+EMT,EMT DU145 EGF experiment1-to-experiment2,rna,kde,3d,50,10,0.2,0,10,40
+EMT,EMT DU145 EGF experiment1-to-experiment2,rna,kde,7d,50,22,0.44,0,22,28
+EMT,EMT DU145 EGF experiment1-to-experiment2,rna,kde,8h,50,19,0.38,0,19,31
+EMT,EMT DU145 EGF experiment2-to-experiment1,cellnet,gaussian,0d,50,6,0.12,1,6,43
+EMT,EMT DU145 EGF experiment2-to-experiment1,cellnet,gaussian,1d,50,22,0.44,0,22,28
+EMT,EMT DU145 EGF experiment2-to-experiment1,cellnet,gaussian,3d,50,3,0.06,2,1,47
+EMT,EMT DU145 EGF experiment2-to-experiment1,cellnet,gaussian,7d,50,13,0.26,1,13,36
+EMT,EMT DU145 EGF experiment2-to-experiment1,cellnet,gaussian,8h,50,0,0.0,0,0,50
+EMT,EMT DU145 EGF experiment2-to-experiment1,cellnet,kde,0d,50,4,0.08,0,4,46
+EMT,EMT DU145 EGF experiment2-to-experiment1,cellnet,kde,1d,50,16,0.32,0,16,34
+EMT,EMT DU145 EGF experiment2-to-experiment1,cellnet,kde,3d,50,12,0.24,0,12,38
+EMT,EMT DU145 EGF experiment2-to-experiment1,cellnet,kde,7d,50,12,0.24,0,12,38
+EMT,EMT DU145 EGF experiment2-to-experiment1,cellnet,kde,8h,50,14,0.28,0,14,36
+EMT,EMT DU145 EGF experiment2-to-experiment1,rna,gaussian,0d,50,19,0.38,0,19,31
+EMT,EMT DU145 EGF experiment2-to-experiment1,rna,gaussian,1d,50,14,0.28,0,14,36
+EMT,EMT DU145 EGF experiment2-to-experiment1,rna,gaussian,3d,50,18,0.36,0,18,32
+EMT,EMT DU145 EGF experiment2-to-experiment1,rna,gaussian,7d,50,0,0.0,0,0,50
+EMT,EMT DU145 EGF experiment2-to-experiment1,rna,gaussian,8h,50,10,0.2,0,10,40
+EMT,EMT DU145 EGF experiment2-to-experiment1,rna,kde,0d,50,18,0.36,0,18,32
+EMT,EMT DU145 EGF experiment2-to-experiment1,rna,kde,1d,50,7,0.14,0,7,43
+EMT,EMT DU145 EGF experiment2-to-experiment1,rna,kde,3d,50,13,0.26,0,13,37
+EMT,EMT DU145 EGF experiment2-to-experiment1,rna,kde,7d,50,6,0.12,0,6,44
+EMT,EMT DU145 EGF experiment2-to-experiment1,rna,kde,8h,50,15,0.3,0,15,35
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,cellnet,gaussian,0d,50,18,0.36,0,18,32
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,cellnet,gaussian,1d,50,3,0.06,0,3,47
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,cellnet,gaussian,3d,50,20,0.4,1,20,29
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,cellnet,gaussian,7d,50,10,0.2,0,10,40
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,cellnet,gaussian,8h,50,0,0.0,0,0,50
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,cellnet,kde,0d,50,9,0.18,0,9,41
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,cellnet,kde,1d,50,1,0.02,0,1,49
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,cellnet,kde,3d,50,17,0.34,0,17,33
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,cellnet,kde,7d,50,18,0.36,0,18,32
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,cellnet,kde,8h,50,8,0.16,0,8,42
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,rna,gaussian,0d,50,20,0.4,0,20,30
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,rna,gaussian,1d,50,7,0.14,0,7,43
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,rna,gaussian,3d,50,11,0.22,0,11,39
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,rna,gaussian,7d,50,5,0.1,0,5,45
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,rna,gaussian,8h,50,11,0.22,0,11,39
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,rna,kde,0d,50,19,0.38,0,19,31
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,rna,kde,1d,50,3,0.06,0,3,47
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,rna,kde,3d,50,8,0.16,0,8,42
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,rna,kde,7d,50,8,0.16,0,8,42
+EMT,EMT DU145 TGFB1 experiment1-to-experiment2,rna,kde,8h,50,12,0.24,0,12,38
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,cellnet,gaussian,0d,50,4,0.08,3,2,45
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,cellnet,gaussian,1d,50,29,0.58,2,28,20
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,cellnet,gaussian,3d,50,11,0.22,2,11,37
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,cellnet,gaussian,7d,50,6,0.12,3,6,41
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,cellnet,gaussian,8h,50,0,0.0,0,0,50
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,cellnet,kde,0d,50,7,0.14,0,7,43
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,cellnet,kde,1d,50,13,0.26,0,13,37
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,cellnet,kde,3d,50,8,0.16,2,8,40
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,cellnet,kde,7d,50,5,0.1,1,4,45
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,cellnet,kde,8h,50,4,0.08,1,4,45
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,rna,gaussian,0d,50,18,0.36,0,18,32
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,rna,gaussian,1d,50,12,0.24,0,12,38
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,rna,gaussian,3d,50,16,0.32,0,16,34
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,rna,gaussian,7d,50,10,0.2,0,10,40
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,rna,gaussian,8h,50,20,0.4,0,20,30
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,rna,kde,0d,50,13,0.26,0,13,37
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,rna,kde,1d,50,8,0.16,0,8,42
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,rna,kde,3d,50,17,0.34,0,17,33
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,rna,kde,7d,50,16,0.32,0,16,34
+EMT,EMT DU145 TGFB1 experiment2-to-experiment1,rna,kde,8h,50,26,0.52,0,26,24
+EMT,EMT DU145 TNF experiment1-to-experiment2,cellnet,gaussian,0d,50,23,0.46,0,23,27
+EMT,EMT DU145 TNF experiment1-to-experiment2,cellnet,gaussian,1d,50,5,0.1,0,5,45
+EMT,EMT DU145 TNF experiment1-to-experiment2,cellnet,gaussian,3d,50,2,0.04,0,2,48
+EMT,EMT DU145 TNF experiment1-to-experiment2,cellnet,gaussian,7d,50,16,0.32,0,16,34
+EMT,EMT DU145 TNF experiment1-to-experiment2,cellnet,gaussian,8h,50,4,0.08,0,4,46
+EMT,EMT DU145 TNF experiment1-to-experiment2,cellnet,kde,0d,50,10,0.2,0,10,40
+EMT,EMT DU145 TNF experiment1-to-experiment2,cellnet,kde,1d,50,2,0.04,0,2,48
+EMT,EMT DU145 TNF experiment1-to-experiment2,cellnet,kde,3d,50,12,0.24,0,12,38
+EMT,EMT DU145 TNF experiment1-to-experiment2,cellnet,kde,7d,50,5,0.1,0,5,45
+EMT,EMT DU145 TNF experiment1-to-experiment2,cellnet,kde,8h,50,12,0.24,0,12,38
+EMT,EMT DU145 TNF experiment1-to-experiment2,rna,gaussian,0d,50,8,0.16,0,8,42
+EMT,EMT DU145 TNF experiment1-to-experiment2,rna,gaussian,1d,50,9,0.18,0,9,41
+EMT,EMT DU145 TNF experiment1-to-experiment2,rna,gaussian,3d,50,23,0.46,0,23,27
+EMT,EMT DU145 TNF experiment1-to-experiment2,rna,gaussian,7d,50,0,0.0,0,0,50
+EMT,EMT DU145 TNF experiment1-to-experiment2,rna,gaussian,8h,50,6,0.12,0,6,44
+EMT,EMT DU145 TNF experiment1-to-experiment2,rna,kde,0d,50,4,0.08,1,4,45
+EMT,EMT DU145 TNF experiment1-to-experiment2,rna,kde,1d,50,5,0.1,1,5,44
+EMT,EMT DU145 TNF experiment1-to-experiment2,rna,kde,3d,50,11,0.22,0,11,39
+EMT,EMT DU145 TNF experiment1-to-experiment2,rna,kde,7d,50,14,0.28,0,14,36
+EMT,EMT DU145 TNF experiment1-to-experiment2,rna,kde,8h,50,13,0.26,0,13,37
+EMT,EMT DU145 TNF experiment2-to-experiment1,cellnet,gaussian,0d,50,28,0.56,0,28,22
+EMT,EMT DU145 TNF experiment2-to-experiment1,cellnet,gaussian,1d,50,5,0.1,0,5,45
+EMT,EMT DU145 TNF experiment2-to-experiment1,cellnet,gaussian,3d,50,0,0.0,0,0,50
+EMT,EMT DU145 TNF experiment2-to-experiment1,cellnet,gaussian,7d,50,6,0.12,0,6,44
+EMT,EMT DU145 TNF experiment2-to-experiment1,cellnet,gaussian,8h,50,11,0.22,1,10,39
+EMT,EMT DU145 TNF experiment2-to-experiment1,cellnet,kde,0d,50,9,0.18,0,9,41
+EMT,EMT DU145 TNF experiment2-to-experiment1,cellnet,kde,1d,50,4,0.08,0,4,46
+EMT,EMT DU145 TNF experiment2-to-experiment1,cellnet,kde,3d,50,9,0.18,0,9,41
+EMT,EMT DU145 TNF experiment2-to-experiment1,cellnet,kde,7d,50,8,0.16,2,8,40
+EMT,EMT DU145 TNF experiment2-to-experiment1,cellnet,kde,8h,50,18,0.36,0,18,32
+EMT,EMT DU145 TNF experiment2-to-experiment1,rna,gaussian,0d,50,4,0.08,1,4,45
+EMT,EMT DU145 TNF experiment2-to-experiment1,rna,gaussian,1d,50,1,0.02,0,1,49
+EMT,EMT DU145 TNF experiment2-to-experiment1,rna,gaussian,3d,50,6,0.12,1,6,43
+EMT,EMT DU145 TNF experiment2-to-experiment1,rna,gaussian,7d,50,23,0.46,0,23,27
+EMT,EMT DU145 TNF experiment2-to-experiment1,rna,gaussian,8h,50,16,0.32,1,16,33
+EMT,EMT DU145 TNF experiment2-to-experiment1,rna,kde,0d,50,7,0.14,1,7,42
+EMT,EMT DU145 TNF experiment2-to-experiment1,rna,kde,1d,50,0,0.0,0,0,50
+EMT,EMT DU145 TNF experiment2-to-experiment1,rna,kde,3d,50,1,0.02,1,1,48
+EMT,EMT DU145 TNF experiment2-to-experiment1,rna,kde,7d,50,25,0.5,1,24,25
+EMT,EMT DU145 TNF experiment2-to-experiment1,rna,kde,8h,50,17,0.34,2,17,31
+EMT,EMT MCF7 EGF experiment1-to-experiment2,cellnet,gaussian,0d,50,7,0.14,3,7,40
+EMT,EMT MCF7 EGF experiment1-to-experiment2,cellnet,gaussian,1d,50,5,0.1,4,3,43
+EMT,EMT MCF7 EGF experiment1-to-experiment2,cellnet,gaussian,3d,50,7,0.14,3,7,40
+EMT,EMT MCF7 EGF experiment1-to-experiment2,cellnet,gaussian,7d,50,9,0.18,2,9,39
+EMT,EMT MCF7 EGF experiment1-to-experiment2,cellnet,gaussian,8h,50,28,0.56,5,26,19
+EMT,EMT MCF7 EGF experiment1-to-experiment2,cellnet,kde,0d,50,13,0.26,3,13,34
+EMT,EMT MCF7 EGF experiment1-to-experiment2,cellnet,kde,1d,50,8,0.16,2,7,41
+EMT,EMT MCF7 EGF experiment1-to-experiment2,cellnet,kde,3d,50,3,0.06,2,3,45
+EMT,EMT MCF7 EGF experiment1-to-experiment2,cellnet,kde,7d,50,12,0.24,2,12,36
+EMT,EMT MCF7 EGF experiment1-to-experiment2,cellnet,kde,8h,50,12,0.24,4,12,34
+EMT,EMT MCF7 EGF experiment1-to-experiment2,rna,gaussian,0d,50,15,0.3,0,15,35
+EMT,EMT MCF7 EGF experiment1-to-experiment2,rna,gaussian,1d,50,4,0.08,1,4,45
+EMT,EMT MCF7 EGF experiment1-to-experiment2,rna,gaussian,3d,50,0,0.0,0,0,50
+EMT,EMT MCF7 EGF experiment1-to-experiment2,rna,gaussian,7d,50,10,0.2,0,10,40
+EMT,EMT MCF7 EGF experiment1-to-experiment2,rna,gaussian,8h,50,34,0.68,3,31,16
+EMT,EMT MCF7 EGF experiment1-to-experiment2,rna,kde,0d,50,24,0.48,0,24,26
+EMT,EMT MCF7 EGF experiment1-to-experiment2,rna,kde,1d,50,25,0.5,1,25,24
+EMT,EMT MCF7 EGF experiment1-to-experiment2,rna,kde,3d,50,8,0.16,0,8,42
+EMT,EMT MCF7 EGF experiment1-to-experiment2,rna,kde,7d,50,8,0.16,0,8,42
+EMT,EMT MCF7 EGF experiment1-to-experiment2,rna,kde,8h,50,13,0.26,1,12,37
+EMT,EMT MCF7 EGF experiment2-to-experiment1,cellnet,gaussian,0d,50,19,0.38,0,19,31
+EMT,EMT MCF7 EGF experiment2-to-experiment1,cellnet,gaussian,1d,50,1,0.02,1,1,48
+EMT,EMT MCF7 EGF experiment2-to-experiment1,cellnet,gaussian,3d,50,22,0.44,1,21,28
+EMT,EMT MCF7 EGF experiment2-to-experiment1,cellnet,gaussian,7d,50,2,0.04,4,2,44
+EMT,EMT MCF7 EGF experiment2-to-experiment1,cellnet,gaussian,8h,50,0,0.0,2,0,48
+EMT,EMT MCF7 EGF experiment2-to-experiment1,cellnet,kde,0d,50,18,0.36,3,18,29
+EMT,EMT MCF7 EGF experiment2-to-experiment1,cellnet,kde,1d,50,5,0.1,4,5,41
+EMT,EMT MCF7 EGF experiment2-to-experiment1,cellnet,kde,3d,50,12,0.24,3,11,36
+EMT,EMT MCF7 EGF experiment2-to-experiment1,cellnet,kde,7d,50,9,0.18,6,9,35
+EMT,EMT MCF7 EGF experiment2-to-experiment1,cellnet,kde,8h,50,3,0.06,1,2,47
+EMT,EMT MCF7 EGF experiment2-to-experiment1,rna,gaussian,0d,50,20,0.4,0,20,30
+EMT,EMT MCF7 EGF experiment2-to-experiment1,rna,gaussian,1d,50,6,0.12,1,6,43
+EMT,EMT MCF7 EGF experiment2-to-experiment1,rna,gaussian,3d,50,10,0.2,2,8,40
+EMT,EMT MCF7 EGF experiment2-to-experiment1,rna,gaussian,7d,50,27,0.54,0,27,23
+EMT,EMT MCF7 EGF experiment2-to-experiment1,rna,gaussian,8h,50,0,0.0,1,0,49
+EMT,EMT MCF7 EGF experiment2-to-experiment1,rna,kde,0d,50,17,0.34,0,17,33
+EMT,EMT MCF7 EGF experiment2-to-experiment1,rna,kde,1d,50,11,0.22,0,11,39
+EMT,EMT MCF7 EGF experiment2-to-experiment1,rna,kde,3d,50,8,0.16,0,8,42
+EMT,EMT MCF7 EGF experiment2-to-experiment1,rna,kde,7d,50,26,0.52,0,26,24
+EMT,EMT MCF7 EGF experiment2-to-experiment1,rna,kde,8h,50,0,0.0,1,0,49
+EMT,EMT MCF7 TNF experiment1-to-experiment2,cellnet,gaussian,0d,50,13,0.26,3,13,34
+EMT,EMT MCF7 TNF experiment1-to-experiment2,cellnet,gaussian,1d,50,2,0.04,4,2,44
+EMT,EMT MCF7 TNF experiment1-to-experiment2,cellnet,gaussian,3d,50,7,0.14,0,7,43
+EMT,EMT MCF7 TNF experiment1-to-experiment2,cellnet,gaussian,7d,36,9,0.25,1,9,26
+EMT,EMT MCF7 TNF experiment1-to-experiment2,cellnet,gaussian,8h,50,14,0.28,3,11,36
+EMT,EMT MCF7 TNF experiment1-to-experiment2,cellnet,kde,0d,50,14,0.28,1,14,35
+EMT,EMT MCF7 TNF experiment1-to-experiment2,cellnet,kde,1d,50,10,0.2,3,10,37
+EMT,EMT MCF7 TNF experiment1-to-experiment2,cellnet,kde,3d,50,5,0.1,0,5,45
+EMT,EMT MCF7 TNF experiment1-to-experiment2,cellnet,kde,7d,36,1,0.027777777777777776,0,1,35
+EMT,EMT MCF7 TNF experiment1-to-experiment2,cellnet,kde,8h,50,17,0.34,1,17,32
+EMT,EMT MCF7 TNF experiment1-to-experiment2,rna,gaussian,0d,50,10,0.2,0,10,40
+EMT,EMT MCF7 TNF experiment1-to-experiment2,rna,gaussian,1d,50,5,0.1,0,5,45
+EMT,EMT MCF7 TNF experiment1-to-experiment2,rna,gaussian,3d,50,25,0.5,0,25,25
+EMT,EMT MCF7 TNF experiment1-to-experiment2,rna,gaussian,7d,36,5,0.1388888888888889,1,5,30
+EMT,EMT MCF7 TNF experiment1-to-experiment2,rna,gaussian,8h,50,3,0.06,0,3,47
+EMT,EMT MCF7 TNF experiment1-to-experiment2,rna,kde,0d,50,1,0.02,0,1,49
+EMT,EMT MCF7 TNF experiment1-to-experiment2,rna,kde,1d,50,4,0.08,0,4,46
+EMT,EMT MCF7 TNF experiment1-to-experiment2,rna,kde,3d,50,25,0.5,0,25,25
+EMT,EMT MCF7 TNF experiment1-to-experiment2,rna,kde,7d,36,9,0.25,2,8,26
+EMT,EMT MCF7 TNF experiment1-to-experiment2,rna,kde,8h,50,7,0.14,0,7,43
+EMT,EMT MCF7 TNF experiment2-to-experiment1,cellnet,gaussian,0d,50,9,0.18,0,9,41
+EMT,EMT MCF7 TNF experiment2-to-experiment1,cellnet,gaussian,1d,50,3,0.06,0,3,47
+EMT,EMT MCF7 TNF experiment2-to-experiment1,cellnet,gaussian,3d,50,21,0.42,0,21,29
+EMT,EMT MCF7 TNF experiment2-to-experiment1,cellnet,gaussian,7d,40,10,0.25,1,9,30
+EMT,EMT MCF7 TNF experiment2-to-experiment1,cellnet,gaussian,8h,50,12,0.24,0,12,38
+EMT,EMT MCF7 TNF experiment2-to-experiment1,cellnet,kde,0d,50,10,0.2,0,10,40
+EMT,EMT MCF7 TNF experiment2-to-experiment1,cellnet,kde,1d,50,2,0.04,0,2,48
+EMT,EMT MCF7 TNF experiment2-to-experiment1,cellnet,kde,3d,50,18,0.36,0,18,32
+EMT,EMT MCF7 TNF experiment2-to-experiment1,cellnet,kde,7d,40,10,0.25,0,10,30
+EMT,EMT MCF7 TNF experiment2-to-experiment1,cellnet,kde,8h,50,17,0.34,0,17,33
+EMT,EMT MCF7 TNF experiment2-to-experiment1,rna,gaussian,0d,50,2,0.04,0,2,48
+EMT,EMT MCF7 TNF experiment2-to-experiment1,rna,gaussian,1d,50,2,0.04,0,2,48
+EMT,EMT MCF7 TNF experiment2-to-experiment1,rna,gaussian,3d,50,23,0.46,0,23,27
+EMT,EMT MCF7 TNF experiment2-to-experiment1,rna,gaussian,7d,40,2,0.05,0,2,38
+EMT,EMT MCF7 TNF experiment2-to-experiment1,rna,gaussian,8h,50,23,0.46,0,23,27
+EMT,EMT MCF7 TNF experiment2-to-experiment1,rna,kde,0d,50,4,0.08,0,4,46
+EMT,EMT MCF7 TNF experiment2-to-experiment1,rna,kde,1d,50,2,0.04,0,2,48
+EMT,EMT MCF7 TNF experiment2-to-experiment1,rna,kde,3d,50,21,0.42,0,21,29
+EMT,EMT MCF7 TNF experiment2-to-experiment1,rna,kde,7d,40,4,0.1,0,4,36
+EMT,EMT MCF7 TNF experiment2-to-experiment1,rna,kde,8h,50,15,0.3,0,15,35
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,cellnet,gaussian,0d,50,4,0.08,0,4,46
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,cellnet,gaussian,1d,50,20,0.4,0,20,30
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,cellnet,gaussian,3d,50,9,0.18,0,9,41
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,cellnet,gaussian,7d,50,11,0.22,0,11,39
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,cellnet,gaussian,8h,50,3,0.06,0,3,47
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,cellnet,kde,0d,50,1,0.02,0,1,49
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,cellnet,kde,1d,50,8,0.16,0,8,42
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,cellnet,kde,3d,50,16,0.32,0,16,34
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,cellnet,kde,7d,50,10,0.2,0,10,40
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,cellnet,kde,8h,50,12,0.24,0,12,38
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,rna,gaussian,0d,50,21,0.42,0,21,29
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,rna,gaussian,1d,50,11,0.22,0,11,39
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,rna,gaussian,3d,50,12,0.24,0,12,38
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,rna,gaussian,7d,50,16,0.32,1,16,33
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,rna,gaussian,8h,50,0,0.0,0,0,50
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,rna,kde,0d,50,7,0.14,0,7,43
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,rna,kde,1d,50,10,0.2,0,10,40
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,rna,kde,3d,50,14,0.28,0,14,36
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,rna,kde,7d,50,14,0.28,0,14,36
+EMT,EMT OVCA420 EGF experiment1-to-experiment2,rna,kde,8h,50,14,0.28,0,14,36
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,cellnet,gaussian,0d,50,21,0.42,0,21,29
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,cellnet,gaussian,1d,50,3,0.06,1,2,47
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,cellnet,gaussian,3d,50,14,0.28,1,14,35
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,cellnet,gaussian,7d,49,3,0.061224489795918366,2,3,44
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,cellnet,gaussian,8h,50,9,0.18,0,9,41
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,cellnet,kde,0d,50,16,0.32,1,15,34
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,cellnet,kde,1d,50,7,0.14,0,7,43
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,cellnet,kde,3d,50,22,0.44,0,22,28
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,cellnet,kde,7d,49,5,0.10204081632653061,0,5,44
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,cellnet,kde,8h,50,8,0.16,1,7,42
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,rna,gaussian,0d,50,15,0.3,0,15,35
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,rna,gaussian,1d,50,1,0.02,0,1,49
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,rna,gaussian,3d,50,6,0.12,0,6,44
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,rna,gaussian,7d,49,2,0.04081632653061224,0,2,47
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,rna,gaussian,8h,50,26,0.52,0,26,24
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,rna,kde,0d,50,23,0.46,0,23,27
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,rna,kde,1d,50,4,0.08,0,4,46
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,rna,kde,3d,50,10,0.2,0,10,40
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,rna,kde,7d,49,2,0.04081632653061224,0,2,47
+EMT,EMT OVCA420 EGF experiment2-to-experiment1,rna,kde,8h,50,18,0.36,0,18,32
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,cellnet,gaussian,0d,50,11,0.22,4,11,35
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,cellnet,gaussian,1d,50,2,0.04,2,0,48
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,cellnet,gaussian,3d,50,7,0.14,4,7,39
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,cellnet,gaussian,7d,50,18,0.36,4,17,29
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,cellnet,gaussian,8h,50,6,0.12,5,6,39
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,cellnet,kde,0d,50,10,0.2,3,10,37
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,cellnet,kde,1d,50,2,0.04,1,1,48
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,cellnet,kde,3d,50,11,0.22,4,10,36
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,cellnet,kde,7d,50,13,0.26,2,12,36
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,cellnet,kde,8h,50,7,0.14,2,7,41
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,rna,gaussian,0d,50,8,0.16,0,8,42
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,rna,gaussian,1d,50,14,0.28,3,12,35
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,rna,gaussian,3d,50,5,0.1,3,5,42
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,rna,gaussian,7d,50,23,0.46,0,23,27
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,rna,gaussian,8h,50,7,0.14,1,7,42
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,rna,kde,0d,50,6,0.12,1,6,43
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,rna,kde,1d,50,3,0.06,2,3,45
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,rna,kde,3d,50,14,0.28,2,14,34
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,rna,kde,7d,50,14,0.28,0,14,36
+EMT,EMT OVCA420 TNF experiment1-to-experiment2,rna,kde,8h,50,9,0.18,1,8,41
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,cellnet,gaussian,0d,23,7,0.30434782608695654,0,7,16
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,cellnet,gaussian,1d,50,4,0.08,1,4,45
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,cellnet,gaussian,3d,50,14,0.28,1,14,35
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,cellnet,gaussian,7d,50,18,0.36,0,18,32
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,cellnet,gaussian,8h,26,0,0.0,0,0,26
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,cellnet,kde,0d,23,1,0.043478260869565216,0,1,22
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,cellnet,kde,1d,50,3,0.06,0,3,47
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,cellnet,kde,3d,50,15,0.3,0,15,35
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,cellnet,kde,7d,50,20,0.4,0,20,30
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,cellnet,kde,8h,26,2,0.07692307692307693,0,2,24
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,rna,gaussian,0d,23,18,0.782608695652174,0,18,5
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,rna,gaussian,1d,50,6,0.12,0,6,44
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,rna,gaussian,3d,50,1,0.02,0,1,49
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,rna,gaussian,7d,50,24,0.48,0,24,26
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,rna,gaussian,8h,26,0,0.0,0,0,26
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,rna,kde,0d,23,12,0.5217391304347826,0,12,11
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,rna,kde,1d,50,6,0.12,0,6,44
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,rna,kde,3d,50,1,0.02,0,1,49
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,rna,kde,7d,50,31,0.62,0,31,19
+EMT,EMT OVCA420 TNF experiment2-to-experiment1,rna,kde,8h,26,1,0.038461538461538464,0,1,25

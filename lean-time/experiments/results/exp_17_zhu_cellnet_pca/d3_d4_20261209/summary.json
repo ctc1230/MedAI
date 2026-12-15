@@ -1,0 +1,64 @@
+{
+  "input_dir": "lean-time/experiments/results/exp_15_cellnet/zhu_20261208",
+  "input_dir_at_execution": "lean-time/experiments/results/exp_15_cellnet_zhu_20261208",
+  "input_sha256": {
+    "embeddings.npz": "5477b6f5f96804bafef363a2f17800a84c7b0cd6d89815ecab86e4143bb6df29",
+    "sample_metadata.csv": "ec16e2912dce3e403b55d8869d7133e5a41fe3ce32981acb3fa054f43956183e",
+    "summary.json": "33cff149d51bfc33e3e4d59752b4a405a97412b84880890352b417f583605b5c"
+  },
+  "source_model": "CellNet",
+  "source_dataset": "zhu",
+  "source_encoder_frozen": true,
+  "source_checkpoint_loaded_strictly": true,
+  "source_seed": 0,
+  "fit_donor": "D3",
+  "projected_donor": "D4",
+  "sequencing_run": "CD4i_R2",
+  "conditions": [
+    "Stim8hr",
+    "Stim48hr"
+  ],
+  "cells_per_group": 100,
+  "embedding_dimensions": 768,
+  "feature_scaling": "none; PCA centers on D3 only",
+  "explained_variance_ratio_d3": [
+    0.22836200892925262,
+    0.20779693126678467
+  ],
+  "lanes": [
+    {
+      "donor": "D3",
+      "condition": "Stim48hr",
+      "lanes": [
+        "CD4i_R2L32"
+      ]
+    },
+    {
+      "donor": "D3",
+      "condition": "Stim8hr",
+      "lanes": [
+        "CD4i_R2L11"
+      ]
+    },
+    {
+      "donor": "D4",
+      "condition": "Stim48hr",
+      "lanes": [
+        "CD4i_R2L41"
+      ]
+    },
+    {
+      "donor": "D4",
+      "condition": "Stim8hr",
+      "lanes": [
+        "CD4i_R2L16"
+      ]
+    }
+  ],
+  "limitations": [
+    "PCA was fit without time labels; its first two axes need not contain the predictive signal.",
+    "Displayed variance fractions apply to the D3 fit, not specifically to time or D4.",
+    "Condition and lane are confounded within donors; a visual difference is not proof of biology.",
+    "Cells are snapshot measurements, not repeated measurements of individual-cell trajectories."
+  ]
+}

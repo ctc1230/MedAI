@@ -1,0 +1,13 @@
+evaluation,features,train_n,test_n,balanced_accuracy
+D3_to_D4,scontofm,200,200,0.92
+D3_to_D4,cellnet,200,200,0.97
+D3_to_D4,rna,200,200,0.985
+D3_to_D4,technical,200,200,0.44999999999999996
+D3_to_D1,scontofm,200,200,0.9199999999999999
+D3_to_D1,cellnet,200,200,0.9450000000000001
+D3_to_D1,rna,200,200,0.97
+D3_to_D1,technical,200,200,0.45999999999999996
+D3_to_D2,scontofm,200,200,0.98
+D3_to_D2,cellnet,200,200,0.995
+D3_to_D2,rna,200,200,1.0
+D3_to_D2,technical,200,200,0.535

@@ -1,0 +1,13 @@
+profile_row,cell_line,treatment,control_batch,time_h,machine,condition,split,NY_Label,Drug_Type,n_samples,dataset,time_label,analysis,representation,model,raw_prediction,uncertain,prediction,log_density_6,log_density_24,log_density_48
+2944,HCC38,#10@10,,24,WAE,HCC38|#10@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #10@10 -> HCC38,protein,gaussian,6,False,6,-1.3757937461728151,-1.4377821770761083,-2.123696509224164
+2945,HCC38,#10@10,,48,WAE,HCC38|#10@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #10@10 -> HCC38,protein,gaussian,6,False,6,-1.2796982770600833,-1.299246942100673,-1.9877666653912585
+2946,HCC38,#10@10,,6,WAE,HCC38|#10@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #10@10 -> HCC38,protein,gaussian,6,False,6,-1.3574828613380816,-1.3885113878689426,-2.091298107000315
+2944,HCC38,#10@10,,24,WAE,HCC38|#10@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #10@10 -> HCC38,protein,kde,6,False,6,-0.4361720232149393,-0.5639503476077918,-1.2639055918056454
+2945,HCC38,#10@10,,48,WAE,HCC38|#10@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #10@10 -> HCC38,protein,kde,6,False,6,-0.4261360164535022,-0.5614745145348812,-1.2522140964178483
+2946,HCC38,#10@10,,6,WAE,HCC38|#10@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #10@10 -> HCC38,protein,kde,6,False,6,-0.42412317327973525,-0.561490237617841,-1.2551653333164867
+2944,HCC38,#10@10,,24,WAE,HCC38|#10@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #10@10 -> HCC38,cellnet,gaussian,24,False,24,-1.495249772964908,-1.4509944288273273,-1.8111625987198978
+2945,HCC38,#10@10,,48,WAE,HCC38|#10@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #10@10 -> HCC38,cellnet,gaussian,24,False,24,-1.4855437345028883,-1.4207878029430456,-1.7896108010518668
+2946,HCC38,#10@10,,6,WAE,HCC38|#10@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #10@10 -> HCC38,cellnet,gaussian,24,False,24,-1.3860986366734354,-1.2281737461662892,-1.6247001600632751
+2944,HCC38,#10@10,,24,WAE,HCC38|#10@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #10@10 -> HCC38,cellnet,kde,6,False,6,-1.6834854011031004,-1.8693468309432442,-1.9854286576028604
+2945,HCC38,#10@10,,48,WAE,HCC38|#10@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #10@10 -> HCC38,cellnet,kde,6,False,6,-1.5998296816428597,-1.7534847722072446,-1.9501629432808487
+2946,HCC38,#10@10,,6,WAE,HCC38|#10@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #10@10 -> HCC38,cellnet,kde,6,False,6,-1.4128566153488955,-1.4913309274560236,-1.8285692656069823

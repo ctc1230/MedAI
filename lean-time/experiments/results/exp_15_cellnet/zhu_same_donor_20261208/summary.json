@@ -1,0 +1,1392 @@
+{
+  "model": "CellNet",
+  "dataset": "zhu",
+  "release": "/mnt/hbnas/home/cellweb/CellCodeSpace/repos/CellNet",
+  "asset_sha256": {
+    "weights/cellnet.pt": "d30ee4ce69428bc9c7967ff3480d636329408e7b6924ce55cacbeede157a2e9c",
+    "weights/config.json": "b43cc76daa89ad4c7313091f4e77bfbe39e200946f4305397e5a2ce01089715f",
+    "assets/gene_vocab.json": "44a59603c671bf6ac8a7b8bc7e58d86c6b5785bc428993abcb467ac3650a8663",
+    "assets/species_layouts.npz": "297c026fff6456249b136f1b206de439bbdb8d61f04c76c985682e5243b7dd28"
+  },
+  "checkpoint_loaded_strictly": true,
+  "encoder_frozen": true,
+  "seed": 0,
+  "per_group_cap": 100,
+  "n_genes": 18130,
+  "gene_gtf": null,
+  "gene_gtf_sha256": null,
+  "mapping": {
+    "species": "Human",
+    "input_genes": 18130,
+    "mapped_genes": 18122,
+    "unknown_genes": [
+      "ENSG00000148362",
+      "ENSG00000290796",
+      "ENSG00000290798",
+      "ENSG00000290988",
+      "ENSG00000291110",
+      "ENSG00000291122",
+      "ENSG00000291135",
+      "CUSTOM001_PuroR"
+    ],
+    "input_scale": "counts",
+    "expression_storage_dtype": "float16"
+  },
+  "input": "/mnt/hbnas/home/cellweb/CellCodeSpace/data/zhu2025_cd4t/smoke_20k",
+  "scores": [
+    {
+      "evaluation": "main_validation_D3",
+      "features": "cellnet",
+      "train_n": 600,
+      "test_n": 300,
+      "balanced_accuracy": 0.93,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          92,
+          1,
+          7
+        ],
+        [
+          0,
+          87,
+          13
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "main_validation_D3",
+      "features": "rna",
+      "train_n": 600,
+      "test_n": 300,
+      "balanced_accuracy": 0.96,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          93,
+          0,
+          7
+        ],
+        [
+          0,
+          95,
+          5
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "main_validation_D3",
+      "features": "technical",
+      "train_n": 600,
+      "test_n": 300,
+      "balanced_accuracy": 0.3333333333333333,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          0,
+          0,
+          100
+        ],
+        [
+          0,
+          0,
+          100
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "main_test_D4",
+      "features": "cellnet",
+      "train_n": 600,
+      "test_n": 300,
+      "balanced_accuracy": 0.9533333333333333,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          94,
+          2,
+          4
+        ],
+        [
+          1,
+          92,
+          7
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "main_test_D4",
+      "features": "rna",
+      "train_n": 600,
+      "test_n": 300,
+      "balanced_accuracy": 0.9566666666666667,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          95,
+          0,
+          5
+        ],
+        [
+          2,
+          92,
+          6
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "main_test_D4",
+      "features": "technical",
+      "train_n": 600,
+      "test_n": 300,
+      "balanced_accuracy": 0.3333333333333333,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          0,
+          0,
+          100
+        ],
+        [
+          0,
+          0,
+          100
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_run_R2_D3_to_D4",
+      "features": "cellnet",
+      "train_n": 200,
+      "test_n": 200,
+      "balanced_accuracy": 0.97,
+      "chance": 0.5,
+      "classes": [
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          96,
+          4
+        ],
+        [
+          2,
+          98
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_run_R2_D3_to_D4",
+      "features": "rna",
+      "train_n": 200,
+      "test_n": 200,
+      "balanced_accuracy": 0.985,
+      "chance": 0.5,
+      "classes": [
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          98,
+          2
+        ],
+        [
+          1,
+          99
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_run_R2_D3_to_D4",
+      "features": "technical",
+      "train_n": 200,
+      "test_n": 200,
+      "balanced_accuracy": 0.44999999999999996,
+      "chance": 0.5,
+      "classes": [
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          21,
+          79
+        ],
+        [
+          31,
+          69
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_run_R2_D4_to_D3",
+      "features": "cellnet",
+      "train_n": 200,
+      "test_n": 200,
+      "balanced_accuracy": 0.965,
+      "chance": 0.5,
+      "classes": [
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          99,
+          1
+        ],
+        [
+          6,
+          94
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_run_R2_D4_to_D3",
+      "features": "rna",
+      "train_n": 200,
+      "test_n": 200,
+      "balanced_accuracy": 0.99,
+      "chance": 0.5,
+      "classes": [
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          98,
+          2
+        ],
+        [
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_run_R2_D4_to_D3",
+      "features": "technical",
+      "train_n": 200,
+      "test_n": 200,
+      "balanced_accuracy": 0.485,
+      "chance": 0.5,
+      "classes": [
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          39,
+          61
+        ],
+        [
+          42,
+          58
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D1_validation",
+      "features": "cellnet",
+      "train_n": 210,
+      "test_n": 60,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D1_validation",
+      "features": "rna",
+      "train_n": 210,
+      "test_n": 60,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D1_validation",
+      "features": "technical",
+      "train_n": 210,
+      "test_n": 60,
+      "balanced_accuracy": 0.7999999999999999,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          15,
+          5,
+          0
+        ],
+        [
+          7,
+          13,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D1_test",
+      "features": "cellnet",
+      "train_n": 210,
+      "test_n": 30,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D1_test",
+      "features": "rna",
+      "train_n": 210,
+      "test_n": 30,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D1_test",
+      "features": "technical",
+      "train_n": 210,
+      "test_n": 30,
+      "balanced_accuracy": 0.8333333333333334,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          7,
+          3,
+          0
+        ],
+        [
+          2,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D2_validation",
+      "features": "cellnet",
+      "train_n": 210,
+      "test_n": 60,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D2_validation",
+      "features": "rna",
+      "train_n": 210,
+      "test_n": 60,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D2_validation",
+      "features": "technical",
+      "train_n": 210,
+      "test_n": 60,
+      "balanced_accuracy": 0.75,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          12,
+          8,
+          0
+        ],
+        [
+          7,
+          13,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D2_test",
+      "features": "cellnet",
+      "train_n": 210,
+      "test_n": 30,
+      "balanced_accuracy": 0.9666666666666667,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D2_test",
+      "features": "rna",
+      "train_n": 210,
+      "test_n": 30,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D2_test",
+      "features": "technical",
+      "train_n": 210,
+      "test_n": 30,
+      "balanced_accuracy": 0.6333333333333333,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          3,
+          7,
+          0
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D3_validation",
+      "features": "cellnet",
+      "train_n": 210,
+      "test_n": 60,
+      "balanced_accuracy": 0.9333333333333332,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          19,
+          1,
+          0
+        ],
+        [
+          1,
+          19,
+          0
+        ],
+        [
+          2,
+          0,
+          18
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D3_validation",
+      "features": "rna",
+      "train_n": 210,
+      "test_n": 60,
+      "balanced_accuracy": 0.9666666666666667,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          0
+        ],
+        [
+          2,
+          0,
+          18
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D3_validation",
+      "features": "technical",
+      "train_n": 210,
+      "test_n": 60,
+      "balanced_accuracy": 0.4166666666666667,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          11,
+          5,
+          4
+        ],
+        [
+          3,
+          6,
+          11
+        ],
+        [
+          9,
+          3,
+          8
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D3_test",
+      "features": "cellnet",
+      "train_n": 210,
+      "test_n": 30,
+      "balanced_accuracy": 0.9666666666666667,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          9,
+          0,
+          1
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D3_test",
+      "features": "rna",
+      "train_n": 210,
+      "test_n": 30,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D3_test",
+      "features": "technical",
+      "train_n": 210,
+      "test_n": 30,
+      "balanced_accuracy": 0.5,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          6,
+          0,
+          4
+        ],
+        [
+          1,
+          3,
+          6
+        ],
+        [
+          3,
+          1,
+          6
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D4_validation",
+      "features": "cellnet",
+      "train_n": 210,
+      "test_n": 60,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D4_validation",
+      "features": "rna",
+      "train_n": 210,
+      "test_n": 60,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          20
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D4_validation",
+      "features": "technical",
+      "train_n": 210,
+      "test_n": 60,
+      "balanced_accuracy": 0.5166666666666667,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          13,
+          2,
+          5
+        ],
+        [
+          4,
+          5,
+          11
+        ],
+        [
+          6,
+          1,
+          13
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D4_test",
+      "features": "cellnet",
+      "train_n": 210,
+      "test_n": 30,
+      "balanced_accuracy": 0.9333333333333332,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          2,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D4_test",
+      "features": "rna",
+      "train_n": 210,
+      "test_n": 30,
+      "balanced_accuracy": 0.9666666666666667,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          1,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_donor_D4_test",
+      "features": "technical",
+      "train_n": 210,
+      "test_n": 30,
+      "balanced_accuracy": 0.5333333333333333,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          7,
+          1,
+          2
+        ],
+        [
+          7,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          8
+        ]
+      ]
+    }
+  ],
+  "per_donor_condition": 100,
+  "lanes_by_donor_condition": [
+    {
+      "donor": "D1",
+      "condition": "Rest",
+      "lanes": [
+        "CD4i_R1L08"
+      ]
+    },
+    {
+      "donor": "D1",
+      "condition": "Stim48hr",
+      "lanes": [
+        "CD4i_R2L38"
+      ]
+    },
+    {
+      "donor": "D1",
+      "condition": "Stim8hr",
+      "lanes": [
+        "CD4i_R1L13"
+      ]
+    },
+    {
+      "donor": "D2",
+      "condition": "Rest",
+      "lanes": [
+        "CD4i_R1L23"
+      ]
+    },
+    {
+      "donor": "D2",
+      "condition": "Stim48hr",
+      "lanes": [
+        "CD4i_R2L45"
+      ]
+    },
+    {
+      "donor": "D2",
+      "condition": "Stim8hr",
+      "lanes": [
+        "CD4i_R1L16"
+      ]
+    },
+    {
+      "donor": "D3",
+      "condition": "Rest",
+      "lanes": [
+        "CD4i_R2L17"
+      ]
+    },
+    {
+      "donor": "D3",
+      "condition": "Stim48hr",
+      "lanes": [
+        "CD4i_R2L32"
+      ]
+    },
+    {
+      "donor": "D3",
+      "condition": "Stim8hr",
+      "lanes": [
+        "CD4i_R2L11"
+      ]
+    },
+    {
+      "donor": "D4",
+      "condition": "Rest",
+      "lanes": [
+        "CD4i_R2L13"
+      ]
+    },
+    {
+      "donor": "D4",
+      "condition": "Stim48hr",
+      "lanes": [
+        "CD4i_R2L41"
+      ]
+    },
+    {
+      "donor": "D4",
+      "condition": "Stim8hr",
+      "lanes": [
+        "CD4i_R2L16"
+      ]
+    }
+  ],
+  "limitations": [
+    "Rest is unstimulated, not a confirmed 0 h.",
+    "The smoke subset may not represent the full dataset; pretraining overlap is unknown.",
+    "D1/D2 48 h is confounded with sequencing run; R2 analysis cannot rule out lane effects.",
+    "Inspect lanes_by_donor_condition: distinct condition-specific lanes confound the outcome.",
+    "A time/condition prediction is not proof of intrinsic dynamics or individual trajectories.",
+    "Same-donor splits share experimental samples and sequencing lanes; cells are not independent biological replicates."
+  ],
+  "same_donor_split": {
+    "seed": 0,
+    "strategy": "random cells within each donor and condition",
+    "fractions": {
+      "train": 0.7,
+      "validation": 0.2,
+      "test": 0.1
+    },
+    "counts": [
+      {
+        "donor": "D1",
+        "condition": "Rest",
+        "same_donor_split": "test",
+        "cells": 10
+      },
+      {
+        "donor": "D1",
+        "condition": "Rest",
+        "same_donor_split": "train",
+        "cells": 70
+      },
+      {
+        "donor": "D1",
+        "condition": "Rest",
+        "same_donor_split": "validation",
+        "cells": 20
+      },
+      {
+        "donor": "D1",
+        "condition": "Stim48hr",
+        "same_donor_split": "test",
+        "cells": 10
+      },
+      {
+        "donor": "D1",
+        "condition": "Stim48hr",
+        "same_donor_split": "train",
+        "cells": 70
+      },
+      {
+        "donor": "D1",
+        "condition": "Stim48hr",
+        "same_donor_split": "validation",
+        "cells": 20
+      },
+      {
+        "donor": "D1",
+        "condition": "Stim8hr",
+        "same_donor_split": "test",
+        "cells": 10
+      },
+      {
+        "donor": "D1",
+        "condition": "Stim8hr",
+        "same_donor_split": "train",
+        "cells": 70
+      },
+      {
+        "donor": "D1",
+        "condition": "Stim8hr",
+        "same_donor_split": "validation",
+        "cells": 20
+      },
+      {
+        "donor": "D2",
+        "condition": "Rest",
+        "same_donor_split": "test",
+        "cells": 10
+      },
+      {
+        "donor": "D2",
+        "condition": "Rest",
+        "same_donor_split": "train",
+        "cells": 70
+      },
+      {
+        "donor": "D2",
+        "condition": "Rest",
+        "same_donor_split": "validation",
+        "cells": 20
+      },
+      {
+        "donor": "D2",
+        "condition": "Stim48hr",
+        "same_donor_split": "test",
+        "cells": 10
+      },
+      {
+        "donor": "D2",
+        "condition": "Stim48hr",
+        "same_donor_split": "train",
+        "cells": 70
+      },
+      {
+        "donor": "D2",
+        "condition": "Stim48hr",
+        "same_donor_split": "validation",
+        "cells": 20
+      },
+      {
+        "donor": "D2",
+        "condition": "Stim8hr",
+        "same_donor_split": "test",
+        "cells": 10
+      },
+      {
+        "donor": "D2",
+        "condition": "Stim8hr",
+        "same_donor_split": "train",
+        "cells": 70
+      },
+      {
+        "donor": "D2",
+        "condition": "Stim8hr",
+        "same_donor_split": "validation",
+        "cells": 20
+      },
+      {
+        "donor": "D3",
+        "condition": "Rest",
+        "same_donor_split": "test",
+        "cells": 10
+      },
+      {
+        "donor": "D3",
+        "condition": "Rest",
+        "same_donor_split": "train",
+        "cells": 70
+      },
+      {
+        "donor": "D3",
+        "condition": "Rest",
+        "same_donor_split": "validation",
+        "cells": 20
+      },
+      {
+        "donor": "D3",
+        "condition": "Stim48hr",
+        "same_donor_split": "test",
+        "cells": 10
+      },
+      {
+        "donor": "D3",
+        "condition": "Stim48hr",
+        "same_donor_split": "train",
+        "cells": 70
+      },
+      {
+        "donor": "D3",
+        "condition": "Stim48hr",
+        "same_donor_split": "validation",
+        "cells": 20
+      },
+      {
+        "donor": "D3",
+        "condition": "Stim8hr",
+        "same_donor_split": "test",
+        "cells": 10
+      },
+      {
+        "donor": "D3",
+        "condition": "Stim8hr",
+        "same_donor_split": "train",
+        "cells": 70
+      },
+      {
+        "donor": "D3",
+        "condition": "Stim8hr",
+        "same_donor_split": "validation",
+        "cells": 20
+      },
+      {
+        "donor": "D4",
+        "condition": "Rest",
+        "same_donor_split": "test",
+        "cells": 10
+      },
+      {
+        "donor": "D4",
+        "condition": "Rest",
+        "same_donor_split": "train",
+        "cells": 70
+      },
+      {
+        "donor": "D4",
+        "condition": "Rest",
+        "same_donor_split": "validation",
+        "cells": 20
+      },
+      {
+        "donor": "D4",
+        "condition": "Stim48hr",
+        "same_donor_split": "test",
+        "cells": 10
+      },
+      {
+        "donor": "D4",
+        "condition": "Stim48hr",
+        "same_donor_split": "train",
+        "cells": 70
+      },
+      {
+        "donor": "D4",
+        "condition": "Stim48hr",
+        "same_donor_split": "validation",
+        "cells": 20
+      },
+      {
+        "donor": "D4",
+        "condition": "Stim8hr",
+        "same_donor_split": "test",
+        "cells": 10
+      },
+      {
+        "donor": "D4",
+        "condition": "Stim8hr",
+        "same_donor_split": "train",
+        "cells": 70
+      },
+      {
+        "donor": "D4",
+        "condition": "Stim8hr",
+        "same_donor_split": "validation",
+        "cells": 20
+      }
+    ]
+  }
+}

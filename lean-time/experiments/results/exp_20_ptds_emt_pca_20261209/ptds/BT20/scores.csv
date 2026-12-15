@@ -1,0 +1,13 @@
+dataset,analysis,representation,model,time_label,test_n,forced_correct,forced_recall,uncertain,accepted_correct,accepted_wrong
+PTDS,PTDS BT20 train-to-test,cellnet,gaussian,24,6,4,0.6666666666666666,0,4,2
+PTDS,PTDS BT20 train-to-test,cellnet,gaussian,48,6,0,0.0,0,0,6
+PTDS,PTDS BT20 train-to-test,cellnet,gaussian,6,6,2,0.3333333333333333,0,2,4
+PTDS,PTDS BT20 train-to-test,cellnet,kde,24,6,4,0.6666666666666666,0,4,2
+PTDS,PTDS BT20 train-to-test,cellnet,kde,48,6,2,0.3333333333333333,0,2,4
+PTDS,PTDS BT20 train-to-test,cellnet,kde,6,6,4,0.6666666666666666,0,4,2
+PTDS,PTDS BT20 train-to-test,protein,gaussian,24,6,6,1.0,0,6,0
+PTDS,PTDS BT20 train-to-test,protein,gaussian,48,6,3,0.5,0,3,3
+PTDS,PTDS BT20 train-to-test,protein,gaussian,6,6,1,0.16666666666666666,0,1,5
+PTDS,PTDS BT20 train-to-test,protein,kde,24,6,5,0.8333333333333334,0,5,1
+PTDS,PTDS BT20 train-to-test,protein,kde,48,6,3,0.5,0,3,3
+PTDS,PTDS BT20 train-to-test,protein,kde,6,6,5,0.8333333333333334,0,5,1

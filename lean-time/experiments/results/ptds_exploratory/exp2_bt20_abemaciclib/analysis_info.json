@@ -1,0 +1,11 @@
+{
+  "input_dir": "/mnt/hbnas/home/chloe30/lean-time/experiments/results/ptds_exploratory/exp1_bt20_abemaciclib",
+  "input_dir_at_execution": "/mnt/hbnas/home/chloe30/lean-time/experiments/results/exp1_bt20_abemaciclib",
+  "protein": {
+    "matrix_row": 2178,
+    "uniprotID": "P11802",
+    "geneName": "CDK4"
+  },
+  "method": "Differences of group means on original and log2 scales; no imputation or added normalization.",
+  "limitations": "Descriptive only. Control independence and batch matching are unknown; no significance tests."
+}

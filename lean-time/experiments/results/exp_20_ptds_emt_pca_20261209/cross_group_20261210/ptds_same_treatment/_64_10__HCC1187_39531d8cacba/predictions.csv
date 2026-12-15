@@ -1,0 +1,13 @@
+profile_row,cell_line,treatment,control_batch,time_h,machine,condition,split,NY_Label,Drug_Type,n_samples,dataset,time_label,analysis,representation,model,raw_prediction,uncertain,prediction,log_density_6,log_density_24,log_density_48
+1506,HCC1187,#64@10,,24,WAF,HCC1187|#64@10,test,,single,2,ptds_same_treatment,24,ptds_same_treatment: #64@10 -> HCC1187,protein,gaussian,6,False,6,-3.156093240783327,-21.43212113539817,-8.650585217705103
+1507,HCC1187,#64@10,,48,WAF,HCC1187|#64@10,test,,single,2,ptds_same_treatment,48,ptds_same_treatment: #64@10 -> HCC1187,protein,gaussian,48,False,48,-2.82340065310758,-5.109911850517852,-2.6069497769880527
+1508,HCC1187,#64@10,,6,WAF,HCC1187|#64@10,test,,single,3,ptds_same_treatment,6,ptds_same_treatment: #64@10 -> HCC1187,protein,gaussian,48,False,48,-2.501486358777501,-3.9488048085230285,-2.063663871136003
+1506,HCC1187,#64@10,,24,WAF,HCC1187|#64@10,test,,single,2,ptds_same_treatment,24,ptds_same_treatment: #64@10 -> HCC1187,protein,kde,48,False,48,-6.1159832399751775,-15.40595851769488,-2.627893188343941
+1507,HCC1187,#64@10,,48,WAF,HCC1187|#64@10,test,,single,2,ptds_same_treatment,48,ptds_same_treatment: #64@10 -> HCC1187,protein,kde,6,False,6,-3.070123866804001,-3.5112155143748867,-3.594091598404864
+1508,HCC1187,#64@10,,6,WAF,HCC1187|#64@10,test,,single,3,ptds_same_treatment,6,ptds_same_treatment: #64@10 -> HCC1187,protein,kde,6,False,6,-2.698450412452459,-3.1509762291013397,-3.017275429707925
+1506,HCC1187,#64@10,,24,WAF,HCC1187|#64@10,test,,single,2,ptds_same_treatment,24,ptds_same_treatment: #64@10 -> HCC1187,cellnet,gaussian,6,False,6,-2.377550201949569,-2.8989897814692682,-2.4606915003649754
+1507,HCC1187,#64@10,,48,WAF,HCC1187|#64@10,test,,single,2,ptds_same_treatment,48,ptds_same_treatment: #64@10 -> HCC1187,cellnet,gaussian,24,False,24,-1.4063895667524209,-1.0241719017029403,-1.0711420487554995
+1508,HCC1187,#64@10,,6,WAF,HCC1187|#64@10,test,,single,3,ptds_same_treatment,6,ptds_same_treatment: #64@10 -> HCC1187,cellnet,gaussian,48,False,48,-1.4960109285846979,-1.2374330816124077,-1.2107006643329306
+1506,HCC1187,#64@10,,24,WAF,HCC1187|#64@10,test,,single,2,ptds_same_treatment,24,ptds_same_treatment: #64@10 -> HCC1187,cellnet,kde,24,False,24,-2.5543393973654243,-2.3391540072183883,-2.7576381329471706
+1507,HCC1187,#64@10,,48,WAF,HCC1187|#64@10,test,,single,2,ptds_same_treatment,48,ptds_same_treatment: #64@10 -> HCC1187,cellnet,kde,24,False,24,-1.5319372589206313,-1.1954561474568903,-1.433559641674808
+1508,HCC1187,#64@10,,6,WAF,HCC1187|#64@10,test,,single,3,ptds_same_treatment,6,ptds_same_treatment: #64@10 -> HCC1187,cellnet,kde,24,False,24,-1.7003897859836057,-1.3808381006990689,-1.6872570629137191

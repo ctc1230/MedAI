@@ -1,0 +1,66 @@
+{
+  "control_samples": 730,
+  "cell_lines": 18,
+  "proteins": 2522,
+  "control_batches": [
+    "single"
+  ],
+  "samples_with_biorep_label": 0,
+  "min_observations_per_time_and_block": 2,
+  "bootstrap_cell_lines": 1000,
+  "seed": 0,
+  "converted": "lean-time/experiments/results/latent-vae-20261201-0454/converted",
+  "work_dir": "lean-time/experiments/results/latent-vae-20261201-0454/work_single",
+  "comparison_summary": [
+    {
+      "early_h": 6,
+      "late_h": 24,
+      "lines_with_matched_blocks": 18,
+      "proteins_with_at_least_3_lines": 2522,
+      "rms_of_mean_change_z": 0.13484420533613647,
+      "noise_rms_of_mean_change_z": 0.11782629173132346,
+      "excess_rms_of_mean_change_z": 0.06557381100393048,
+      "median_line_rms_change_z": 0.4292985174788658,
+      "median_line_noise_rms_z": 0.47125321195513703,
+      "median_line_excess_rms_z": 0.0
+    },
+    {
+      "early_h": 24,
+      "late_h": 48,
+      "lines_with_matched_blocks": 18,
+      "proteins_with_at_least_3_lines": 2522,
+      "rms_of_mean_change_z": 0.12832892041207655,
+      "noise_rms_of_mean_change_z": 0.10708910205294023,
+      "excess_rms_of_mean_change_z": 0.07071234712286131,
+      "median_line_rms_change_z": 0.3857476599266061,
+      "median_line_noise_rms_z": 0.39344433076964486,
+      "median_line_excess_rms_z": 0.0
+    },
+    {
+      "early_h": 6,
+      "late_h": 48,
+      "lines_with_matched_blocks": 18,
+      "proteins_with_at_least_3_lines": 2522,
+      "rms_of_mean_change_z": 0.16773511430408528,
+      "noise_rms_of_mean_change_z": 0.11468207209443654,
+      "excess_rms_of_mean_change_z": 0.12240543660610427,
+      "median_line_rms_change_z": 0.4546653526215828,
+      "median_line_noise_rms_z": 0.4265013102959812,
+      "median_line_excess_rms_z": 0.12825635515888595
+    }
+  ],
+  "limitations": [
+    "Observational snapshots: changes are not individual-cell trajectories or proof of intrinsic dynamics.",
+    "Matching controls for line, instrument and control batch only; plate and run order are unavailable.",
+    "Independence of samples and groups is unknown; inspect the number of recorded BioRep labels.",
+    "Bootstrap resamples cell lines, not measurements; intervals omit within-line measurement uncertainty.",
+    "Intervals are descriptive, not hypothesis tests or multiple-testing-adjusted discoveries.",
+    "RMS changes are nonnegative and include measurement noise.",
+    "Noise columns (noise_rms_z, noise_sd_z, excess_rms_z) use each protein's replicate variance and observed count per line/instrument/batch/time group, propagated assuming independent samples. Unknown sample dependence (shared plates, runs, technical replicates) can make the estimate too small or too large, so it may be unreliable.",
+    "Replicate variances from 2-3 samples are imprecise; excess RMS = sqrt(max(RMS^2 - noise^2, 0)) is a descriptive difference, not a significance test or a validated noise floor.",
+    "Within-group sample spread is descriptive, not a significance threshold or the uncertainty of a mean.",
+    "Matched instrument/batch contrasts are equally weighted within each cell line.",
+    "Values are step-1 per-sample centered and protein-scaled; global abundance shifts are removed.",
+    "Protein coverage differs between comparisons and cell lines."
+  ]
+}

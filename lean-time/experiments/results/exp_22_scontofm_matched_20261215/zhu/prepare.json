@@ -1,0 +1,21 @@
+{
+  "source_files_sha256": {
+    "D1_Stim48hr.assigned_guide.h5ad": "31c65f55b8a09a56695d278d04256f51e9b3484488f86dbd11bc4338c4443579",
+    "D1_Stim8hr.assigned_guide.h5ad": "1ce16b7339dc68333092699bd999287a8a3ba9672b1d238fb5c42f94f58286bc",
+    "D2_Stim48hr.assigned_guide.h5ad": "a40cc15d3c03885a5f825217e8ff12515d205ed58fc8c707d8ffa33942d361e7",
+    "D2_Stim8hr.assigned_guide.h5ad": "8f284b1ae66d51532790097644a2cc28c41ef34ae588a79ae8c52bea863978f7",
+    "D3_Stim48hr.assigned_guide.h5ad": "ddeaf39701c7ad312708ed5e3d1e54833953c7b4b35b1aa15476301f27345cdb",
+    "D3_Stim8hr.assigned_guide.h5ad": "f94a3b1736d26a0660eb75a5a878d76f94d6ab50d61d83019ad12e468d954da0",
+    "D4_Stim48hr.assigned_guide.h5ad": "d7920e1a665221cc52a6e8efcd335ccdec4ea4de03fa8435501e7d151ee9de07",
+    "D4_Stim8hr.assigned_guide.h5ad": "f2e348deb009245176e28c0cd8a4dcd58484334c25e0dac2ccb84b765e2e1bb7"
+  },
+  "dataset": "zhu",
+  "mapped_cellnet_genes": 18122,
+  "source": "lean-time/experiments/results/exp_15_cellnet/zhu_20261208",
+  "gtf": "None",
+  "source_sha256": {
+    "embeddings.npz": "5477b6f5f96804bafef363a2f17800a84c7b0cd6d89815ecab86e4143bb6df29",
+    "sample_metadata.csv": "ec16e2912dce3e403b55d8869d7133e5a41fe3ce32981acb3fa054f43956183e",
+    "summary.json": "33cff149d51bfc33e3e4d59752b4a405a97412b84880890352b417f583605b5c"
+  }
+}

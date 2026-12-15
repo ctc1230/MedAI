@@ -1,0 +1,13 @@
+# Large data/model binaries (kept on the NAS, not in git)
+*.npz
+*.ckpt
+*.pt
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Nested clone of this repo
+/MedAI/

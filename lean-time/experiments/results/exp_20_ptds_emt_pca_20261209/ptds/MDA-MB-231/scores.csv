@@ -1,0 +1,13 @@
+dataset,analysis,representation,model,time_label,test_n,forced_correct,forced_recall,uncertain,accepted_correct,accepted_wrong
+PTDS,PTDS MDA-MB-231 train-to-test,cellnet,gaussian,24,8,6,0.75,0,6,2
+PTDS,PTDS MDA-MB-231 train-to-test,cellnet,gaussian,48,8,2,0.25,2,2,4
+PTDS,PTDS MDA-MB-231 train-to-test,cellnet,gaussian,6,8,1,0.125,0,1,7
+PTDS,PTDS MDA-MB-231 train-to-test,cellnet,kde,24,8,6,0.75,0,6,2
+PTDS,PTDS MDA-MB-231 train-to-test,cellnet,kde,48,8,2,0.25,2,2,4
+PTDS,PTDS MDA-MB-231 train-to-test,cellnet,kde,6,8,1,0.125,0,1,7
+PTDS,PTDS MDA-MB-231 train-to-test,protein,gaussian,24,8,8,1.0,0,8,0
+PTDS,PTDS MDA-MB-231 train-to-test,protein,gaussian,48,8,0,0.0,1,0,7
+PTDS,PTDS MDA-MB-231 train-to-test,protein,gaussian,6,8,0,0.0,0,0,8
+PTDS,PTDS MDA-MB-231 train-to-test,protein,kde,24,8,7,0.875,0,7,1
+PTDS,PTDS MDA-MB-231 train-to-test,protein,kde,48,8,3,0.375,0,3,5
+PTDS,PTDS MDA-MB-231 train-to-test,protein,kde,6,8,0,0.0,0,0,8

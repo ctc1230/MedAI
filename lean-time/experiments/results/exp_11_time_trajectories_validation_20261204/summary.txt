@@ -1,0 +1,12 @@
+y = log2 change vs line's untreated start
+PTDS: 5493 profiles (5404 treated, 89 untreated), 18 lines; times [6, 24, 48]
+  PTDS: no untreated baseline, so left out: DU4475 @ WAE, HCC1187 @ WAE, HCC38 @ D, HCC70 @ WAF, MCF7 @ WAE, MDA-MB-231 @ D, MDA-MB-453 @ WAE, MDA-MB-468 @ WAE, T47D @ WAE
+  treated series per time: 6h=1835, 24h=1794, 48h=1775
+  untreated series per time: 6h=37, 24h=26, 48h=26
+mtPTDS: 2205 profiles (2172 treated, 33 untreated), 3 lines; times [0, 2, 4, 6, 8, 10, 12, 24, 36, 48, 60]
+  treated series per time: 2h=224, 4h=221, 6h=222, 8h=212, 10h=219, 12h=224, 24h=214, 36h=216, 48h=216, 60h=204
+  untreated series per time: 0h=4, 2h=3, 4h=3, 6h=3, 8h=3, 10h=3, 12h=3, 24h=3, 36h=3, 48h=3, 60h=2
+
+Proteins plotted (fig 2): O00391_QSOX1, P04264_KRT1, P07996_THBS1, O95563_MPC2, P02656_APOC3, P35625_TIMP3, Q12789_GTF3C1, P04114_APOB, Q16850_CYP51A1, P08670_VIM, Q01581_HMGCS1, O94901_SUN1
+Untreated = PTDS 'untreated', mtPTDS 'DMSO' (0 h) and 'blk' (inferred no-drug control).
+Descriptive only: no tests; CI is across line series and assumes they are independent.

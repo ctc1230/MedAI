@@ -1,0 +1,29 @@
+{
+  "sample_count": 45,
+  "protein_rows": 5585,
+  "samples_by_group_and_time": {
+    "no_drug_6h": 12,
+    "no_drug_24h": 12,
+    "no_drug_48h": 12,
+    "treated_6h": 3,
+    "treated_24h": 3,
+    "treated_48h": 3
+  },
+  "missing_values": 121655,
+  "nonpositive_values": 0,
+  "histograms": {
+    "bins_per_panel": 40,
+    "original_display_range": [
+      0.0,
+      145013.26999999996
+    ],
+    "original_upper_limit": "99th percentile across all observed selected intensities",
+    "log2_display_range": [
+      2.7439651341298603,
+      22.53565650287322
+    ],
+    "y_axis": "percent of observed protein rows per bin in each sample"
+  },
+  "sample_median_trends": "Each point is a sample's median across observed protein rows; the line connects medians of usable sample medians at each time. Log2 medians use positive values only; empty samples are excluded.",
+  "interpretation": "Descriptive only; control independence and batch matching are unknown. Original values are preserved without imputation or added normalization. Log2 plots exclude missing and nonpositive values."
+}

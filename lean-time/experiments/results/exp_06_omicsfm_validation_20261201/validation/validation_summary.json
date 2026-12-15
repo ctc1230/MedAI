@@ -1,0 +1,45 @@
+{
+  "checkpoint": "rednaSander/omicsfm/proteomics_esmc",
+  "checkpoint_revision": "71d857da1db9de896514322aa8b8d7a85396a698",
+  "checkpoint_sha256": "24d8ff13accde57846018f01c5db86c548004b64a36d553f9707651d02458e57",
+  "esmc_cache_sha256": "4dd78c33dda5ff4fa5097416f96b7508ac537cbfadf1b45274aad6ad99520c7b",
+  "work_dir": "/mnt/hbnas/home/chloe30/lean-time/experiments/results/latent-vae-20261201-0454/work_single",
+  "seed": 0,
+  "device": "cpu",
+  "batch_size": 8,
+  "logistic_regression_c": 1.0,
+  "embedding_passes": 1,
+  "max_proteins_per_pass": 1024,
+  "train_counts_6_24_48h": [
+    1617,
+    1604,
+    1561
+  ],
+  "validation_counts_6_24_48h": [
+    212,
+    201,
+    199
+  ],
+  "majority_class_h": 6,
+  "majority_validation_accuracy": 0.3464052287581699,
+  "validation_accuracy": 0.4591503267973856,
+  "validation_balanced_accuracy": 0.45681676633110796,
+  "validation_log_loss": 1.0191273891287274,
+  "validation_confusion_rows_true_columns_predicted": [
+    [
+      124,
+      53,
+      35
+    ],
+    [
+      72,
+      68,
+      61
+    ],
+    [
+      39,
+      71,
+      89
+    ]
+  ]
+}

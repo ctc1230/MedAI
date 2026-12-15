@@ -1,0 +1,151 @@
+{
+  "data_dir": "/mnt/hbnas/home/cellweb/CellCodeSpace/data/zhu2025_cd4t/smoke_20k",
+  "input_dir": "lean-time/experiments/results/exp_15_cellnet/zhu_20261208",
+  "pca_dir": "lean-time/experiments/results/exp_17_zhu_cellnet_pca/all_donors_20261209",
+  "release": "/mnt/hbnas/home/cellweb/CellCodeSpace/repos/CellNet",
+  "source_h5ad_sha256": {
+    "D1_Stim48hr.assigned_guide.h5ad": "31c65f55b8a09a56695d278d04256f51e9b3484488f86dbd11bc4338c4443579",
+    "D1_Stim8hr.assigned_guide.h5ad": "1ce16b7339dc68333092699bd999287a8a3ba9672b1d238fb5c42f94f58286bc",
+    "D2_Stim48hr.assigned_guide.h5ad": "a40cc15d3c03885a5f825217e8ff12515d205ed58fc8c707d8ffa33942d361e7",
+    "D2_Stim8hr.assigned_guide.h5ad": "8f284b1ae66d51532790097644a2cc28c41ef34ae588a79ae8c52bea863978f7",
+    "D3_Stim48hr.assigned_guide.h5ad": "ddeaf39701c7ad312708ed5e3d1e54833953c7b4b35b1aa15476301f27345cdb",
+    "D3_Stim8hr.assigned_guide.h5ad": "f94a3b1736d26a0660eb75a5a878d76f94d6ab50d61d83019ad12e468d954da0",
+    "D4_Stim48hr.assigned_guide.h5ad": "d7920e1a665221cc52a6e8efcd335ccdec4ea4de03fa8435501e7d151ee9de07",
+    "D4_Stim8hr.assigned_guide.h5ad": "f2e348deb009245176e28c0cd8a4dcd58484334c25e0dac2ccb84b765e2e1bb7"
+  },
+  "experiment15_sha256": {
+    "embeddings.npz": "5477b6f5f96804bafef363a2f17800a84c7b0cd6d89815ecab86e4143bb6df29",
+    "sample_metadata.csv": "ec16e2912dce3e403b55d8869d7133e5a41fe3ce32981acb3fa054f43956183e",
+    "summary.json": "33cff149d51bfc33e3e4d59752b4a405a97412b84880890352b417f583605b5c"
+  },
+  "experiment17_sha256": {
+    "pca_model.npz": "e7749833c0a9ffb3df927ad85e743eda677325acd79cf98e7b0ca89dd1a77173",
+    "pca_coordinates.csv": "89483fced76ad85155929c73a80336f6843a90932d6775dbc87804ffbeb3bf88",
+    "summary.json": "f496f4d35e36dec61743f4e077e2128db585d5d4db48d8e9291fb30ed11dfb80"
+  },
+  "reference_donor": "D3",
+  "test_donors": [
+    "D4",
+    "D1",
+    "D2"
+  ],
+  "rna_input": "All input UMI counts normalized per cell to 10000 and log1p; then keep CellNet-mapped genes as in experiment 15",
+  "mapped_genes": 18122,
+  "pca": "Separate unscaled feature PCAs, fit only on D3",
+  "distribution_scoring": "D3-only common RMS scaling of the two PCs, Gaussian and KDE with equal priors and identical dimensionless bandwidth grids",
+  "uncertainty": "5th percentile of each D3 class's leave-one-out log density; uncertain when below both thresholds",
+  "bandwidth_candidates": [
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.6
+  ],
+  "representations": {
+    "rna": {
+      "d3_pca_explained_variance_ratio": [
+        0.06493587046861649,
+        0.0445411279797554
+      ],
+      "d3_score_rms_scale": 14.82135009765625,
+      "classes": {
+        "Stim8hr": {
+          "center_pc1_pc2": [
+            10.509206008659682,
+            0.24639800687215713
+          ],
+          "covariance_pc": [
+            [
+              21.757145209345836,
+              -10.179970053239465
+            ],
+            [
+              -10.179970053239465,
+              85.50591168750464
+            ]
+          ],
+          "kde_bandwidth_scaled": 0.2,
+          "gaussian_log_density_threshold_scaled": -3.5486715544804945,
+          "kde_log_density_threshold_scaled": -3.2070594352056863
+        },
+        "Stim48hr": {
+          "center_pc1_pc2": [
+            -10.509209571332171,
+            -0.24646724625945637
+          ],
+          "covariance_pc": [
+            [
+              18.35270997657635,
+              4.948004676672893
+            ],
+            [
+              4.948004676672893,
+              94.92615550254331
+            ]
+          ],
+          "kde_bandwidth_scaled": 0.15,
+          "gaussian_log_density_threshold_scaled": -3.3550116522948983,
+          "kde_log_density_threshold_scaled": -2.516816201566249
+        }
+      }
+    },
+    "cellnet": {
+      "d3_pca_explained_variance_ratio": [
+        0.22836200892925262,
+        0.20779702067375183
+      ],
+      "d3_score_rms_scale": 0.8299046766515422,
+      "classes": {
+        "Stim8hr": {
+          "center_pc1_pc2": [
+            0.35650360950000015,
+            -0.3438883318365
+          ],
+          "covariance_pc": [
+            [
+              0.2879045036654388,
+              0.11066304897899937
+            ],
+            [
+              0.11066304897899937,
+              0.1475292186182397
+            ]
+          ],
+          "kde_bandwidth_scaled": 0.15,
+          "gaussian_log_density_threshold_scaled": -2.5706561367627483,
+          "kde_log_density_threshold_scaled": -2.8962692164267354
+        },
+        "Stim48hr": {
+          "center_pc1_pc2": [
+            -0.3565036312500001,
+            0.3438886072850001
+          ],
+          "covariance_pc": [
+            [
+              0.18383923687566875,
+              0.1370087063614355
+            ],
+            [
+              0.1370087063614355,
+              0.276459690316984
+            ]
+          ],
+          "kde_bandwidth_scaled": 0.15,
+          "gaussian_log_density_threshold_scaled": -2.664809472389933,
+          "kde_log_density_threshold_scaled": -2.361579878404457
+        }
+      }
+    }
+  },
+  "limitations": [
+    "The 2D axes, units, scales and explained variances are representation-specific.",
+    "D3 PCA was fitted before leave-one-out bandwidth and threshold selection.",
+    "Thresholds are heuristic reference-density flags, not calibrated error probabilities.",
+    "Time and lane are confounded for each donor; D1/D2 time and run are also confounded.",
+    "All donors and cells were used in previous analyses; this is not a new independent dataset.",
+    "RNA and CellNet use different transformations and dimensions; this cannot establish causal improvement."
+  ]
+}

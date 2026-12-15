@@ -1,0 +1,13 @@
+profile_row,cell_line,treatment,control_batch,time_h,machine,condition,split,NY_Label,Drug_Type,n_samples,dataset,time_label,analysis,representation,model,raw_prediction,uncertain,prediction,log_density_6,log_density_24,log_density_48
+3106,HCC38,#56@10,,24,WAE,HCC38|#56@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #56@10 -> HCC38,protein,gaussian,6,False,6,-1.280399846040314,-1.88791063083297,-1.4058113856921681
+3107,HCC38,#56@10,,48,WAE,HCC38|#56@10,train,,single,2,ptds_same_treatment,48,ptds_same_treatment: #56@10 -> HCC38,protein,gaussian,48,False,48,-1.1353365861657394,-1.7055129939347182,-1.037507190722347
+3108,HCC38,#56@10,,6,WAE,HCC38|#56@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #56@10 -> HCC38,protein,gaussian,6,False,6,-1.4201905000575392,-1.974875233495599,-1.620480413270199
+3106,HCC38,#56@10,,24,WAE,HCC38|#56@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #56@10 -> HCC38,protein,kde,6,False,6,-0.8852389794078688,-1.4907723082879083,-1.0998358750617052
+3107,HCC38,#56@10,,48,WAE,HCC38|#56@10,train,,single,2,ptds_same_treatment,48,ptds_same_treatment: #56@10 -> HCC38,protein,kde,48,False,48,-1.2921072274093208,-1.6337047182995628,-1.091749072196817
+3108,HCC38,#56@10,,6,WAE,HCC38|#56@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #56@10 -> HCC38,protein,kde,6,False,6,-0.9306607587081621,-1.5385605236567965,-1.178944055363973
+3106,HCC38,#56@10,,24,WAE,HCC38|#56@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #56@10 -> HCC38,cellnet,gaussian,24,False,24,-2.3113922671560263,-2.0375879237391743,-2.8033423892327227
+3107,HCC38,#56@10,,48,WAE,HCC38|#56@10,train,,single,2,ptds_same_treatment,48,ptds_same_treatment: #56@10 -> HCC38,cellnet,gaussian,24,False,24,-2.1096849928005836,-1.8984142452994504,-2.492227886806112
+3108,HCC38,#56@10,,6,WAE,HCC38|#56@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #56@10 -> HCC38,cellnet,gaussian,24,False,24,-1.754648235856506,-1.652756329492433,-1.8986982049262182
+3106,HCC38,#56@10,,24,WAE,HCC38|#56@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #56@10 -> HCC38,cellnet,kde,24,False,24,-2.3225477786469995,-2.265351264305427,-2.3615463197615023
+3107,HCC38,#56@10,,48,WAE,HCC38|#56@10,train,,single,2,ptds_same_treatment,48,ptds_same_treatment: #56@10 -> HCC38,cellnet,kde,24,False,24,-2.2658196120961334,-2.1924718959186262,-2.2875263145025375
+3108,HCC38,#56@10,,6,WAE,HCC38|#56@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #56@10 -> HCC38,cellnet,kde,48,False,48,-1.8910578117666261,-1.9248513322728396,-1.881402653796568

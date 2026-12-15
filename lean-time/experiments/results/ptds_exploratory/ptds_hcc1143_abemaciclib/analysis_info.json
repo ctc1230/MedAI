@@ -1,0 +1,13 @@
+{
+  "metadata_file": "/mnt/hbnas/home/chloe30/PTV-1/data/01_sample_info.xlsx",
+  "matrix_file": "/mnt/hbnas/home/chloe30/PTV-1/data/02_protein_intensity_matrix.xlsx",
+  "selected_samples": 9,
+  "selected_conditions": 1,
+  "excluded_control_or_zero_dose_rows_in_metadata": 1117,
+  "selected_nonpositive_intensities_treated_as_missing": 0,
+  "protein_count": 5585,
+  "duplicate_protein_id_rows": 7,
+  "fdr_threshold": 0.05,
+  "minimum_absolute_log2_change": 0.0,
+  "method": "Unpaired Welch test on log2 positive intensities; BH per condition and time pair; no imputation"
+}

@@ -1,0 +1,13 @@
+dataset,analysis,representation,model,time_label,test_n,forced_correct,forced_recall,uncertain,accepted_correct,accepted_wrong
+PTDS,PTDS HCC1937 train-to-test,cellnet,gaussian,24,13,9,0.6923076923076923,1,9,3
+PTDS,PTDS HCC1937 train-to-test,cellnet,gaussian,48,14,2,0.14285714285714285,1,2,11
+PTDS,PTDS HCC1937 train-to-test,cellnet,gaussian,6,13,1,0.07692307692307693,0,1,12
+PTDS,PTDS HCC1937 train-to-test,cellnet,kde,24,13,7,0.5384615384615384,1,7,5
+PTDS,PTDS HCC1937 train-to-test,cellnet,kde,48,14,4,0.2857142857142857,1,4,9
+PTDS,PTDS HCC1937 train-to-test,cellnet,kde,6,13,1,0.07692307692307693,1,1,11
+PTDS,PTDS HCC1937 train-to-test,protein,gaussian,24,13,11,0.8461538461538461,0,11,2
+PTDS,PTDS HCC1937 train-to-test,protein,gaussian,48,14,1,0.07142857142857142,1,1,12
+PTDS,PTDS HCC1937 train-to-test,protein,gaussian,6,13,0,0.0,0,0,13
+PTDS,PTDS HCC1937 train-to-test,protein,kde,24,13,9,0.6923076923076923,0,9,4
+PTDS,PTDS HCC1937 train-to-test,protein,kde,48,14,7,0.5,1,7,6
+PTDS,PTDS HCC1937 train-to-test,protein,kde,6,13,1,0.07692307692307693,0,1,12

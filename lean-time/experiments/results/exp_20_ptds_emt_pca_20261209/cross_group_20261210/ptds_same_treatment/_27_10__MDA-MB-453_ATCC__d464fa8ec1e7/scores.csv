@@ -1,0 +1,13 @@
+dataset,analysis,representation,model,time_label,test_n,forced_correct,forced_recall,uncertain,accepted_correct,accepted_wrong
+ptds_same_treatment,ptds_same_treatment: #27@10 -> MDA-MB-453(ATCC),cellnet,gaussian,24,2,1,0.5,0,1,1
+ptds_same_treatment,ptds_same_treatment: #27@10 -> MDA-MB-453(ATCC),cellnet,gaussian,48,2,0,0.0,0,0,2
+ptds_same_treatment,ptds_same_treatment: #27@10 -> MDA-MB-453(ATCC),cellnet,gaussian,6,2,0,0.0,0,0,2
+ptds_same_treatment,ptds_same_treatment: #27@10 -> MDA-MB-453(ATCC),cellnet,kde,24,2,2,1.0,0,2,0
+ptds_same_treatment,ptds_same_treatment: #27@10 -> MDA-MB-453(ATCC),cellnet,kde,48,2,0,0.0,0,0,2
+ptds_same_treatment,ptds_same_treatment: #27@10 -> MDA-MB-453(ATCC),cellnet,kde,6,2,0,0.0,0,0,2
+ptds_same_treatment,ptds_same_treatment: #27@10 -> MDA-MB-453(ATCC),protein,gaussian,24,2,0,0.0,0,0,2
+ptds_same_treatment,ptds_same_treatment: #27@10 -> MDA-MB-453(ATCC),protein,gaussian,48,2,2,1.0,0,2,0
+ptds_same_treatment,ptds_same_treatment: #27@10 -> MDA-MB-453(ATCC),protein,gaussian,6,2,1,0.5,0,1,1
+ptds_same_treatment,ptds_same_treatment: #27@10 -> MDA-MB-453(ATCC),protein,kde,24,2,0,0.0,0,0,2
+ptds_same_treatment,ptds_same_treatment: #27@10 -> MDA-MB-453(ATCC),protein,kde,48,2,2,1.0,0,2,0
+ptds_same_treatment,ptds_same_treatment: #27@10 -> MDA-MB-453(ATCC),protein,kde,6,2,1,0.5,0,1,1

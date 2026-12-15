@@ -1,0 +1,81 @@
+{
+  "input_dir": "lean-time/experiments/results/exp_15_cellnet/zhu_20261208",
+  "pca_dir": "lean-time/experiments/results/exp_17_zhu_cellnet_pca/all_donors_20261209",
+  "input_sha256": {
+    "embeddings.npz": "5477b6f5f96804bafef363a2f17800a84c7b0cd6d89815ecab86e4143bb6df29",
+    "sample_metadata.csv": "ec16e2912dce3e403b55d8869d7133e5a41fe3ce32981acb3fa054f43956183e",
+    "summary.json": "33cff149d51bfc33e3e4d59752b4a405a97412b84880890352b417f583605b5c"
+  },
+  "pca_sha256": {
+    "pca_model.npz": "e7749833c0a9ffb3df927ad85e743eda677325acd79cf98e7b0ca89dd1a77173",
+    "pca_coordinates.csv": "89483fced76ad85155929c73a80336f6843a90932d6775dbc87804ffbeb3bf88",
+    "summary.json": "f496f4d35e36dec61743f4e077e2128db585d5d4db48d8e9291fb30ed11dfb80"
+  },
+  "reference_donor": "D3",
+  "evaluation_donors": [
+    "D4",
+    "D1",
+    "D2"
+  ],
+  "class_priors": "equal",
+  "pca": "saved D3-only fit; unscaled embedding",
+  "kde_bandwidth_candidates": [
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.6
+  ],
+  "distribution_parameters": {
+    "Stim8hr": {
+      "mean": [
+        0.35650360950000004,
+        -0.3438883318364999
+      ],
+      "covariance": [
+        [
+          0.28790450366543885,
+          0.11066304897899937
+        ],
+        [
+          0.11066304897899937,
+          0.14752921861823962
+        ]
+      ],
+      "kde_bandwidth": 0.1,
+      "gaussian_log_density_threshold": -2.1977672723732633,
+      "kde_log_density_threshold": -2.484318147244994
+    },
+    "Stim48hr": {
+      "mean": [
+        -0.3565036312499999,
+        0.343888607285
+      ],
+      "covariance": [
+        [
+          0.18383923687566878,
+          0.13700870636143545
+        ],
+        [
+          0.13700870636143545,
+          0.27645969031698403
+        ]
+      ],
+      "kde_bandwidth": 0.1,
+      "gaussian_log_density_threshold": -2.2919206080004515,
+      "kde_log_density_threshold": -2.230278059962183
+    }
+  },
+  "threshold_method": "5th percentile of each class's D3 leave-one-out log density; uncertain if below both class thresholds",
+  "baseline": "D3-standardized 768-dimensional embedding logistic regression, C=1, max_iter=3000",
+  "limitations": [
+    "D3 PCA was fitted on all D3 cells before leave-one-out bandwidth/threshold estimation.",
+    "Thresholds are heuristic reference-density flags, not calibrated error probabilities.",
+    "D4 and other donors were used in earlier analyses; this is not a new independent dataset.",
+    "Time and lane are confounded for all donors; D1/D2 time and run are also confounded.",
+    "The classifier only compares 8 h and 48 h; other conditions may be assigned unless flagged."
+  ]
+}

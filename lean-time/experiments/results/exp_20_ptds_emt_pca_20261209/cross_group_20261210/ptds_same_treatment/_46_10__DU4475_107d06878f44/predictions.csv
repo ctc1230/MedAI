@@ -1,0 +1,13 @@
+profile_row,cell_line,treatment,control_batch,time_h,machine,condition,split,NY_Label,Drug_Type,n_samples,dataset,time_label,analysis,representation,model,raw_prediction,uncertain,prediction,log_density_6,log_density_24,log_density_48
+705,DU4475,#46@10,,24,D,DU4475|#46@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #46@10 -> DU4475,protein,gaussian,6,False,6,-1.976282828215288,-2.0245343048982125,-2.0091088556527437
+706,DU4475,#46@10,,48,D,DU4475|#46@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #46@10 -> DU4475,protein,gaussian,6,False,6,-1.9899582090479977,-2.53444871449909,-2.481739014530478
+707,DU4475,#46@10,,6,D,DU4475|#46@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #46@10 -> DU4475,protein,gaussian,6,False,6,-2.431196921135924,-3.219355804025526,-3.1318460300289837
+705,DU4475,#46@10,,24,D,DU4475|#46@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #46@10 -> DU4475,protein,kde,6,False,6,-4.428370414948289,-4.998586369497168,-4.704339652171441
+706,DU4475,#46@10,,48,D,DU4475|#46@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #46@10 -> DU4475,protein,kde,48,True,uncertain,-5.649113215626178,-4.951525391974796,-4.234634567400571
+707,DU4475,#46@10,,6,D,DU4475|#46@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #46@10 -> DU4475,protein,kde,48,True,uncertain,-7.997637688204033,-6.426671815262546,-5.5241763630549325
+705,DU4475,#46@10,,24,D,DU4475|#46@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #46@10 -> DU4475,cellnet,gaussian,6,False,6,-0.9773085753392274,-1.092703545833198,-1.00811385931476
+706,DU4475,#46@10,,48,D,DU4475|#46@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #46@10 -> DU4475,cellnet,gaussian,6,False,6,-2.2607587071842152,-2.6765427416527126,-2.636552732608762
+707,DU4475,#46@10,,6,D,DU4475|#46@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #46@10 -> DU4475,cellnet,gaussian,6,False,6,-2.628574179876492,-3.263785611816444,-3.259857618008476
+705,DU4475,#46@10,,24,D,DU4475|#46@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #46@10 -> DU4475,cellnet,kde,6,False,6,-1.5362844856363116,-1.987222857106958,-1.7273037492546783
+706,DU4475,#46@10,,48,D,DU4475|#46@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #46@10 -> DU4475,cellnet,kde,6,False,6,-2.213291184122819,-2.8794228152049737,-2.5386122689207067
+707,DU4475,#46@10,,6,D,DU4475|#46@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #46@10 -> DU4475,cellnet,kde,6,False,6,-2.855262818154653,-3.833179073474869,-2.9368524056048813

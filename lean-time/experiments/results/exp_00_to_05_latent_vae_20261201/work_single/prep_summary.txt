@@ -1,0 +1,7 @@
+PTDS profiles: 6093 ({'train': 4862, 'val': 618, 'test': 613})
+mtPTDS profiles: 2205
+proteins: 2522 (from 3516 shared, min_frac=0.5 on PTDS train, mt_min_frac=0.0)
+controls: single
+observed entries: PTDS 83.3%, mtPTDS 53.9%
+PTDS times: [6, 24, 48]
+mtPTDS times: [0, 2, 4, 6, 8, 10, 12, 24, 36, 48, 60]

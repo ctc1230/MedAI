@@ -1,0 +1,13 @@
+dataset,analysis,representation,model,time_label,test_n,forced_correct,forced_recall,uncertain,accepted_correct,accepted_wrong
+PTDS,PTDS HS578T train-to-test,cellnet,gaussian,24,15,11,0.7333333333333333,1,11,3
+PTDS,PTDS HS578T train-to-test,cellnet,gaussian,48,15,5,0.3333333333333333,1,4,10
+PTDS,PTDS HS578T train-to-test,cellnet,gaussian,6,15,5,0.3333333333333333,0,5,10
+PTDS,PTDS HS578T train-to-test,cellnet,kde,24,15,12,0.8,1,11,3
+PTDS,PTDS HS578T train-to-test,cellnet,kde,48,15,4,0.26666666666666666,2,3,10
+PTDS,PTDS HS578T train-to-test,cellnet,kde,6,15,6,0.4,0,6,9
+PTDS,PTDS HS578T train-to-test,protein,gaussian,24,15,1,0.06666666666666667,1,0,14
+PTDS,PTDS HS578T train-to-test,protein,gaussian,48,15,4,0.26666666666666666,1,4,10
+PTDS,PTDS HS578T train-to-test,protein,gaussian,6,15,13,0.8666666666666667,0,13,2
+PTDS,PTDS HS578T train-to-test,protein,kde,24,15,13,0.8666666666666667,0,13,2
+PTDS,PTDS HS578T train-to-test,protein,kde,48,15,4,0.26666666666666666,1,3,11
+PTDS,PTDS HS578T train-to-test,protein,kde,6,15,9,0.6,0,9,6

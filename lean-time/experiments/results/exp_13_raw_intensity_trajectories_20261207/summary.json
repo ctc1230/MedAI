@@ -1,0 +1,14 @@
+{
+  "proteins": [
+    "P62829_RPL23",
+    "P52209_PGD",
+    "Q86YQ8_CPNE8"
+  ],
+  "conditions": {
+    "PTDS": 2168,
+    "mtPTDS": 280
+  },
+  "controls": "single",
+  "min_proteins": 200,
+  "note": "Uncentered log2 input intensities; individual rows may not be independent. mtPTDS blk is an inferred untreated control, not a confirmed label."
+}

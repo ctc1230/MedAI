@@ -1,0 +1,13 @@
+dataset,analysis,representation,model,time_label,test_n,forced_correct,forced_recall,uncertain,accepted_correct,accepted_wrong
+ptds_same_treatment,ptds_same_treatment: #34@10 -> DU4475,cellnet,gaussian,24,1,0,0.0,0,0,1
+ptds_same_treatment,ptds_same_treatment: #34@10 -> DU4475,cellnet,gaussian,48,1,1,1.0,0,1,0
+ptds_same_treatment,ptds_same_treatment: #34@10 -> DU4475,cellnet,gaussian,6,1,0,0.0,0,0,1
+ptds_same_treatment,ptds_same_treatment: #34@10 -> DU4475,cellnet,kde,24,1,0,0.0,0,0,1
+ptds_same_treatment,ptds_same_treatment: #34@10 -> DU4475,cellnet,kde,48,1,0,0.0,0,0,1
+ptds_same_treatment,ptds_same_treatment: #34@10 -> DU4475,cellnet,kde,6,1,1,1.0,0,1,0
+ptds_same_treatment,ptds_same_treatment: #34@10 -> DU4475,protein,gaussian,24,1,0,0.0,0,0,1
+ptds_same_treatment,ptds_same_treatment: #34@10 -> DU4475,protein,gaussian,48,1,1,1.0,0,1,0
+ptds_same_treatment,ptds_same_treatment: #34@10 -> DU4475,protein,gaussian,6,1,0,0.0,0,0,1
+ptds_same_treatment,ptds_same_treatment: #34@10 -> DU4475,protein,kde,24,1,0,0.0,0,0,1
+ptds_same_treatment,ptds_same_treatment: #34@10 -> DU4475,protein,kde,48,1,1,1.0,0,1,0
+ptds_same_treatment,ptds_same_treatment: #34@10 -> DU4475,protein,kde,6,1,0,0.0,0,0,1

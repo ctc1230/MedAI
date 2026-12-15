@@ -1,0 +1,94 @@
+Variance partition of PTDS protein profiles (6/24/48 h)
+profiles: 6093 (treated + untreated), proteins: 2522, cell lines: 18, treatments: 225, instruments: 3
+profiles per time [6, 24, 48 h]: [2073, 2035, 1985]
+order: instrument -> cell_line -> drug -> time -> time_x_cell_line -> time_x_drug -> residual
+missing values: each protein uses only its measured profiles
+
+proteins analysed: 2522 (>= 30 measured profiles)
+
+Average share of each protein's variance (rows sum to ~1 over the factors + residual):
+                  mean share  median share  chance if pure noise  permutation null (mean)
+instrument            0.0654        0.0519                0.0003                      NaN
+cell_line             0.4699        0.4601                0.0028                      NaN
+drug                  0.0718        0.0586                0.0368                      NaN
+time                  0.0034        0.0016                0.0003                      NaN
+time_x_cell_line      0.0084        0.0075                0.0056                      NaN
+time_x_drug           0.0293        0.0276                0.0686                      NaN
+residual              0.3518        0.3493                   NaN                      NaN
+time_related          0.0412        0.0392                0.0745                   0.0304
+
+Time-related share beyond the permutation null per protein:
+  mean 0.0108, median 0.0079, 90th percentile 0.0233
+  proteins with > 5% beyond null: 28, > 10%: 1, > 20%: 0
+
+Top 25 proteins by time-related share beyond null:
+       feature  time  time_x_cell_line  time_x_drug  time_related_beyond_null  drug  cell_line  residual
+  P62857_RPS28 0.081             0.039        0.051                     0.122 0.082      0.167     0.501
+   P12830_CDH1 0.078             0.040        0.043                     0.097 0.058      0.418     0.303
+  P02656_APOC3 0.025             0.022        0.079                     0.085 0.114      0.224     0.491
+   P31350_RRM2 0.010             0.031        0.081                     0.084 0.274      0.239     0.347
+ Q01581_HMGCS1 0.042             0.028        0.036                     0.084 0.074      0.565     0.247
+  P62888_RPL30 0.021             0.026        0.076                     0.080 0.078      0.259     0.525
+ P62314_SNRPD1 0.028             0.019        0.065                     0.077 0.083      0.269     0.504
+  P11388_TOP2A 0.034             0.018        0.062                     0.076 0.121      0.371     0.344
+   P08865_RPSA 0.041             0.018        0.053                     0.071 0.157      0.328     0.359
+  P05387_RPLP2 0.040             0.024        0.042                     0.071 0.110      0.376     0.406
+   P17844_DDX5 0.051             0.016        0.029                     0.070 0.073      0.447     0.341
+  P52292_KPNA2 0.012             0.014        0.065                     0.069 0.105      0.512     0.261
+  P63220_RPS21 0.041             0.014        0.057                     0.068 0.212      0.161     0.470
+  P35625_TIMP3 0.027             0.028        0.055                     0.066 0.121      0.418     0.347
+   P62805_H4C1 0.031             0.023        0.059                     0.066 0.115      0.271     0.461
+O14979_HNRNPDL 0.048             0.016        0.027                     0.065 0.044      0.500     0.324
+   O95445_APOM 0.003             0.021        0.087                     0.064 0.196      0.114     0.525
+    O00767_SCD 0.049             0.017        0.047                     0.061 0.096      0.404     0.345
+  P25398_RPS12 0.036             0.015        0.050                     0.061 0.104      0.225     0.493
+  P46778_RPL21 0.003             0.033        0.059                     0.059 0.220      0.232     0.448
+ P18065_IGFBP2 0.006             0.022        0.081                     0.058 0.147      0.138     0.603
+ P62906_RPL10A 0.014             0.021        0.059                     0.057 0.101      0.433     0.370
+ P62750_RPL23A 0.008             0.016        0.061                     0.057 0.086      0.403     0.391
+   P04843_RPN1 0.022             0.019        0.046                     0.055 0.069      0.491     0.349
+  P63244_RACK1 0.028             0.015        0.045                     0.055 0.132      0.410     0.361
+
+Untreated controls only (90 profiles): instrument -> cell line -> time -> residual
+            mean share  chance if pure noise
+instrument      0.1192                0.0225
+cell_line       0.5372                0.1910
+time            0.0107                0.0225
+residual        0.3329                   NaN
+  A time share well above chance here means part of the 'time' signal is culture time
+  (cells growing, medium ageing), not the drug acting.
+
+PCA view (top 50 components of the zero-filled profiles):
+  how much of each component is time-related vs drug / cell line / instrument
+feature  fraction_of_total_variance  instrument  cell_line  drug  time_related  residual
+    PC1                       0.104       0.132      0.678 0.107         0.007     0.076
+    PC2                       0.065       0.279      0.388 0.171         0.012     0.150
+    PC3                       0.050       0.063      0.841 0.021         0.011     0.064
+    PC4                       0.048       0.068      0.859 0.010         0.008     0.054
+    PC5                       0.038       0.079      0.787 0.079         0.004     0.050
+    PC6                       0.033       0.025      0.770 0.141         0.005     0.059
+    PC7                       0.029       0.033      0.903 0.014         0.004     0.046
+    PC8                       0.029       0.032      0.845 0.028         0.013     0.082
+    PC9                       0.026       0.047      0.854 0.026         0.017     0.057
+   PC10                       0.023       0.018      0.909 0.010         0.008     0.054
+   PC11                       0.022       0.083      0.795 0.029         0.013     0.080
+   PC12                       0.020       0.096      0.731 0.050         0.016     0.107
+   PC13                       0.019       0.011      0.794 0.064         0.015     0.116
+   PC14                       0.016       0.019      0.856 0.030         0.013     0.082
+   PC15                       0.016       0.002      0.867 0.031         0.014     0.086
+   PC16                       0.014       0.029      0.738 0.033         0.026     0.175
+   PC17                       0.013       0.055      0.834 0.014         0.006     0.092
+   PC18                       0.012       0.027      0.443 0.093         0.082     0.356
+   PC19                       0.008       0.094      0.323 0.046         0.048     0.489
+   PC20                       0.007       0.045      0.506 0.139         0.035     0.275
+  time-related share, PCs 1-10 (variance-weighted): 0.0087
+  time-related share, PCs 11-50 (variance-weighted): 0.0446
+
+How to read:
+  - 'time' + 'time x cell line' + 'time x drug' = everything that changes with time.
+  - Compare it with its permutation null: only the excess is real time signal. The 'chance if
+    pure noise' column overstates chance (most variance is not noise); trust the null.
+  - If the time-related share is small on average but large for a minority of proteins,
+    the signal is real but concentrated: a reconstruction objective will under-weight it.
+  - If time is small in the top PCs but larger in later ones, time lives in low-variance
+    directions, which is why PCA-10 and 10-d latents miss it.

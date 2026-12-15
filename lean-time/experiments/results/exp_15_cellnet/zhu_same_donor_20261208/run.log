@@ -1,0 +1,50 @@
+D1 Rest: 100/511 eligible
+D1 Stim8hr: 100/525 eligible
+D1 Stim48hr: 100/527 eligible
+D2 Rest: 100/564 eligible
+D2 Stim8hr: 100/583 eligible
+D2 Stim48hr: 100/614 eligible
+D3 Rest: 100/514 eligible
+D3 Stim8hr: 100/566 eligible
+D3 Stim48hr: 100/558 eligible
+D4 Rest: 100/540 eligible
+D4 Stim8hr: 100/564 eligible
+D4 Stim48hr: 100/586 eligible
+first batch: embeddings (4, 768), mapping 18122/18130
+main_validation_D3 cellnet: balanced accuracy 0.930
+main_validation_D3 rna: balanced accuracy 0.960
+main_validation_D3 technical: balanced accuracy 0.333
+main_test_D4 cellnet: balanced accuracy 0.953
+main_test_D4 rna: balanced accuracy 0.957
+main_test_D4 technical: balanced accuracy 0.333
+same_run_R2_D3_to_D4 cellnet: balanced accuracy 0.970
+same_run_R2_D3_to_D4 rna: balanced accuracy 0.985
+same_run_R2_D3_to_D4 technical: balanced accuracy 0.450
+same_run_R2_D4_to_D3 cellnet: balanced accuracy 0.965
+same_run_R2_D4_to_D3 rna: balanced accuracy 0.990
+same_run_R2_D4_to_D3 technical: balanced accuracy 0.485
+same_donor_D1_validation cellnet: balanced accuracy 1.000
+same_donor_D1_validation rna: balanced accuracy 1.000
+same_donor_D1_validation technical: balanced accuracy 0.800
+same_donor_D1_test cellnet: balanced accuracy 1.000
+same_donor_D1_test rna: balanced accuracy 1.000
+same_donor_D1_test technical: balanced accuracy 0.833
+same_donor_D2_validation cellnet: balanced accuracy 1.000
+same_donor_D2_validation rna: balanced accuracy 1.000
+same_donor_D2_validation technical: balanced accuracy 0.750
+same_donor_D2_test cellnet: balanced accuracy 0.967
+same_donor_D2_test rna: balanced accuracy 1.000
+same_donor_D2_test technical: balanced accuracy 0.633
+same_donor_D3_validation cellnet: balanced accuracy 0.933
+same_donor_D3_validation rna: balanced accuracy 0.967
+same_donor_D3_validation technical: balanced accuracy 0.417
+same_donor_D3_test cellnet: balanced accuracy 0.967
+same_donor_D3_test rna: balanced accuracy 1.000
+same_donor_D3_test technical: balanced accuracy 0.500
+same_donor_D4_validation cellnet: balanced accuracy 1.000
+same_donor_D4_validation rna: balanced accuracy 1.000
+same_donor_D4_validation technical: balanced accuracy 0.517
+same_donor_D4_test cellnet: balanced accuracy 0.933
+same_donor_D4_test rna: balanced accuracy 0.967
+same_donor_D4_test technical: balanced accuracy 0.533
+Results: lean-time/experiments/results/exp_15_cellnet_zhu_same_donor_20261208

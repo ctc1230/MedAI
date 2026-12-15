@@ -1,0 +1,354 @@
+{
+  "model": "CellNet",
+  "release": "/mnt/hbnas/home/cellweb/CellCodeSpace/repos/CellNet",
+  "asset_sha256": {
+    "weights/cellnet.pt": "d30ee4ce69428bc9c7967ff3480d636329408e7b6924ce55cacbeede157a2e9c",
+    "weights/config.json": "b43cc76daa89ad4c7313091f4e77bfbe39e200946f4305397e5a2ce01089715f",
+    "assets/gene_vocab.json": "44a59603c671bf6ac8a7b8bc7e58d86c6b5785bc428993abcb467ac3650a8663",
+    "assets/species_layouts.npz": "297c026fff6456249b136f1b206de439bbdb8d61f04c76c985682e5243b7dd28"
+  },
+  "checkpoint_loaded_strictly": true,
+  "encoder_frozen": true,
+  "seed": 0,
+  "per_donor_condition": 100,
+  "n_genes": 18130,
+  "mapping": {
+    "species": "Human",
+    "input_genes": 18130,
+    "mapped_genes": 18122,
+    "unknown_genes": [
+      "ENSG00000148362",
+      "ENSG00000290796",
+      "ENSG00000290798",
+      "ENSG00000290988",
+      "ENSG00000291110",
+      "ENSG00000291122",
+      "ENSG00000291135",
+      "CUSTOM001_PuroR"
+    ],
+    "input_scale": "counts",
+    "expression_storage_dtype": "float16"
+  },
+  "input": "/mnt/hbnas/home/cellweb/CellCodeSpace/data/zhu2025_cd4t/smoke_20k",
+  "scores": [
+    {
+      "evaluation": "main_validation_D3",
+      "features": "cellnet",
+      "train_n": 600,
+      "test_n": 300,
+      "balanced_accuracy": 0.93,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          92,
+          1,
+          7
+        ],
+        [
+          0,
+          87,
+          13
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "main_validation_D3",
+      "features": "rna",
+      "train_n": 600,
+      "test_n": 300,
+      "balanced_accuracy": 0.96,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          93,
+          0,
+          7
+        ],
+        [
+          0,
+          95,
+          5
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "main_validation_D3",
+      "features": "technical",
+      "train_n": 600,
+      "test_n": 300,
+      "balanced_accuracy": 0.3333333333333333,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          0,
+          0,
+          100
+        ],
+        [
+          0,
+          0,
+          100
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "main_test_D4",
+      "features": "cellnet",
+      "train_n": 600,
+      "test_n": 300,
+      "balanced_accuracy": 0.9533333333333333,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          94,
+          2,
+          4
+        ],
+        [
+          1,
+          92,
+          7
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "main_test_D4",
+      "features": "rna",
+      "train_n": 600,
+      "test_n": 300,
+      "balanced_accuracy": 0.9566666666666667,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          95,
+          0,
+          5
+        ],
+        [
+          2,
+          92,
+          6
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "main_test_D4",
+      "features": "technical",
+      "train_n": 600,
+      "test_n": 300,
+      "balanced_accuracy": 0.3333333333333333,
+      "chance": 0.3333333333333333,
+      "classes": [
+        "Rest",
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          0,
+          0,
+          100
+        ],
+        [
+          0,
+          0,
+          100
+        ],
+        [
+          0,
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_run_R2_D3_to_D4",
+      "features": "cellnet",
+      "train_n": 200,
+      "test_n": 200,
+      "balanced_accuracy": 0.97,
+      "chance": 0.5,
+      "classes": [
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          96,
+          4
+        ],
+        [
+          2,
+          98
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_run_R2_D3_to_D4",
+      "features": "rna",
+      "train_n": 200,
+      "test_n": 200,
+      "balanced_accuracy": 0.985,
+      "chance": 0.5,
+      "classes": [
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          98,
+          2
+        ],
+        [
+          1,
+          99
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_run_R2_D3_to_D4",
+      "features": "technical",
+      "train_n": 200,
+      "test_n": 200,
+      "balanced_accuracy": 0.44999999999999996,
+      "chance": 0.5,
+      "classes": [
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          21,
+          79
+        ],
+        [
+          31,
+          69
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_run_R2_D4_to_D3",
+      "features": "cellnet",
+      "train_n": 200,
+      "test_n": 200,
+      "balanced_accuracy": 0.965,
+      "chance": 0.5,
+      "classes": [
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          99,
+          1
+        ],
+        [
+          6,
+          94
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_run_R2_D4_to_D3",
+      "features": "rna",
+      "train_n": 200,
+      "test_n": 200,
+      "balanced_accuracy": 0.99,
+      "chance": 0.5,
+      "classes": [
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          98,
+          2
+        ],
+        [
+          0,
+          100
+        ]
+      ]
+    },
+    {
+      "evaluation": "same_run_R2_D4_to_D3",
+      "features": "technical",
+      "train_n": 200,
+      "test_n": 200,
+      "balanced_accuracy": 0.485,
+      "chance": 0.5,
+      "classes": [
+        "Stim8hr",
+        "Stim48hr"
+      ],
+      "confusion_rows_true": [
+        [
+          39,
+          61
+        ],
+        [
+          42,
+          58
+        ]
+      ]
+    }
+  ],
+  "limitations": [
+    "Rest is unstimulated, not a confirmed 0 h.",
+    "The smoke subset may not represent the full dataset; pretraining overlap is unknown.",
+    "D1/D2 48 h is confounded with sequencing run; R2 analysis cannot rule out lane effects.",
+    "Selected cells occupy one distinct lane per donor/condition; lane and condition are confounded (see sample_metadata.csv).",
+    "A time/condition prediction is not proof of intrinsic dynamics or individual trajectories."
+  ]
+}

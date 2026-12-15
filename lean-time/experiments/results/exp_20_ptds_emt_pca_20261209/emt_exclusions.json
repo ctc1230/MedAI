@@ -1,0 +1,50 @@
+[
+  {
+    "cell_line": "MCF7",
+    "inducer": "TGFB1",
+    "reference": "experiment1",
+    "test": "experiment2",
+    "missing_or_small": {
+      "experiment1": [],
+      "experiment2": [
+        "7d"
+      ]
+    }
+  },
+  {
+    "cell_line": "MCF7",
+    "inducer": "TGFB1",
+    "reference": "experiment2",
+    "test": "experiment1",
+    "missing_or_small": {
+      "experiment2": [
+        "7d"
+      ],
+      "experiment1": []
+    }
+  },
+  {
+    "cell_line": "OVCA420",
+    "inducer": "TGFB1",
+    "reference": "experiment1",
+    "test": "experiment2",
+    "missing_or_small": {
+      "experiment1": [
+        "7d"
+      ],
+      "experiment2": []
+    }
+  },
+  {
+    "cell_line": "OVCA420",
+    "inducer": "TGFB1",
+    "reference": "experiment2",
+    "test": "experiment1",
+    "missing_or_small": {
+      "experiment2": [],
+      "experiment1": [
+        "7d"
+      ]
+    }
+  }
+]

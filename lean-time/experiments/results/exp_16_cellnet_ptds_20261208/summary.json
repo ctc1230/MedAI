@@ -1,0 +1,4900 @@
+{
+  "dataset": "PTDS",
+  "input": "lean-time/experiments/results/exp_00_to_05_latent_vae_20261201/work_single",
+  "release": "/mnt/hbnas/home/cellweb/CellCodeSpace/repos/CellNet",
+  "asset_sha256": {
+    "weights/cellnet.pt": "d30ee4ce69428bc9c7967ff3480d636329408e7b6924ce55cacbeede157a2e9c",
+    "weights/config.json": "b43cc76daa89ad4c7313091f4e77bfbe39e200946f4305397e5a2ce01089715f",
+    "assets/gene_vocab.json": "44a59603c671bf6ac8a7b8bc7e58d86c6b5785bc428993abcb467ac3650a8663",
+    "assets/species_layouts.npz": "297c026fff6456249b136f1b206de439bbdb8d61f04c76c985682e5243b7dd28"
+  },
+  "checkpoint_loaded_strictly": true,
+  "encoder_frozen": true,
+  "gene_gtf": "/mnt/hbnas/home/cellweb/CellCodeSpace/data/reference_genome/release-98/Homo_sapiens.GRCh38.98.gtf.gz",
+  "gene_gtf_sha256": "7966e412a6c5864f232ebcb40d67f9ab873064af090dac28a8cab013aaea18b7",
+  "mapping_status_counts": {
+    "mapped": 2486,
+    "unmapped_or_ambiguous_symbol": 33,
+    "duplicate_gene": 2,
+    "not_in_cellnet_layout": 1
+  },
+  "n_profiles": 6003,
+  "times_h": [
+    6,
+    24,
+    48
+  ],
+  "classes": "drug-treated, replicate-averaged PTDS profiles",
+  "input_scale": "protein relative intensity, normalized over all measured proteins, log1p; not RNA counts",
+  "split": "within cell line, existing condition-level train/validation/test",
+  "scores": [
+    {
+      "cell_line": "BT20",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 266,
+      "test_n": 18,
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.888888888888889,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT20",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 266,
+      "test_n": 18,
+      "accuracy": 0.7777777777777778,
+      "balanced_accuracy": 0.7777777777777777,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          1,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT20",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 266,
+      "test_n": 18,
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.8888888888888888,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT20",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 266,
+      "test_n": 18,
+      "accuracy": 0.9444444444444444,
+      "balanced_accuracy": 0.9444444444444445,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT20",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 266,
+      "test_n": 18,
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.8888888888888888,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT20",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 266,
+      "test_n": 18,
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.8888888888888888,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT20",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 266,
+      "test_n": 18,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT20",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 266,
+      "test_n": 18,
+      "accuracy": 0.9444444444444444,
+      "balanced_accuracy": 0.9444444444444445,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT20",
+      "split": "val",
+      "features": "technical",
+      "train_n": 266,
+      "test_n": 18,
+      "accuracy": 0.3333333333333333,
+      "balanced_accuracy": 0.3333333333333333,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT20",
+      "split": "test",
+      "features": "technical",
+      "train_n": 266,
+      "test_n": 18,
+      "accuracy": 0.3888888888888889,
+      "balanced_accuracy": 0.3888888888888889,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT549",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 234,
+      "test_n": 27,
+      "accuracy": 0.8518518518518519,
+      "balanced_accuracy": 0.8518518518518517,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          1,
+          8,
+          0
+        ],
+        [
+          0,
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT549",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 234,
+      "test_n": 24,
+      "accuracy": 0.875,
+      "balanced_accuracy": 0.875,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          1,
+          7,
+          0
+        ],
+        [
+          0,
+          2,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT549",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 234,
+      "test_n": 27,
+      "accuracy": 0.9259259259259259,
+      "balanced_accuracy": 0.9259259259259259,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          1,
+          8,
+          0
+        ],
+        [
+          1,
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT549",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 234,
+      "test_n": 24,
+      "accuracy": 0.9583333333333334,
+      "balanced_accuracy": 0.9583333333333334,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          1
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT549",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 234,
+      "test_n": 27,
+      "accuracy": 0.9259259259259259,
+      "balanced_accuracy": 0.9259259259259259,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          1,
+          8,
+          0
+        ],
+        [
+          1,
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT549",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 234,
+      "test_n": 24,
+      "accuracy": 0.9583333333333334,
+      "balanced_accuracy": 0.9583333333333334,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          1
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT549",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 234,
+      "test_n": 27,
+      "accuracy": 0.8148148148148148,
+      "balanced_accuracy": 0.8148148148148148,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          3,
+          6,
+          0
+        ],
+        [
+          1,
+          1,
+          7
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT549",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 234,
+      "test_n": 24,
+      "accuracy": 0.9583333333333334,
+      "balanced_accuracy": 0.9583333333333334,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          1,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT549",
+      "split": "val",
+      "features": "technical",
+      "train_n": 234,
+      "test_n": 27,
+      "accuracy": 0.2222222222222222,
+      "balanced_accuracy": 0.2222222222222222,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          0,
+          5,
+          4
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          1,
+          6,
+          2
+        ]
+      ]
+    },
+    {
+      "cell_line": "BT549",
+      "split": "test",
+      "features": "technical",
+      "train_n": 234,
+      "test_n": 24,
+      "accuracy": 0.375,
+      "balanced_accuracy": 0.375,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          0,
+          5,
+          3
+        ],
+        [
+          0,
+          7,
+          1
+        ],
+        [
+          1,
+          5,
+          2
+        ]
+      ]
+    },
+    {
+      "cell_line": "DU4475",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 190,
+      "test_n": 19,
+      "accuracy": 0.7368421052631579,
+      "balanced_accuracy": 0.7027777777777778,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          1,
+          5,
+          0
+        ],
+        [
+          0,
+          3,
+          2
+        ]
+      ]
+    },
+    {
+      "cell_line": "DU4475",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 190,
+      "test_n": 18,
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.8968253968253969,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "DU4475",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 190,
+      "test_n": 19,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "DU4475",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 190,
+      "test_n": 18,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "DU4475",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 190,
+      "test_n": 19,
+      "accuracy": 0.9473684210526315,
+      "balanced_accuracy": 0.9583333333333334,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "DU4475",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 190,
+      "test_n": 18,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "DU4475",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 190,
+      "test_n": 19,
+      "accuracy": 0.8947368421052632,
+      "balanced_accuracy": 0.8666666666666667,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ]
+    },
+    {
+      "cell_line": "DU4475",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 190,
+      "test_n": 18,
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.8968253968253969,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "DU4475",
+      "split": "val",
+      "features": "technical",
+      "train_n": 190,
+      "test_n": 19,
+      "accuracy": 0.5263157894736842,
+      "balanced_accuracy": 0.47222222222222215,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          2,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "cell_line": "DU4475",
+      "split": "test",
+      "features": "technical",
+      "train_n": 190,
+      "test_n": 18,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.4523809523809524,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1143",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 383,
+      "test_n": 63,
+      "accuracy": 0.7777777777777778,
+      "balanced_accuracy": 0.7777777777777778,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          18,
+          2,
+          1
+        ],
+        [
+          5,
+          13,
+          3
+        ],
+        [
+          1,
+          2,
+          18
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1143",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 383,
+      "test_n": 27,
+      "accuracy": 0.7777777777777778,
+      "balanced_accuracy": 0.7777777777777777,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          3,
+          0
+        ],
+        [
+          2,
+          6,
+          1
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1143",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 383,
+      "test_n": 63,
+      "accuracy": 0.9206349206349206,
+      "balanced_accuracy": 0.9206349206349206,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          19,
+          1,
+          1
+        ],
+        [
+          1,
+          19,
+          1
+        ],
+        [
+          0,
+          1,
+          20
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1143",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 383,
+      "test_n": 27,
+      "accuracy": 0.9629629629629629,
+      "balanced_accuracy": 0.9629629629629629,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          0,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1143",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 383,
+      "test_n": 63,
+      "accuracy": 0.9047619047619048,
+      "balanced_accuracy": 0.9047619047619048,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          19,
+          1,
+          1
+        ],
+        [
+          1,
+          18,
+          2
+        ],
+        [
+          0,
+          1,
+          20
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1143",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 383,
+      "test_n": 27,
+      "accuracy": 0.9259259259259259,
+      "balanced_accuracy": 0.9259259259259259,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          2,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1143",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 383,
+      "test_n": 63,
+      "accuracy": 0.5873015873015873,
+      "balanced_accuracy": 0.5873015873015873,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          16,
+          1,
+          4
+        ],
+        [
+          4,
+          9,
+          8
+        ],
+        [
+          5,
+          4,
+          12
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1143",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 383,
+      "test_n": 27,
+      "accuracy": 0.6666666666666666,
+      "balanced_accuracy": 0.6666666666666666,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          5,
+          2,
+          2
+        ],
+        [
+          2,
+          7,
+          0
+        ],
+        [
+          1,
+          2,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1143",
+      "split": "val",
+      "features": "technical",
+      "train_n": 383,
+      "test_n": 63,
+      "accuracy": 0.2857142857142857,
+      "balanced_accuracy": 0.2857142857142857,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          4,
+          17,
+          0
+        ],
+        [
+          7,
+          14,
+          0
+        ],
+        [
+          9,
+          12,
+          0
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1143",
+      "split": "test",
+      "features": "technical",
+      "train_n": 383,
+      "test_n": 27,
+      "accuracy": 0.37037037037037035,
+      "balanced_accuracy": 0.3703703703703704,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          3,
+          0
+        ],
+        [
+          4,
+          4,
+          1
+        ],
+        [
+          4,
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1187",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 216,
+      "test_n": 12,
+      "accuracy": 0.8333333333333334,
+      "balanced_accuracy": 0.8333333333333334,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1187",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 216,
+      "test_n": 42,
+      "accuracy": 0.7857142857142857,
+      "balanced_accuracy": 0.7857142857142857,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          13,
+          1,
+          0
+        ],
+        [
+          3,
+          10,
+          1
+        ],
+        [
+          1,
+          3,
+          10
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1187",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 216,
+      "test_n": 12,
+      "accuracy": 0.9166666666666666,
+      "balanced_accuracy": 0.9166666666666666,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1187",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 216,
+      "test_n": 42,
+      "accuracy": 0.8809523809523809,
+      "balanced_accuracy": 0.880952380952381,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          2,
+          10,
+          2
+        ],
+        [
+          1,
+          0,
+          13
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1187",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 216,
+      "test_n": 12,
+      "accuracy": 0.9166666666666666,
+      "balanced_accuracy": 0.9166666666666666,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1187",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 216,
+      "test_n": 42,
+      "accuracy": 0.8809523809523809,
+      "balanced_accuracy": 0.880952380952381,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          2,
+          10,
+          2
+        ],
+        [
+          1,
+          0,
+          13
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1187",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 216,
+      "test_n": 12,
+      "accuracy": 0.4166666666666667,
+      "balanced_accuracy": 0.4166666666666667,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          3
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1187",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 216,
+      "test_n": 42,
+      "accuracy": 0.7619047619047619,
+      "balanced_accuracy": 0.7619047619047619,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          12,
+          0,
+          2
+        ],
+        [
+          0,
+          9,
+          5
+        ],
+        [
+          0,
+          3,
+          11
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1187",
+      "split": "val",
+      "features": "technical",
+      "train_n": 216,
+      "test_n": 12,
+      "accuracy": 0.5833333333333334,
+      "balanced_accuracy": 0.5833333333333334,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1187",
+      "split": "test",
+      "features": "technical",
+      "train_n": 216,
+      "test_n": 42,
+      "accuracy": 0.47619047619047616,
+      "balanced_accuracy": 0.4761904761904762,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          3,
+          1
+        ],
+        [
+          3,
+          10,
+          1
+        ],
+        [
+          6,
+          8,
+          0
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1395",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 433,
+      "test_n": 64,
+      "accuracy": 0.71875,
+      "balanced_accuracy": 0.7138888888888889,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          19,
+          5,
+          0
+        ],
+        [
+          2,
+          13,
+          5
+        ],
+        [
+          1,
+          5,
+          14
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1395",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 433,
+      "test_n": 58,
+      "accuracy": 0.7241379310344828,
+      "balanced_accuracy": 0.7219298245614034,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          17,
+          2,
+          1
+        ],
+        [
+          3,
+          12,
+          4
+        ],
+        [
+          2,
+          4,
+          13
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1395",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 433,
+      "test_n": 64,
+      "accuracy": 0.921875,
+      "balanced_accuracy": 0.9166666666666666,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          3
+        ],
+        [
+          0,
+          2,
+          18
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1395",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 433,
+      "test_n": 58,
+      "accuracy": 0.9310344827586207,
+      "balanced_accuracy": 0.9298245614035087,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          1,
+          16,
+          2
+        ],
+        [
+          0,
+          1,
+          18
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1395",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 433,
+      "test_n": 64,
+      "accuracy": 0.921875,
+      "balanced_accuracy": 0.9166666666666666,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          3
+        ],
+        [
+          0,
+          2,
+          18
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1395",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 433,
+      "test_n": 58,
+      "accuracy": 0.9310344827586207,
+      "balanced_accuracy": 0.9298245614035087,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          20,
+          0,
+          0
+        ],
+        [
+          1,
+          16,
+          2
+        ],
+        [
+          0,
+          1,
+          18
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1395",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 433,
+      "test_n": 64,
+      "accuracy": 0.546875,
+      "balanced_accuracy": 0.5416666666666666,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          15,
+          8,
+          1
+        ],
+        [
+          5,
+          10,
+          5
+        ],
+        [
+          2,
+          8,
+          10
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1395",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 433,
+      "test_n": 58,
+      "accuracy": 0.5344827586206896,
+      "balanced_accuracy": 0.531578947368421,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          14,
+          4,
+          2
+        ],
+        [
+          6,
+          7,
+          6
+        ],
+        [
+          2,
+          7,
+          10
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1395",
+      "split": "val",
+      "features": "technical",
+      "train_n": 433,
+      "test_n": 64,
+      "accuracy": 0.484375,
+      "balanced_accuracy": 0.47500000000000003,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          15,
+          9,
+          0
+        ],
+        [
+          5,
+          14,
+          1
+        ],
+        [
+          9,
+          9,
+          2
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1395",
+      "split": "test",
+      "features": "technical",
+      "train_n": 433,
+      "test_n": 58,
+      "accuracy": 0.41379310344827586,
+      "balanced_accuracy": 0.4131578947368421,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          10,
+          1
+        ],
+        [
+          4,
+          13,
+          2
+        ],
+        [
+          6,
+          11,
+          2
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1806",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 332,
+      "test_n": 60,
+      "accuracy": 0.8166666666666667,
+      "balanced_accuracy": 0.8201058201058201,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          19,
+          2,
+          0
+        ],
+        [
+          3,
+          14,
+          4
+        ],
+        [
+          1,
+          1,
+          16
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1806",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 332,
+      "test_n": 65,
+      "accuracy": 0.7692307692307693,
+      "balanced_accuracy": 0.7643020594965675,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          20,
+          2,
+          1
+        ],
+        [
+          4,
+          17,
+          2
+        ],
+        [
+          2,
+          4,
+          13
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1806",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 332,
+      "test_n": 60,
+      "accuracy": 0.9666666666666667,
+      "balanced_accuracy": 0.9682539682539683,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          21,
+          0,
+          0
+        ],
+        [
+          2,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          18
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1806",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 332,
+      "test_n": 65,
+      "accuracy": 0.9692307692307692,
+      "balanced_accuracy": 0.9679633867276888,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          23,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          1
+        ],
+        [
+          0,
+          1,
+          18
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1806",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 332,
+      "test_n": 60,
+      "accuracy": 0.9666666666666667,
+      "balanced_accuracy": 0.9656084656084656,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          21,
+          0,
+          0
+        ],
+        [
+          1,
+          20,
+          0
+        ],
+        [
+          0,
+          1,
+          17
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1806",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 332,
+      "test_n": 65,
+      "accuracy": 0.9384615384615385,
+      "balanced_accuracy": 0.9389778794813118,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          23,
+          0,
+          0
+        ],
+        [
+          1,
+          20,
+          2
+        ],
+        [
+          0,
+          1,
+          18
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1806",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 332,
+      "test_n": 60,
+      "accuracy": 0.7166666666666667,
+      "balanced_accuracy": 0.7063492063492064,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          18,
+          2,
+          1
+        ],
+        [
+          2,
+          16,
+          3
+        ],
+        [
+          1,
+          8,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1806",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 332,
+      "test_n": 65,
+      "accuracy": 0.7538461538461538,
+      "balanced_accuracy": 0.7345537757437071,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          22,
+          1,
+          0
+        ],
+        [
+          4,
+          19,
+          0
+        ],
+        [
+          1,
+          10,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1806",
+      "split": "val",
+      "features": "technical",
+      "train_n": 332,
+      "test_n": 60,
+      "accuracy": 0.4166666666666667,
+      "balanced_accuracy": 0.40740740740740744,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          10,
+          3
+        ],
+        [
+          5,
+          13,
+          3
+        ],
+        [
+          5,
+          9,
+          4
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1806",
+      "split": "test",
+      "features": "technical",
+      "train_n": 332,
+      "test_n": 65,
+      "accuracy": 0.35384615384615387,
+      "balanced_accuracy": 0.3455377574370709,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          14,
+          3
+        ],
+        [
+          8,
+          13,
+          2
+        ],
+        [
+          6,
+          9,
+          4
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1937",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 267,
+      "test_n": 25,
+      "accuracy": 0.84,
+      "balanced_accuracy": 0.8214285714285715,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          0,
+          2,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1937",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 267,
+      "test_n": 40,
+      "accuracy": 0.775,
+      "balanced_accuracy": 0.7783882783882784,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          3,
+          9,
+          1
+        ],
+        [
+          3,
+          2,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1937",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 267,
+      "test_n": 25,
+      "accuracy": 0.92,
+      "balanced_accuracy": 0.9047619047619048,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1937",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 267,
+      "test_n": 40,
+      "accuracy": 0.875,
+      "balanced_accuracy": 0.8772893772893773,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          2,
+          11,
+          0
+        ],
+        [
+          1,
+          2,
+          11
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1937",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 267,
+      "test_n": 25,
+      "accuracy": 0.92,
+      "balanced_accuracy": 0.9047619047619048,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          2,
+          5,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1937",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 267,
+      "test_n": 40,
+      "accuracy": 0.875,
+      "balanced_accuracy": 0.8772893772893773,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          2,
+          11,
+          0
+        ],
+        [
+          1,
+          2,
+          11
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1937",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 267,
+      "test_n": 25,
+      "accuracy": 0.72,
+      "balanced_accuracy": 0.6845238095238096,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          0,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1937",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 267,
+      "test_n": 40,
+      "accuracy": 0.575,
+      "balanced_accuracy": 0.5714285714285715,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          3,
+          1
+        ],
+        [
+          6,
+          4,
+          3
+        ],
+        [
+          2,
+          2,
+          10
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1937",
+      "split": "val",
+      "features": "technical",
+      "train_n": 267,
+      "test_n": 25,
+      "accuracy": 0.44,
+      "balanced_accuracy": 0.44047619047619047,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          5,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          0
+        ],
+        [
+          4,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC1937",
+      "split": "test",
+      "features": "technical",
+      "train_n": 267,
+      "test_n": 40,
+      "accuracy": 0.45,
+      "balanced_accuracy": 0.4542124542124542,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          3,
+          2
+        ],
+        [
+          5,
+          6,
+          2
+        ],
+        [
+          6,
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC38",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 204,
+      "test_n": 21,
+      "accuracy": 0.9523809523809523,
+      "balanced_accuracy": 0.9523809523809524,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC38",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 204,
+      "test_n": 27,
+      "accuracy": 0.7037037037037037,
+      "balanced_accuracy": 0.7037037037037037,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          1,
+          5,
+          3
+        ],
+        [
+          0,
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC38",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 204,
+      "test_n": 21,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC38",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 204,
+      "test_n": 27,
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.8888888888888888,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          2
+        ],
+        [
+          0,
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC38",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 204,
+      "test_n": 21,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          7
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC38",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 204,
+      "test_n": 27,
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.8888888888888888,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          2
+        ],
+        [
+          0,
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC38",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 204,
+      "test_n": 21,
+      "accuracy": 0.5714285714285714,
+      "balanced_accuracy": 0.5714285714285714,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          0,
+          4,
+          3
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC38",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 204,
+      "test_n": 27,
+      "accuracy": 0.4444444444444444,
+      "balanced_accuracy": 0.4444444444444444,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          3,
+          5,
+          1
+        ],
+        [
+          3,
+          3,
+          3
+        ],
+        [
+          0,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC38",
+      "split": "val",
+      "features": "technical",
+      "train_n": 204,
+      "test_n": 21,
+      "accuracy": 0.47619047619047616,
+      "balanced_accuracy": 0.4761904761904762,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          0,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          4,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC38",
+      "split": "test",
+      "features": "technical",
+      "train_n": 204,
+      "test_n": 27,
+      "accuracy": 0.48148148148148145,
+      "balanced_accuracy": 0.48148148148148145,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          6,
+          1,
+          2
+        ],
+        [
+          6,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC70",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 229,
+      "test_n": 29,
+      "accuracy": 0.8275862068965517,
+      "balanced_accuracy": 0.8215488215488215,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          1,
+          0
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          1,
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC70",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 229,
+      "test_n": 36,
+      "accuracy": 0.7777777777777778,
+      "balanced_accuracy": 0.7705627705627706,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          12,
+          2,
+          0
+        ],
+        [
+          0,
+          9,
+          2
+        ],
+        [
+          2,
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC70",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 229,
+      "test_n": 29,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC70",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 229,
+      "test_n": 36,
+      "accuracy": 0.9166666666666666,
+      "balanced_accuracy": 0.9090909090909092,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          1,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          10
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC70",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 229,
+      "test_n": 29,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC70",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 229,
+      "test_n": 36,
+      "accuracy": 0.9166666666666666,
+      "balanced_accuracy": 0.9090909090909092,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          14,
+          0,
+          0
+        ],
+        [
+          1,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          10
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC70",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 229,
+      "test_n": 29,
+      "accuracy": 0.6896551724137931,
+      "balanced_accuracy": 0.6801346801346803,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          2,
+          0
+        ],
+        [
+          0,
+          6,
+          3
+        ],
+        [
+          1,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC70",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 229,
+      "test_n": 36,
+      "accuracy": 0.5833333333333334,
+      "balanced_accuracy": 0.5584415584415584,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          12,
+          1,
+          1
+        ],
+        [
+          2,
+          5,
+          4
+        ],
+        [
+          1,
+          6,
+          4
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC70",
+      "split": "val",
+      "features": "technical",
+      "train_n": 229,
+      "test_n": 29,
+      "accuracy": 0.3793103448275862,
+      "balanced_accuracy": 0.393939393939394,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          2,
+          4,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ],
+        [
+          0,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "HCC70",
+      "split": "test",
+      "features": "technical",
+      "train_n": 229,
+      "test_n": 36,
+      "accuracy": 0.3888888888888889,
+      "balanced_accuracy": 0.4047619047619047,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          0,
+          6,
+          5
+        ],
+        [
+          0,
+          6,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "HS578T",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 256,
+      "test_n": 27,
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.8888888888888888,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          2,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "HS578T",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 256,
+      "test_n": 45,
+      "accuracy": 0.7555555555555555,
+      "balanced_accuracy": 0.7555555555555555,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          11,
+          4,
+          0
+        ],
+        [
+          4,
+          11,
+          0
+        ],
+        [
+          0,
+          3,
+          12
+        ]
+      ]
+    },
+    {
+      "cell_line": "HS578T",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 256,
+      "test_n": 27,
+      "accuracy": 0.9259259259259259,
+      "balanced_accuracy": 0.9259259259259259,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          0,
+          9,
+          0
+        ],
+        [
+          0,
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "HS578T",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 256,
+      "test_n": 45,
+      "accuracy": 0.9333333333333333,
+      "balanced_accuracy": 0.9333333333333332,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          14,
+          1,
+          0
+        ],
+        [
+          1,
+          13,
+          1
+        ],
+        [
+          0,
+          0,
+          15
+        ]
+      ]
+    },
+    {
+      "cell_line": "HS578T",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 256,
+      "test_n": 27,
+      "accuracy": 0.8888888888888888,
+      "balanced_accuracy": 0.8888888888888888,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          1,
+          8,
+          0
+        ],
+        [
+          0,
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "HS578T",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 256,
+      "test_n": 45,
+      "accuracy": 0.9333333333333333,
+      "balanced_accuracy": 0.9333333333333332,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          14,
+          1,
+          0
+        ],
+        [
+          1,
+          13,
+          1
+        ],
+        [
+          0,
+          0,
+          15
+        ]
+      ]
+    },
+    {
+      "cell_line": "HS578T",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 256,
+      "test_n": 27,
+      "accuracy": 0.8518518518518519,
+      "balanced_accuracy": 0.8518518518518517,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          0,
+          6,
+          3
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "HS578T",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 256,
+      "test_n": 45,
+      "accuracy": 0.6444444444444445,
+      "balanced_accuracy": 0.6444444444444444,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          14,
+          1,
+          0
+        ],
+        [
+          9,
+          5,
+          1
+        ],
+        [
+          1,
+          4,
+          10
+        ]
+      ]
+    },
+    {
+      "cell_line": "HS578T",
+      "split": "val",
+      "features": "technical",
+      "train_n": 256,
+      "test_n": 27,
+      "accuracy": 0.25925925925925924,
+      "balanced_accuracy": 0.25925925925925924,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          1,
+          8,
+          0
+        ],
+        [
+          3,
+          6,
+          0
+        ],
+        [
+          6,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "cell_line": "HS578T",
+      "split": "test",
+      "features": "technical",
+      "train_n": 256,
+      "test_n": 45,
+      "accuracy": 0.3333333333333333,
+      "balanced_accuracy": 0.3333333333333333,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          5,
+          10,
+          0
+        ],
+        [
+          4,
+          10,
+          1
+        ],
+        [
+          3,
+          12,
+          0
+        ]
+      ]
+    },
+    {
+      "cell_line": "MCF7",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 276,
+      "test_n": 43,
+      "accuracy": 0.7209302325581395,
+      "balanced_accuracy": 0.715873015873016,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          4,
+          1
+        ],
+        [
+          4,
+          8,
+          2
+        ],
+        [
+          1,
+          0,
+          14
+        ]
+      ]
+    },
+    {
+      "cell_line": "MCF7",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 276,
+      "test_n": 33,
+      "accuracy": 0.5757575757575758,
+      "balanced_accuracy": 0.5757575757575757,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          3,
+          2
+        ],
+        [
+          3,
+          6,
+          2
+        ],
+        [
+          2,
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "cell_line": "MCF7",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 276,
+      "test_n": 43,
+      "accuracy": 0.8604651162790697,
+      "balanced_accuracy": 0.8587301587301587,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          13,
+          1,
+          0
+        ],
+        [
+          3,
+          10,
+          1
+        ],
+        [
+          1,
+          0,
+          14
+        ]
+      ]
+    },
+    {
+      "cell_line": "MCF7",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 276,
+      "test_n": 33,
+      "accuracy": 0.8181818181818182,
+      "balanced_accuracy": 0.8181818181818182,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          0,
+          2
+        ],
+        [
+          1,
+          10,
+          0
+        ],
+        [
+          1,
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "MCF7",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 276,
+      "test_n": 43,
+      "accuracy": 0.813953488372093,
+      "balanced_accuracy": 0.8126984126984128,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          13,
+          1,
+          0
+        ],
+        [
+          4,
+          9,
+          1
+        ],
+        [
+          1,
+          1,
+          13
+        ]
+      ]
+    },
+    {
+      "cell_line": "MCF7",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 276,
+      "test_n": 33,
+      "accuracy": 0.7878787878787878,
+      "balanced_accuracy": 0.7878787878787877,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          1,
+          2
+        ],
+        [
+          1,
+          10,
+          0
+        ],
+        [
+          1,
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "MCF7",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 276,
+      "test_n": 43,
+      "accuracy": 0.5348837209302325,
+      "balanced_accuracy": 0.5333333333333333,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          1,
+          3
+        ],
+        [
+          6,
+          4,
+          4
+        ],
+        [
+          2,
+          4,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "MCF7",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 276,
+      "test_n": 33,
+      "accuracy": 0.5151515151515151,
+      "balanced_accuracy": 0.5151515151515151,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          7,
+          2,
+          2
+        ],
+        [
+          6,
+          4,
+          1
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "MCF7",
+      "split": "val",
+      "features": "technical",
+      "train_n": 276,
+      "test_n": 43,
+      "accuracy": 0.3953488372093023,
+      "balanced_accuracy": 0.3904761904761904,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          0,
+          8,
+          6
+        ],
+        [
+          3,
+          8,
+          3
+        ],
+        [
+          1,
+          5,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "MCF7",
+      "split": "test",
+      "features": "technical",
+      "train_n": 276,
+      "test_n": 33,
+      "accuracy": 0.48484848484848486,
+      "balanced_accuracy": 0.48484848484848486,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          1,
+          5,
+          5
+        ],
+        [
+          2,
+          9,
+          0
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-231",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 232,
+      "test_n": 33,
+      "accuracy": 0.8787878787878788,
+      "balanced_accuracy": 0.8787878787878788,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          1,
+          8,
+          2
+        ],
+        [
+          0,
+          1,
+          10
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-231",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 232,
+      "test_n": 24,
+      "accuracy": 0.7916666666666666,
+      "balanced_accuracy": 0.7916666666666666,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          0,
+          7,
+          1
+        ],
+        [
+          0,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-231",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 232,
+      "test_n": 33,
+      "accuracy": 0.9696969696969697,
+      "balanced_accuracy": 0.9696969696969697,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          1
+        ],
+        [
+          0,
+          0,
+          11
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-231",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 232,
+      "test_n": 24,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-231",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 232,
+      "test_n": 33,
+      "accuracy": 0.9696969696969697,
+      "balanced_accuracy": 0.9696969696969697,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          1
+        ],
+        [
+          0,
+          0,
+          11
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-231",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 232,
+      "test_n": 24,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-231",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 232,
+      "test_n": 33,
+      "accuracy": 0.8181818181818182,
+      "balanced_accuracy": 0.8181818181818182,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          3,
+          0
+        ],
+        [
+          1,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          10
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-231",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 232,
+      "test_n": 24,
+      "accuracy": 0.7916666666666666,
+      "balanced_accuracy": 0.7916666666666666,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          1,
+          5,
+          2
+        ],
+        [
+          0,
+          2,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-231",
+      "split": "val",
+      "features": "technical",
+      "train_n": 232,
+      "test_n": 33,
+      "accuracy": 0.36363636363636365,
+      "balanced_accuracy": 0.3636363636363636,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          4,
+          5,
+          2
+        ],
+        [
+          3,
+          7,
+          1
+        ],
+        [
+          4,
+          6,
+          1
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-231",
+      "split": "test",
+      "features": "technical",
+      "train_n": 232,
+      "test_n": 24,
+      "accuracy": 0.4166666666666667,
+      "balanced_accuracy": 0.4166666666666667,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          4,
+          4,
+          0
+        ],
+        [
+          2,
+          6,
+          0
+        ],
+        [
+          3,
+          5,
+          0
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-436",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 237,
+      "test_n": 18,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          1,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-436",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 237,
+      "test_n": 24,
+      "accuracy": 0.6666666666666666,
+      "balanced_accuracy": 0.6666666666666666,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          0,
+          2,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-436",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 237,
+      "test_n": 18,
+      "accuracy": 0.9444444444444444,
+      "balanced_accuracy": 0.9444444444444445,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-436",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 237,
+      "test_n": 24,
+      "accuracy": 0.7916666666666666,
+      "balanced_accuracy": 0.7916666666666666,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          5,
+          3,
+          0
+        ],
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-436",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 237,
+      "test_n": 18,
+      "accuracy": 0.9444444444444444,
+      "balanced_accuracy": 0.9444444444444445,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          1
+        ],
+        [
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-436",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 237,
+      "test_n": 24,
+      "accuracy": 0.7916666666666666,
+      "balanced_accuracy": 0.7916666666666666,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          5,
+          3,
+          0
+        ],
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          0,
+          0,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-436",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 237,
+      "test_n": 18,
+      "accuracy": 0.9444444444444444,
+      "balanced_accuracy": 0.9444444444444445,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-436",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 237,
+      "test_n": 24,
+      "accuracy": 0.75,
+      "balanced_accuracy": 0.75,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          0,
+          6,
+          2
+        ],
+        [
+          0,
+          3,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-436",
+      "split": "val",
+      "features": "technical",
+      "train_n": 237,
+      "test_n": 18,
+      "accuracy": 0.3333333333333333,
+      "balanced_accuracy": 0.3333333333333333,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          2,
+          0,
+          4
+        ],
+        [
+          2,
+          0,
+          4
+        ],
+        [
+          2,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-436",
+      "split": "test",
+      "features": "technical",
+      "train_n": 237,
+      "test_n": 24,
+      "accuracy": 0.375,
+      "balanced_accuracy": 0.375,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          5,
+          1,
+          2
+        ],
+        [
+          4,
+          0,
+          4
+        ],
+        [
+          4,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 381,
+      "test_n": 25,
+      "accuracy": 0.64,
+      "balanced_accuracy": 0.6349206349206349,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          4,
+          2,
+          1
+        ],
+        [
+          0,
+          6,
+          3
+        ],
+        [
+          0,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 381,
+      "test_n": 31,
+      "accuracy": 0.6774193548387096,
+      "balanced_accuracy": 0.6902356902356902,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          4,
+          7,
+          0
+        ],
+        [
+          2,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 381,
+      "test_n": 25,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.8042328042328042,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          1,
+          6,
+          2
+        ],
+        [
+          0,
+          1,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 381,
+      "test_n": 31,
+      "accuracy": 0.9354838709677419,
+      "balanced_accuracy": 0.9393939393939394,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          1,
+          9,
+          1
+        ],
+        [
+          0,
+          0,
+          11
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 381,
+      "test_n": 25,
+      "accuracy": 0.88,
+      "balanced_accuracy": 0.8783068783068783,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          0,
+          7,
+          2
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 381,
+      "test_n": 31,
+      "accuracy": 0.9354838709677419,
+      "balanced_accuracy": 0.9393939393939394,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          0,
+          0
+        ],
+        [
+          1,
+          9,
+          1
+        ],
+        [
+          0,
+          0,
+          11
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 381,
+      "test_n": 25,
+      "accuracy": 0.6,
+      "balanced_accuracy": 0.6084656084656085,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          5,
+          0,
+          2
+        ],
+        [
+          1,
+          5,
+          3
+        ],
+        [
+          0,
+          4,
+          5
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 381,
+      "test_n": 31,
+      "accuracy": 0.45161290322580644,
+      "balanced_accuracy": 0.47811447811447816,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          1,
+          0
+        ],
+        [
+          5,
+          4,
+          2
+        ],
+        [
+          2,
+          7,
+          2
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453",
+      "split": "val",
+      "features": "technical",
+      "train_n": 381,
+      "test_n": 25,
+      "accuracy": 0.28,
+      "balanced_accuracy": 0.2698412698412698,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          2,
+          5
+        ],
+        [
+          3,
+          2,
+          4
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453",
+      "split": "test",
+      "features": "technical",
+      "train_n": 381,
+      "test_n": 31,
+      "accuracy": 0.3225806451612903,
+      "balanced_accuracy": 0.32996632996632996,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          7,
+          2,
+          2
+        ],
+        [
+          6,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453(ATCC)",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 228,
+      "test_n": 59,
+      "accuracy": 0.7627118644067796,
+      "balanced_accuracy": 0.7610693400167085,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          17,
+          4,
+          0
+        ],
+        [
+          3,
+          11,
+          5
+        ],
+        [
+          0,
+          2,
+          17
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453(ATCC)",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 228,
+      "test_n": 28,
+      "accuracy": 0.8571428571428571,
+      "balanced_accuracy": 0.8555555555555555,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          9,
+          1,
+          0
+        ],
+        [
+          1,
+          8,
+          0
+        ],
+        [
+          0,
+          2,
+          7
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453(ATCC)",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 228,
+      "test_n": 59,
+      "accuracy": 0.9152542372881356,
+      "balanced_accuracy": 0.912280701754386,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          21,
+          0,
+          0
+        ],
+        [
+          1,
+          14,
+          4
+        ],
+        [
+          0,
+          0,
+          19
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453(ATCC)",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 228,
+      "test_n": 28,
+      "accuracy": 0.9285714285714286,
+      "balanced_accuracy": 0.9259259259259259,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          2
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453(ATCC)",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 228,
+      "test_n": 59,
+      "accuracy": 0.9152542372881356,
+      "balanced_accuracy": 0.912280701754386,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          21,
+          0,
+          0
+        ],
+        [
+          1,
+          14,
+          4
+        ],
+        [
+          0,
+          0,
+          19
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453(ATCC)",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 228,
+      "test_n": 28,
+      "accuracy": 0.9285714285714286,
+      "balanced_accuracy": 0.9259259259259259,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          7,
+          2
+        ],
+        [
+          0,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453(ATCC)",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 228,
+      "test_n": 59,
+      "accuracy": 0.9152542372881356,
+      "balanced_accuracy": 0.912280701754386,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          21,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          2
+        ],
+        [
+          0,
+          3,
+          16
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453(ATCC)",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 228,
+      "test_n": 28,
+      "accuracy": 0.8928571428571429,
+      "balanced_accuracy": 0.8888888888888888,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0
+        ],
+        [
+          0,
+          3,
+          6
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453(ATCC)",
+      "split": "val",
+      "features": "technical",
+      "train_n": 228,
+      "test_n": 59,
+      "accuracy": 0.3559322033898305,
+      "balanced_accuracy": 0.35171261487050964,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          11,
+          0
+        ],
+        [
+          8,
+          11,
+          0
+        ],
+        [
+          8,
+          11,
+          0
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-453(ATCC)",
+      "split": "test",
+      "features": "technical",
+      "train_n": 228,
+      "test_n": 28,
+      "accuracy": 0.35714285714285715,
+      "balanced_accuracy": 0.35555555555555557,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          3,
+          6,
+          0
+        ],
+        [
+          3,
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-468",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 196,
+      "test_n": 39,
+      "accuracy": 0.7692307692307693,
+      "balanced_accuracy": 0.7692307692307692,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          11,
+          2,
+          0
+        ],
+        [
+          2,
+          7,
+          4
+        ],
+        [
+          0,
+          1,
+          12
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-468",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 196,
+      "test_n": 33,
+      "accuracy": 0.8181818181818182,
+      "balanced_accuracy": 0.8181818181818182,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          3,
+          7,
+          1
+        ],
+        [
+          0,
+          2,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-468",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 196,
+      "test_n": 39,
+      "accuracy": 0.9230769230769231,
+      "balanced_accuracy": 0.923076923076923,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          3
+        ],
+        [
+          0,
+          0,
+          13
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-468",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 196,
+      "test_n": 33,
+      "accuracy": 0.9393939393939394,
+      "balanced_accuracy": 0.9393939393939394,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          1,
+          0
+        ],
+        [
+          0,
+          10,
+          1
+        ],
+        [
+          0,
+          0,
+          11
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-468",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 196,
+      "test_n": 39,
+      "accuracy": 0.9743589743589743,
+      "balanced_accuracy": 0.9743589743589745,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          1
+        ],
+        [
+          0,
+          0,
+          13
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-468",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 196,
+      "test_n": 33,
+      "accuracy": 0.9696969696969697,
+      "balanced_accuracy": 0.9696969696969697,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          11,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          1
+        ],
+        [
+          0,
+          0,
+          11
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-468",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 196,
+      "test_n": 39,
+      "accuracy": 0.7948717948717948,
+      "balanced_accuracy": 0.794871794871795,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          12,
+          1,
+          0
+        ],
+        [
+          2,
+          7,
+          4
+        ],
+        [
+          0,
+          1,
+          12
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-468",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 196,
+      "test_n": 33,
+      "accuracy": 0.8787878787878788,
+      "balanced_accuracy": 0.8787878787878788,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          1,
+          0
+        ],
+        [
+          1,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-468",
+      "split": "val",
+      "features": "technical",
+      "train_n": 196,
+      "test_n": 39,
+      "accuracy": 0.41025641025641024,
+      "balanced_accuracy": 0.4102564102564103,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          1,
+          11,
+          1
+        ],
+        [
+          5,
+          7,
+          1
+        ],
+        [
+          0,
+          5,
+          8
+        ]
+      ]
+    },
+    {
+      "cell_line": "MDA-MB-468",
+      "split": "test",
+      "features": "technical",
+      "train_n": 196,
+      "test_n": 33,
+      "accuracy": 0.3333333333333333,
+      "balanced_accuracy": 0.3333333333333333,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          1,
+          9,
+          1
+        ],
+        [
+          2,
+          7,
+          2
+        ],
+        [
+          2,
+          6,
+          3
+        ]
+      ]
+    },
+    {
+      "cell_line": "T47D",
+      "split": "val",
+      "features": "cellnet",
+      "train_n": 222,
+      "test_n": 30,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.7999999999999999,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          2,
+          7,
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "T47D",
+      "split": "test",
+      "features": "cellnet",
+      "train_n": 222,
+      "test_n": 36,
+      "accuracy": 0.8333333333333334,
+      "balanced_accuracy": 0.8333333333333334,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          11,
+          1,
+          0
+        ],
+        [
+          2,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          10
+        ]
+      ]
+    },
+    {
+      "cell_line": "T47D",
+      "split": "val",
+      "features": "mapped_proteins",
+      "train_n": 222,
+      "test_n": 30,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "cell_line": "T47D",
+      "split": "test",
+      "features": "mapped_proteins",
+      "train_n": 222,
+      "test_n": 36,
+      "accuracy": 0.9444444444444444,
+      "balanced_accuracy": 0.9444444444444445,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          1,
+          10,
+          1
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    {
+      "cell_line": "T47D",
+      "split": "val",
+      "features": "all_proteins",
+      "train_n": 222,
+      "test_n": 30,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    },
+    {
+      "cell_line": "T47D",
+      "split": "test",
+      "features": "all_proteins",
+      "train_n": 222,
+      "test_n": 36,
+      "accuracy": 0.9722222222222222,
+      "balanced_accuracy": 0.9722222222222222,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          0,
+          11,
+          1
+        ],
+        [
+          0,
+          0,
+          12
+        ]
+      ]
+    },
+    {
+      "cell_line": "T47D",
+      "split": "val",
+      "features": "pca_mapped",
+      "train_n": 222,
+      "test_n": 30,
+      "accuracy": 0.9333333333333333,
+      "balanced_accuracy": 0.9333333333333332,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ]
+    },
+    {
+      "cell_line": "T47D",
+      "split": "test",
+      "features": "pca_mapped",
+      "train_n": 222,
+      "test_n": 36,
+      "accuracy": 0.9166666666666666,
+      "balanced_accuracy": 0.9166666666666666,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          12,
+          0,
+          0
+        ],
+        [
+          1,
+          10,
+          1
+        ],
+        [
+          0,
+          1,
+          11
+        ]
+      ]
+    },
+    {
+      "cell_line": "T47D",
+      "split": "val",
+      "features": "technical",
+      "train_n": 222,
+      "test_n": 30,
+      "accuracy": 0.26666666666666666,
+      "balanced_accuracy": 0.26666666666666666,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          3,
+          7,
+          0
+        ],
+        [
+          5,
+          4,
+          1
+        ],
+        [
+          2,
+          7,
+          1
+        ]
+      ]
+    },
+    {
+      "cell_line": "T47D",
+      "split": "test",
+      "features": "technical",
+      "train_n": 222,
+      "test_n": 36,
+      "accuracy": 0.2777777777777778,
+      "balanced_accuracy": 0.2777777777777778,
+      "chance": 0.3333333333333333,
+      "confusion_rows_true": [
+        [
+          3,
+          6,
+          3
+        ],
+        [
+          5,
+          7,
+          0
+        ],
+        [
+          2,
+          10,
+          0
+        ]
+      ]
+    }
+  ],
+  "limitations": [
+    "CellNet was pretrained on RNA; protein-derived inputs are out of distribution.",
+    "Exact source gene symbols are matched to GTF names; UniProt-to-gene relationships are not independently validated.",
+    "Test conditions are held out, not necessarily every drug ingredient or experimental batch.",
+    "PTDS profiles are replicate averages; results do not describe individual cells.",
+    "Step-1 protein filtering and centering were fit on all PTDS training lines, not each line separately.",
+    "Sample handling and missingness may confound time; classification does not establish a trajectory."
+  ]
+}

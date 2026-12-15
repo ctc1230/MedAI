@@ -1,0 +1,13 @@
+profile_row,cell_line,treatment,control_batch,time_h,machine,condition,split,NY_Label,Drug_Type,n_samples,dataset,time_label,analysis,representation,model,raw_prediction,uncertain,prediction,log_density_6,log_density_24,log_density_48
+4757,MDA-MB-436,#9@10,,24,WAF,MDA-MB-436|#9@10,train,,single,2,ptds_same_treatment,24,ptds_same_treatment: #9@10 -> MDA-MB-436,protein,gaussian,6,False,6,-1.8607145066133661,-8.014289718003997,-4.1451641481024515
+4758,MDA-MB-436,#9@10,,48,WAF,MDA-MB-436|#9@10,train,,single,2,ptds_same_treatment,48,ptds_same_treatment: #9@10 -> MDA-MB-436,protein,gaussian,6,False,6,-1.6332389864367718,-3.5532198744384136,-2.0225410502923107
+4759,MDA-MB-436,#9@10,,6,WAF,MDA-MB-436|#9@10,train,,single,2,ptds_same_treatment,6,ptds_same_treatment: #9@10 -> MDA-MB-436,protein,gaussian,6,False,6,-2.358228941818147,-16.405647169045864,-8.21008653047085
+4757,MDA-MB-436,#9@10,,24,WAF,MDA-MB-436|#9@10,train,,single,2,ptds_same_treatment,24,ptds_same_treatment: #9@10 -> MDA-MB-436,protein,kde,48,False,48,-4.204952080468097,-3.3986646200159933,-1.3524978594060864
+4758,MDA-MB-436,#9@10,,48,WAF,MDA-MB-436|#9@10,train,,single,2,ptds_same_treatment,48,ptds_same_treatment: #9@10 -> MDA-MB-436,protein,kde,24,False,24,-3.196344228745584,-1.7449633317773852,-2.4531124135609903
+4759,MDA-MB-436,#9@10,,6,WAF,MDA-MB-436|#9@10,train,,single,2,ptds_same_treatment,6,ptds_same_treatment: #9@10 -> MDA-MB-436,protein,kde,6,False,6,-3.5599708241573405,-9.516161989837673,-5.874831314899992
+4757,MDA-MB-436,#9@10,,24,WAF,MDA-MB-436|#9@10,train,,single,2,ptds_same_treatment,24,ptds_same_treatment: #9@10 -> MDA-MB-436,cellnet,gaussian,6,False,6,-2.92326544513233,-4.237527530932724,-3.4047573347922606
+4758,MDA-MB-436,#9@10,,48,WAF,MDA-MB-436|#9@10,train,,single,2,ptds_same_treatment,48,ptds_same_treatment: #9@10 -> MDA-MB-436,cellnet,gaussian,6,False,6,-2.7528552046273758,-4.137579120628193,-3.282165651740912
+4759,MDA-MB-436,#9@10,,6,WAF,MDA-MB-436|#9@10,train,,single,2,ptds_same_treatment,6,ptds_same_treatment: #9@10 -> MDA-MB-436,cellnet,gaussian,6,False,6,-3.5490459667770367,-6.160154713246517,-4.8709917781872285
+4757,MDA-MB-436,#9@10,,24,WAF,MDA-MB-436|#9@10,train,,single,2,ptds_same_treatment,24,ptds_same_treatment: #9@10 -> MDA-MB-436,cellnet,kde,48,False,48,-3.841292065196418,-4.636658767028212,-2.831423674467481
+4758,MDA-MB-436,#9@10,,48,WAF,MDA-MB-436|#9@10,train,,single,2,ptds_same_treatment,48,ptds_same_treatment: #9@10 -> MDA-MB-436,cellnet,kde,48,False,48,-3.7116915997133697,-4.959420291640528,-2.9135364659161573
+4759,MDA-MB-436,#9@10,,6,WAF,MDA-MB-436|#9@10,train,,single,2,ptds_same_treatment,6,ptds_same_treatment: #9@10 -> MDA-MB-436,cellnet,kde,48,False,48,-4.525579648782482,-7.400738898751365,-3.787215930744788

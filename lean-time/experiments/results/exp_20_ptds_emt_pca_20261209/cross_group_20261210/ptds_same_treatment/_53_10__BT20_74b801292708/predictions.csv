@@ -1,0 +1,13 @@
+profile_row,cell_line,treatment,control_batch,time_h,machine,condition,split,NY_Label,Drug_Type,n_samples,dataset,time_label,analysis,representation,model,raw_prediction,uncertain,prediction,log_density_6,log_density_24,log_density_48
+161,BT20,#53@10,,24,WAE,BT20|#53@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #53@10 -> BT20,protein,gaussian,48,False,48,-1.6515489076935734,-1.3756806511020467,-1.1406623862471013
+162,BT20,#53@10,,48,WAE,BT20|#53@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #53@10 -> BT20,protein,gaussian,48,False,48,-1.662507514784762,-1.3853915127456553,-1.1560467649176798
+163,BT20,#53@10,,6,WAE,BT20|#53@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #53@10 -> BT20,protein,gaussian,48,False,48,-1.707818784978398,-1.4233881064906506,-1.197388494060094
+161,BT20,#53@10,,24,WAE,BT20|#53@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #53@10 -> BT20,protein,kde,48,False,48,-1.3881529896535865,-1.3487455900677223,-0.7703272368558327
+162,BT20,#53@10,,48,WAE,BT20|#53@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #53@10 -> BT20,protein,kde,48,False,48,-1.3965737716955906,-1.3572586349302793,-0.7827390800687661
+163,BT20,#53@10,,6,WAE,BT20|#53@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #53@10 -> BT20,protein,kde,48,False,48,-1.4101713591175078,-1.370218028690303,-0.791544538054131
+161,BT20,#53@10,,24,WAE,BT20|#53@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #53@10 -> BT20,cellnet,gaussian,6,False,6,-2.356962080668377,-2.4963078725251537,-2.713563914391654
+162,BT20,#53@10,,48,WAE,BT20|#53@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #53@10 -> BT20,cellnet,gaussian,6,False,6,-2.4627301115294156,-2.6429242650257523,-2.926099728120462
+163,BT20,#53@10,,6,WAE,BT20|#53@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #53@10 -> BT20,cellnet,gaussian,6,False,6,-2.239768165400205,-2.3259742898166813,-2.456102039982842
+161,BT20,#53@10,,24,WAE,BT20|#53@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #53@10 -> BT20,cellnet,kde,6,False,6,-2.1330429222745018,-2.145601174938901,-2.138090797602408
+162,BT20,#53@10,,48,WAE,BT20|#53@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #53@10 -> BT20,cellnet,kde,6,False,6,-2.260917320991212,-2.272023870601571,-2.3477698659537873
+163,BT20,#53@10,,6,WAE,BT20|#53@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #53@10 -> BT20,cellnet,kde,48,False,48,-1.977006297778646,-1.9963807569541565,-1.8774721144044646

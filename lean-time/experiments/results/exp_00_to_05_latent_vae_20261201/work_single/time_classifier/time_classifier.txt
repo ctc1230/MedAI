@@ -1,0 +1,43 @@
+Time classifier: profile -> P(6 h), P(24 h), P(48 h)
+training rows: PTDS drug-treated only
+profiles per time [6, 24, 48 h]: {'train': [1617, 1604, 1561], 'val': [212, 201, 199], 'test': [207, 203, 199]}
+always guess 6 h: test accuracy 0.340, balanced 0.333
+
+[proteins | logreg] dim 5044, C 0.01
+  test: accuracy 0.875, balanced 0.875, log loss 0.331, calibration error (ECE) 0.039
+  confusion (rows = true 6/24/48 h, columns = predicted):
+      192    12     3
+       18   163    22
+        1    20   178
+  unseen cell line (leave-one-out on train+val): balanced 0.643
+  mtPTDS at 6/24/48 h (new dataset): balanced 0.663
+  mtPTDS all times: Spearman(real time, expected time) 0.660
+
+[pca10 | logreg] dim 10, C 1
+  test: accuracy 0.368, balanced 0.367, log loss 1.093, calibration error (ECE) 0.004
+  confusion (rows = true 6/24/48 h, columns = predicted):
+      113    19    75
+      105    20    78
+       86    22    91
+  unseen cell line (leave-one-out on train+val): balanced 0.340
+  mtPTDS at 6/24/48 h (new dataset): balanced 0.373
+  mtPTDS all times: Spearman(real time, expected time) 0.239
+
+[confounds | logreg] dim 22, C 0.01
+  test: accuracy 0.343, balanced 0.340, log loss 1.098, calibration error (ECE) 0.008
+  confusion (rows = true 6/24/48 h, columns = predicted):
+      117    72    18
+      112    73    18
+      109    71    19
+  mtPTDS at 6/24/48 h (new dataset): balanced 0.336
+  mtPTDS all times: Spearman(real time, expected time) -0.017
+
+Summary (balanced accuracy: 0.333 = chance)
+ features  model    C  dim  test_acc  test_bal_acc  test_log_loss  test_ece  lolo_bal_acc  mt_bal_acc_6_24_48  mt_spearman_all_times
+ proteins logreg 0.01 5044     0.875         0.875          0.331     0.039         0.643               0.663                  0.660
+    pca10 logreg 1.00   10     0.368         0.367          1.093     0.004         0.340               0.373                  0.239
+confounds logreg 0.01   22     0.343         0.340          1.098     0.008           NaN               0.336                 -0.017
+
+How to read: compare each set with 'confounds'. If instrument + cell line alone score close
+to the protein-based sets, time is tangled with the experiment layout and the scores above
+overstate what the proteins say about time.

@@ -1,0 +1,9 @@
+# steps 1-4 (cool30)
+torch>=2.0
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+# step 0 only (Excel conversion)
+openpyxl

@@ -1,0 +1,13 @@
+dataset,analysis,representation,model,time_label,test_n,forced_correct,forced_recall,uncertain,accepted_correct,accepted_wrong
+PTDS,PTDS DU4475 train-to-test,cellnet,gaussian,24,6,1,0.16666666666666666,0,1,5
+PTDS,PTDS DU4475 train-to-test,cellnet,gaussian,48,5,4,0.8,0,4,1
+PTDS,PTDS DU4475 train-to-test,cellnet,gaussian,6,7,3,0.42857142857142855,1,3,3
+PTDS,PTDS DU4475 train-to-test,cellnet,kde,24,6,2,0.3333333333333333,0,2,4
+PTDS,PTDS DU4475 train-to-test,cellnet,kde,48,5,2,0.4,0,2,3
+PTDS,PTDS DU4475 train-to-test,cellnet,kde,6,7,4,0.5714285714285714,0,4,3
+PTDS,PTDS DU4475 train-to-test,protein,gaussian,24,6,1,0.16666666666666666,0,1,5
+PTDS,PTDS DU4475 train-to-test,protein,gaussian,48,5,5,1.0,0,5,0
+PTDS,PTDS DU4475 train-to-test,protein,gaussian,6,7,3,0.42857142857142855,1,3,3
+PTDS,PTDS DU4475 train-to-test,protein,kde,24,6,1,0.16666666666666666,0,1,5
+PTDS,PTDS DU4475 train-to-test,protein,kde,48,5,4,0.8,0,4,1
+PTDS,PTDS DU4475 train-to-test,protein,kde,6,7,4,0.5714285714285714,1,4,2

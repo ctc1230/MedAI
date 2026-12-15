@@ -1,0 +1,10 @@
+Sample_ID,Cell_Line,Pert_ID1,Pert_Name1,Pert_Does1,Pert_ID2,Pert_Name2,Pert_Does2,Pert_Time,BioRep,NY_Label,Machine,Drug_Type
+1353,HCC1143,#10,Abemaciclib,10.0,,,0.0,24,1.0,,WAE,single
+3209,HCC1143,#10,Abemaciclib,10.0,,,0.0,24,2.0,,WAE,single
+4554,HCC1143,#10,Abemaciclib,10.0,,,0.0,24,3.0,,D,single
+1374,HCC1143,#10,Abemaciclib,10.0,,,0.0,48,1.0,,WAE,single
+3228,HCC1143,#10,Abemaciclib,10.0,,,0.0,48,2.0,,WAE,single
+4573,HCC1143,#10,Abemaciclib,10.0,,,0.0,48,3.0,,D,single
+1332,HCC1143,#10,Abemaciclib,10.0,,,0.0,6,1.0,,WAE,single
+3190,HCC1143,#10,Abemaciclib,10.0,,,0.0,6,2.0,,WAE,single
+4535,HCC1143,#10,Abemaciclib,10.0,,,0.0,6,3.0,,D,single

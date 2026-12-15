@@ -1,0 +1,13 @@
+profile_row,cell_line,treatment,control_batch,time_h,machine,condition,split,NY_Label,Drug_Type,n_samples,dataset,time_label,analysis,representation,model,raw_prediction,uncertain,prediction,log_density_6,log_density_24,log_density_48
+419,BT549,#38@10,,24,D,BT549|#38@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #38@10 -> BT549,protein,gaussian,48,False,48,-1.272794524579651,-1.6106304432854766,-0.8276979112837397
+420,BT549,#38@10,,48,D,BT549|#38@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #38@10 -> BT549,protein,gaussian,48,False,48,-1.3276473093849175,-1.5977951125408723,-0.8470147998797068
+421,BT549,#38@10,,6,D,BT549|#38@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #38@10 -> BT549,protein,gaussian,48,False,48,-1.4092016536705843,-1.7615947751006038,-0.9887681093373136
+419,BT549,#38@10,,24,D,BT549|#38@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #38@10 -> BT549,protein,kde,48,False,48,-0.9132266346344418,-1.330124211096904,-0.6129873855298171
+420,BT549,#38@10,,48,D,BT549|#38@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #38@10 -> BT549,protein,kde,48,False,48,-0.9266922240994053,-1.3417296003163695,-0.46778684752638666
+421,BT549,#38@10,,6,D,BT549|#38@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #38@10 -> BT549,protein,kde,48,False,48,-0.9020584014202377,-1.367702012832376,-0.5957679231171493
+419,BT549,#38@10,,24,D,BT549|#38@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #38@10 -> BT549,cellnet,gaussian,6,False,6,-1.6441875213475088,-1.8579795217793613,-2.08715017580505
+420,BT549,#38@10,,48,D,BT549|#38@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #38@10 -> BT549,cellnet,gaussian,6,False,6,-1.9510617118000304,-2.1998375733004307,-2.4566664982604216
+421,BT549,#38@10,,6,D,BT549|#38@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #38@10 -> BT549,cellnet,gaussian,6,False,6,-2.015909369814813,-2.1810349601229246,-2.5384354579154955
+419,BT549,#38@10,,24,D,BT549|#38@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #38@10 -> BT549,cellnet,kde,24,False,24,-2.368294781447197,-2.2739612222893744,-2.7929736828700187
+420,BT549,#38@10,,48,D,BT549|#38@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #38@10 -> BT549,cellnet,kde,24,False,24,-2.206833721314675,-2.123763271137099,-2.6439870383207182
+421,BT549,#38@10,,6,D,BT549|#38@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #38@10 -> BT549,cellnet,kde,24,False,24,-2.4422496405933853,-2.385071145269237,-2.7124286265399116

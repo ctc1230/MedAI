@@ -1,0 +1,17 @@
+profile_row,cell_line,treatment,control_batch,time_h,machine,condition,split,NY_Label,Drug_Type,n_samples,dataset,time_label,analysis,representation,model,raw_prediction,uncertain,prediction,log_density_6,log_density_24,log_density_48
+753,DU4475,#61@10,,24,D,DU4475|#61@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #61@10 -> DU4475,protein,gaussian,6,False,6,-1.9844743024975995,-2.379380612999459,-2.0048133388253424
+754,DU4475,#61@10,,24,WAE,DU4475|#61@10,train,,single,1,ptds_same_treatment,24,ptds_same_treatment: #61@10 -> DU4475,protein,gaussian,24,False,24,-3.4812999729132645,-2.5137422140469345,-3.719047353285586
+755,DU4475,#61@10,,48,D,DU4475|#61@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #61@10 -> DU4475,protein,gaussian,6,False,6,-1.5559583485619426,-1.9505460032605129,-1.598649321298294
+756,DU4475,#61@10,,6,D,DU4475|#61@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #61@10 -> DU4475,protein,gaussian,6,False,6,-2.2691550868276797,-2.2881233445771367,-2.3712061723906297
+753,DU4475,#61@10,,24,D,DU4475|#61@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #61@10 -> DU4475,protein,kde,24,False,24,-3.324282620710674,-2.7074823861310655,-3.68784435566365
+754,DU4475,#61@10,,24,WAE,DU4475|#61@10,train,,single,1,ptds_same_treatment,24,ptds_same_treatment: #61@10 -> DU4475,protein,kde,6,False,6,-2.5041507610484928,-3.1223639832989427,-2.566672984332097
+755,DU4475,#61@10,,48,D,DU4475|#61@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #61@10 -> DU4475,protein,kde,24,False,24,-2.953172527826108,-2.5042166410516,-3.4318891560345586
+756,DU4475,#61@10,,6,D,DU4475|#61@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #61@10 -> DU4475,protein,kde,24,False,24,-3.254243413461072,-2.8387374005103045,-3.46894522343929
+753,DU4475,#61@10,,24,D,DU4475|#61@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #61@10 -> DU4475,cellnet,gaussian,48,False,48,-1.0919230990235358,-1.1651652991991688,-0.9645690964983803
+754,DU4475,#61@10,,24,WAE,DU4475|#61@10,train,,single,1,ptds_same_treatment,24,ptds_same_treatment: #61@10 -> DU4475,cellnet,gaussian,24,False,24,-1.6917874668396309,-1.527300094646067,-1.821357289986146
+755,DU4475,#61@10,,48,D,DU4475|#61@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #61@10 -> DU4475,cellnet,gaussian,48,False,48,-1.1471776347497749,-1.1255779662148395,-1.0985815306715816
+756,DU4475,#61@10,,6,D,DU4475|#61@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #61@10 -> DU4475,cellnet,gaussian,24,False,24,-1.2824852078788278,-1.2382247423980721,-1.2891432721665792
+753,DU4475,#61@10,,24,D,DU4475|#61@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #61@10 -> DU4475,cellnet,kde,24,False,24,-3.05372296090952,-2.3071930240097664,-5.236963928440224
+754,DU4475,#61@10,,24,WAE,DU4475|#61@10,train,,single,1,ptds_same_treatment,24,ptds_same_treatment: #61@10 -> DU4475,cellnet,kde,48,False,48,-2.4171144570369463,-2.9517672273652296,-2.124294962142151
+755,DU4475,#61@10,,48,D,DU4475|#61@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #61@10 -> DU4475,cellnet,kde,6,False,6,-2.0849998895599606,-2.2234778606171366,-2.1313272015553864
+756,DU4475,#61@10,,6,D,DU4475|#61@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #61@10 -> DU4475,cellnet,kde,48,False,48,-2.4903058818235606,-2.825508319860321,-2.396879591649877

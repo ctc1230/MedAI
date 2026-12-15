@@ -1,0 +1,13 @@
+profile_row,cell_line,treatment,control_batch,time_h,machine,condition,split,NY_Label,Drug_Type,n_samples,dataset,time_label,analysis,representation,model,raw_prediction,uncertain,prediction,log_density_6,log_density_24,log_density_48
+5873,T47D,#32@10,,24,WAF,T47D|#32@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #32@10 -> T47D,protein,gaussian,48,False,48,-2.3290513467342016,-1.913198743363866,-1.8371996784149285
+5874,T47D,#32@10,,48,WAF,T47D|#32@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #32@10 -> T47D,protein,gaussian,48,False,48,-2.444346468458396,-1.9482963574302425,-1.871001588158406
+5875,T47D,#32@10,,6,WAF,T47D|#32@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #32@10 -> T47D,protein,gaussian,48,False,48,-2.2599796145164275,-1.8233652753117995,-1.7527655588515743
+5873,T47D,#32@10,,24,WAF,T47D|#32@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #32@10 -> T47D,protein,kde,48,False,48,-2.827350793081317,-2.647798912611014,-2.4410872530083485
+5874,T47D,#32@10,,48,WAF,T47D|#32@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #32@10 -> T47D,protein,kde,48,False,48,-2.818272340549343,-2.5335177316307558,-2.450044483510955
+5875,T47D,#32@10,,6,WAF,T47D|#32@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #32@10 -> T47D,protein,kde,48,False,48,-2.8147653277106173,-2.6051342750647706,-2.324759720719926
+5873,T47D,#32@10,,24,WAF,T47D|#32@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #32@10 -> T47D,cellnet,gaussian,6,False,6,-1.6914653889896512,-1.9168915438033869,-1.92147190575793
+5874,T47D,#32@10,,48,WAF,T47D|#32@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #32@10 -> T47D,cellnet,gaussian,6,False,6,-1.68612906214699,-1.7710478955354687,-1.8099804565846296
+5875,T47D,#32@10,,6,WAF,T47D|#32@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #32@10 -> T47D,cellnet,gaussian,6,False,6,-1.918871075168174,-2.4033174078095136,-2.33095650938226
+5873,T47D,#32@10,,24,WAF,T47D|#32@10,train,,single,3,ptds_same_treatment,24,ptds_same_treatment: #32@10 -> T47D,cellnet,kde,24,False,24,-1.4248722661168176,-1.2528120194873462,-1.5859244893215876
+5874,T47D,#32@10,,48,WAF,T47D|#32@10,train,,single,3,ptds_same_treatment,48,ptds_same_treatment: #32@10 -> T47D,cellnet,kde,24,False,24,-1.3598868593351812,-1.1213097591714105,-1.5536998517929064
+5875,T47D,#32@10,,6,WAF,T47D|#32@10,train,,single,3,ptds_same_treatment,6,ptds_same_treatment: #32@10 -> T47D,cellnet,kde,6,False,6,-1.5938350532558097,-1.640327190171624,-1.7456088247494161
