@@ -22,8 +22,10 @@ class UntreatedStateChangeTests(unittest.TestCase):
                         rows.append({"cell_line": line, "machine": machine,
                                      "control_batch": "single", "time_h": time})
                         values.append([offset, offset + (time - 6) / 18])
-        lines, changes, blocks = module.matched_changes(pd.DataFrame(rows), np.array(values, float))
+        lines, changes, noise_var, blocks = module.matched_changes(pd.DataFrame(rows), np.array(values, float))
         self.assertEqual(len(lines), 4)
+        self.assertEqual(noise_var.shape, changes.shape)
+        np.testing.assert_allclose(noise_var, 0)  # identical replicates: no replicate scatter
         np.testing.assert_allclose(changes[:, :, 0], 0)
         np.testing.assert_allclose(changes[:, :, 1], np.tile([1, 24 / 18, 42 / 18], (4, 1)).T)
         self.assertTrue((blocks["matched_blocks"] == 2).all())
@@ -46,7 +48,7 @@ class UntreatedStateChangeTests(unittest.TestCase):
         ])
         X = np.array([[0, 0], [0, np.nan], [100, 5], [100, 5],
                       [0, 0], [0, np.nan], [2, 5], [2, 5]], float)
-        lines, changes, blocks = module.matched_changes(meta, X)
+        lines, changes, _, blocks = module.matched_changes(meta, X)
         self.assertEqual(lines, ["A", "B"])
         self.assertTrue(np.isnan(changes[0, 0]).all())
         self.assertEqual(changes[0, 1, 0], 2)
@@ -64,7 +66,7 @@ class UntreatedStateChangeTests(unittest.TestCase):
                                      "control_batch": "single", "time_h": time})
                         values.append([offset + rng.normal(0, 0.04),
                                        offset + (time - 6) / 42 + rng.normal(0, 0.04)])
-        _, changes, _ = module.matched_changes(pd.DataFrame(rows), np.array(values))
+        _, changes, _, _ = module.matched_changes(pd.DataFrame(rows), np.array(values))
         mean = np.nanmean(changes, axis=1)
         np.testing.assert_allclose(mean[:, 0], [0, 0, 0], atol=0.02)
         np.testing.assert_allclose(mean[:, 1], [18 / 42, 24 / 42, 1], atol=0.02)

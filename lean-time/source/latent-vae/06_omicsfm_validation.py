@@ -32,6 +32,12 @@ def verify_sha256(path, expected):
         raise ValueError(f"Incorrect or incomplete model file: {path}")
 
 
+def max_proteins_per_pass(checkpoint):
+    """Proteins OmicsFM samples per profile in one pass, as set in the checkpoint's own config."""
+    config = torch.load(checkpoint, map_location="cpu", weights_only=True)["config"]
+    return int(config["model"]["input_features"])
+
+
 def prepare_profiles(work_dir):
     with np.load(work_dir / "data.npz") as data:
         split = data["split"].astype(str)
@@ -111,8 +117,8 @@ def main():
         "device": args.device,
         "batch_size": args.batch_size,
         "logistic_regression_c": 1.0,
-        "embedding_passes": 1,
-        "max_proteins_per_pass": 1024,
+        "embedding_passes": 1,  # compute_sst is called once
+        "max_proteins_per_pass": max_proteins_per_pass(args.checkpoint),
         "train_counts_6_24_48h": np.bincount(labels[train], minlength=3).tolist(),
         "validation_counts_6_24_48h": np.bincount(labels[val], minlength=3).tolist(),
         "majority_class_h": int(TIMES[majority]),

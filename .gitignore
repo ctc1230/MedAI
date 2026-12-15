@@ -11,3 +11,6 @@ __pycache__/
 
 # Nested clone of this repo
 /MedAI/
+
+# Local conda installation (30 GB; restored from git, not for committing)
+/anaconda3/

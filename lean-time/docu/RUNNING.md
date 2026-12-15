@@ -94,7 +94,7 @@ The converter stops with an error if the mtPTDS matrix rows and metadata rows ar
 | File | Expected content |
 |---|---|
 | `ptds_meta.csv` | 15,073 rows |
-| `ptds_matrix.npz` | about 15,070 samples × 5,585 proteins |
+| `ptds_matrix.npz` | 16,266 samples × 5,585 proteins. 15,070 match a `ptds_meta.csv` row; the other 1,196 are repeat runs named `<Sample_ID>rep`, which have no metadata row and are dropped in step 1 |
 | `mtptds_meta.csv` | 2,487 rows |
 | `mtptds_matrix.npz` | 2,487 × 3,631 |
 | `efficacy.csv` | 1,116 rows |
@@ -172,11 +172,23 @@ export CUDA_VISIBLE_DEVICES='' OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 OPENBLAS_NUM_
   --out-dir "$ROOT/exp_06_omicsfm_validation_20261201/repeat"
 ```
 
+The direct-feature baselines on the same validation profiles (proteins with and
+without the measured mask, and instrument plus cell line) come from
+`06_raw_protein_validation.py`:
+
+```bash
+conda activate proteintalks310
+python /mnt/hbnas/home/chloe30/lean-time/source/latent-vae/06_raw_protein_validation.py \
+  --work-dir "$ROOT/exp_00_to_05_latent_vae_20261201/work_single" \
+  --omicsfm-summary "$ROOT/exp_06_omicsfm_validation_20261201/validation/validation_summary.json" \
+  --out-dir "$ROOT/exp_06_omicsfm_validation_20261201/repeat_baselines"
+```
+
 ## 7. Outputs and what to check
 
 **`work/prep_summary.txt`**
 - Number of profiles and proteins.
-- Expected: about 5,000 PTDS profiles, a few hundred to about 2,000 mtPTDS profiles, and roughly 1,000–1,400 proteins.
+- Expected with the default settings (`--controls single`): 6,093 PTDS profiles (4,862 train, 618 val, 613 test), 2,205 mtPTDS profiles and 2,522 proteins.
 
 **`work/data.npz`, `work/meta.csv`, `work/proteins.csv`**
 - Prepared profile values, measurement masks, metadata and protein statistics.

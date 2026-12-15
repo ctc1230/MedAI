@@ -1,4 +1,4 @@
-"""Step 11: plot protein intensity against time, treated vs untreated, for PTDS and mtPTDS.
+"""Step 12: plot protein intensity against time, treated vs untreated, for PTDS and mtPTDS.
 
 Input: the step-1 output (<work_dir>/data.npz, meta.csv, proteins.csv). Values are turned back from
 z-scores into step-1 log2 intensities (per-sample centred, replicates averaged per condition x time x
